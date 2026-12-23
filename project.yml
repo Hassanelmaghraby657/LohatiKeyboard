@@ -13,7 +13,8 @@ targets:
   Lohati:
     type: application
     platform: iOS
-    sources: [App]
+    sources:
+      - LohatiApp.swift
     scheme: {}
     dependencies:
       - target: LohatiKeyboard
@@ -30,7 +31,19 @@ targets:
   LohatiKeyboard:
     type: app-extension
     platform: iOS
-    sources: [Keyboard]
+    sources:
+      - Customization.swift
+      - Layout.swift
+      - KeyView.swift
+      - Panels.swift
+      - SettingsPanel.swift
+      - SuggestionBar.swift
+      - Suggester.swift
+      - Translator.swift
+      - ClipboardStore.swift
+      - KeyboardViewController.swift
+      - ar.txt
+      - en.txt
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.lohati.app.keyboard
