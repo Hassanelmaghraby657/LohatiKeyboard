@@ -185,6 +185,7 @@ struct Prefs: Equatable {
     var learning = true
     var onlineTranslate = true
     var haptics = true
+    var preview = true
     var hold = HoldDelay.normal
     var swipe = SwipeFeel.normal
     var shortcuts = Prefs.starterShortcuts
@@ -228,6 +229,7 @@ struct Prefs: Equatable {
         learning = flag("learning", true)
         onlineTranslate = flag("onlineTranslate", true)
         haptics = flag("haptics", true)
+        preview = flag("preview", true)
         hold = HoldDelay(rawValue: d.string(forKey: "hold") ?? "") ?? .normal
         swipe = SwipeFeel(rawValue: d.string(forKey: "swipe") ?? "") ?? .normal
         if let data = d.data(forKey: "shortcuts"), let saved = try? JSONDecoder().decode([Shortcut].self, from: data) {
@@ -253,6 +255,7 @@ struct Prefs: Equatable {
         d.set(learning, forKey: "learning")
         d.set(onlineTranslate, forKey: "onlineTranslate")
         d.set(haptics, forKey: "haptics")
+        d.set(preview, forKey: "preview")
         d.set(hold.rawValue, forKey: "hold")
         d.set(swipe.rawValue, forKey: "swipe")
         d.set(try? JSONEncoder().encode(shortcuts), forKey: "shortcuts")

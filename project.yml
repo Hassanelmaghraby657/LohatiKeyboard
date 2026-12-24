@@ -6,7 +6,7 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "0.4"
+    MARKETING_VERSION: "0.5"
     CURRENT_PROJECT_VERSION: "1"
     TARGETED_DEVICE_FAMILY: "1"
 targets:
@@ -46,8 +46,12 @@ targets:
       - EmojiHints.swift
       - LiveTranslator.swift
       - TextEdit.swift
+      - EmojiCatalog.swift
+      - EmojiPanel.swift
+      - StickerStore.swift
       - ar.txt
       - en.txt
+      - emoji.txt
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.lohati.app.keyboard

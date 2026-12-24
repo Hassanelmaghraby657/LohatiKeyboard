@@ -133,7 +133,10 @@ final class SettingsPanel: UIView {
 
     private func buildTouch() {
         backRow("السحب واللمس والاهتزاز")
-        card([toggle("الاهتزاز عند الكتابة", nil, \.haptics)])
+        card([
+            toggle("الاهتزاز عند الكتابة", nil, \.haptics),
+            toggle("تكبير الحرف عند الضغط", nil, \.preview)
+        ])
         heading("سحب المسطرة لتغيير اللغة")
         stack.addArrangedSubview(row(SwipeFeel.allCases.map { feel in
             chip(feel.title, selected: feel == prefs.swipe) { [weak self] in
@@ -450,9 +453,10 @@ final class PanelContainer: UIView {
     let content: UIView
     private let back = UIButton(type: .system)
     private let trailing = UIButton(type: .system)
+    private var timer: Timer?
 
     init(content: UIView, backTitle: String, onBack: @escaping () -> Void,
-         trailingTitle: String?, trailingSymbol: String?, onTrailing: (() -> Void)?) {
+         trailingTitle: String?, trailingSymbol: String?, repeats: Bool, onTrailing: (() -> Void)?) {
         self.content = content
         super.init(frame: .zero)
         backgroundColor = Theme.background
@@ -466,10 +470,27 @@ final class PanelContainer: UIView {
         trailing.tintColor = Theme.text
         trailing.setTitleColor(Theme.text, for: .normal)
         trailing.isHidden = onTrailing == nil
-        trailing.addAction(UIAction { _ in onTrailing?() }, for: .touchUpInside)
+        if repeats {
+            // Fires on touch, then keeps going while the finger stays down.
+            trailing.addAction(UIAction { [weak self] _ in
+                onTrailing?()
+                self?.timer?.invalidate()
+                let started = Date()
+                self?.timer = Timer.scheduledTimer(withTimeInterval: 0.08, repeats: true) { _ in
+                    if Date().timeIntervalSince(started) > 0.4 { onTrailing?() }
+                }
+            }, for: .touchDown)
+            for event in [UIControl.Event.touchUpInside, .touchUpOutside, .touchCancel] {
+                trailing.addAction(UIAction { [weak self] _ in self?.timer?.invalidate() }, for: event)
+            }
+        } else {
+            trailing.addAction(UIAction { _ in onTrailing?() }, for: .touchUpInside)
+        }
         [content, back, trailing].forEach(addSubview)
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
+
+    deinit { timer?.invalidate() }
 
     override func layoutSubviews() {
         super.layoutSubviews()

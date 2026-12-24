@@ -7,6 +7,11 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     private let popup = PopupView()
     private let toolbar = UIStackView()
     private let composeBar = ComposeBar()
+    private let emojiStrip = EmojiStrip()
+    private var catalog: EmojiCatalog?
+    private lazy var stickers = StickerStore()
+    private lazy var emojiMemory = EmojiMemory(defaults: defaults)
+    private var fieldType: UIKeyboardType?
     private let suggestionBar = SuggestionBar()
     private var suggester: Suggester?
     private var toolsPinned = false
@@ -26,7 +31,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     private lazy var prefs = Prefs(from: defaults)
 
     /// While composing, keys type into `draft` instead of the app's text field.
-    private enum Composing: Equatable { case translation, shortcutKey, shortcutText(key: String) }
+    private enum Composing: Equatable { case translation, emojiSearch, shortcutKey, shortcutText(key: String) }
     private var composing: Composing?
     private var draft = ""
     private let translator = LiveTranslator()
@@ -51,6 +56,8 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         composeBar.isHidden = true
         composeBar.onClose = { [weak self] in self?.composeClosed() }
         composeBar.onAction = { [weak self] in self?.composeAction() }
+        emojiStrip.isHidden = true
+        emojiStrip.onPick = { [weak self] in self?.pickFoundEmoji($0) }
         suggestionBar.isHidden = true
         suggestionBar.onPick = { [weak self] in self?.pickSuggestion($0) }
         suggestionBar.onShowTools = { [weak self] in
@@ -58,7 +65,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             self?.suggestionBar.isHidden = true
             self?.toolbar.isHidden = false
         }
-        [grid, toolbar, suggestionBar, composeBar, popup].forEach(view.addSubview)
+        [grid, toolbar, suggestionBar, emojiStrip, composeBar, popup].forEach(view.addSubview)
         let height = view.heightAnchor.constraint(equalToConstant: 300)
         height.priority = UILayoutPriority(999)
         height.isActive = true
@@ -69,6 +76,8 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
+        fieldType = nil
+        adaptToField()
         autoCapitalize()
         render()
         captureClipboard()
@@ -86,6 +95,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         endComposing()
         closePanel()
         hidePopup()
+        catalog = nil
     }
 
     override func viewWillLayoutSubviews() {
@@ -101,6 +111,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         composeBar.frame = CGRect(x: 0, y: 0, width: width, height: ComposeBar.height)
         toolbar.frame = CGRect(x: 6, y: compose, width: width - 12, height: bar)
         suggestionBar.frame = CGRect(x: 0, y: compose, width: width, height: bar)
+        emojiStrip.frame = suggestionBar.frame
         let body = CGRect(x: 2, y: compose + bar, width: width - 4,
                           height: max(view.bounds.height - compose - bar, 0))
         grid.frame = body
@@ -108,6 +119,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     }
 
     private var barHeight: CGFloat {
+        if composing == .emojiSearch { return 46 }
         let used = prefs.toolbarOn || prefs.predictive || prefs.emojiHints || toolsPinned
         return used ? (isCompactHeight ? 34 : 44) : 0
     }
@@ -115,9 +127,35 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     override func textDidChange(_ textInput: UITextInput?) {
         super.textDidChange(textInput)
         noticeSentMessage()
+        adaptToField()
         autoCapitalize()
         render()
         updateSuggestions()
+    }
+
+    // MARK: Field type
+
+    private var isNumericField: Bool {
+        switch fieldType ?? .default {
+        case .numberPad, .phonePad, .decimalPad, .asciiCapableNumberPad: return true
+        default: return false
+        }
+    }
+    /// Addresses need Latin letters and digits whatever the usual language is.
+    private var isAddressField: Bool { fieldType == .emailAddress || fieldType == .URL }
+
+    private func adaptToField() {
+        let type = textDocumentProxy.keyboardType ?? .default
+        guard composing == nil, type != fieldType else { return }
+        fieldType = type
+        page = isNumericField ? .numeric : (type == .numbersAndPunctuation ? .symbols1 : .letters)
+        let saved = Language(rawValue: defaults.string(forKey: "language") ?? "") ?? .arabic
+        let wanted = isAddressField ? .english : saved
+        if wanted != language {
+            language = wanted
+            shift = .off
+            loadSuggester()
+        }
     }
 
     // MARK: Text target
@@ -177,6 +215,10 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func updateSuggestions() {
         toolbar.isHidden = !(prefs.toolbarOn || toolsPinned)
+        if composing == .emojiSearch {
+            suggestionBar.isHidden = true
+            return
+        }
         let busy = composing == nil && !(textDocumentProxy.selectedText ?? "").isEmpty
         guard !toolsPinned, panel == nil else {
             suggestionBar.isHidden = true
@@ -202,6 +244,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         let (current, previous) = Suggester.split(context)
         if EmojiHints.isEmoji(word) {
             insert((current.isEmpty ? "" : " ") + word)
+            emojiMemory.used(word)
         } else {
             erase(current.count)
             insert(word + " ")
@@ -216,7 +259,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         lastFix = nil
         let text = context
         let (word, previous) = Suggester.split(text)
-        guard !word.isEmpty, suggestionsAllowed, composing != .shortcutKey else { return }
+        guard !word.isEmpty, suggestionsAllowed, !isPlainEntry else { return }
         var final = word
         if let mark = separator.first, TextEdit.fixTriggers.contains(mark), TextEdit.isPlainWord(word, in: text) {
             let expansion = isWritingShortcut ? nil : prefs.expansion(of: word)
@@ -231,6 +274,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         }
         if prefs.learning { suggester?.learn(final, after: previous) }
     }
+
+    /// Short entries that must stay exactly as typed.
+    private var isPlainEntry: Bool { composing == .shortcutKey || composing == .emojiSearch }
 
     private var isWritingShortcut: Bool {
         if case .shortcutText = composing { return true }
@@ -256,9 +302,10 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         // iOS requires a way to reach other keyboards when it shows no globe of its own.
         if needsInputModeSwitchKey && !bottom.contains(.globe) && !(prefs.toolbarOn && prefs.toolbar.contains(.globe)) { bottom[0] = .globe }
         let context = LayoutContext(
-            language: language, page: page, shift: shift, arabicDigits: prefs.arabicDigits,
+            language: language, page: page, shift: shift, arabicDigits: prefs.arabicDigits && (composing != nil || !(isNumericField || isAddressField)),
             isURLField: composing == nil && (type == .URL || type == .webSearch), returnLabel: returnLabel,
-            bottom: bottom, numberRow: prefs.numberRow, hints: prefs.hints)
+            bottom: bottom, isEmailField: composing == nil && type == .emailAddress,
+            numericExtra: type == .decimalPad ? "." : (type == .phonePad ? "+" : nil), numberRow: prefs.numberRow, hints: prefs.hints)
         grid.update(Layout.rows(context), shift: shift, delegate: self)
     }
 
@@ -278,7 +325,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func autoCapitalize() {
         guard shift != .locked else { return }
-        guard language == .english, composing != .shortcutKey,
+        guard language == .english, !isPlainEntry, composing != nil || !isAddressField,
               composing != nil || textDocumentProxy.autocapitalizationType != UITextAutocapitalizationType.none else {
             shift = .off
             return
@@ -291,7 +338,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func switchLanguage() {
         language = language.other
-        defaults.set(language.rawValue, forKey: "language")
+        if !isAddressField || composing != nil { defaults.set(language.rawValue, forKey: "language") }
         page = .letters
         shift = .off
         autoCapitalize()
@@ -361,14 +408,45 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
                 p?.reload()
             }
         case .emoji:
-            let p = EmojiPanel()
-            p.onPick = { [weak self] in self?.insert($0) }
-            open(p, tool, trailingSymbol: "delete.left") { [weak self] in
+            let p = EmojiPanel(catalog: loadedCatalog(), memory: emojiMemory, stickers: stickers, hasAccess: hasFullAccess)
+            p.onPick = { [weak self] in
+                self?.insert($0)
+                self?.emojiMemory.used($0)
+            }
+            p.onSearch = { [weak self] in
+                self?.closePanel()
+                self?.endComposing()
+                self?.startComposing(.emojiSearch)
+            }
+            open(p, tool, trailingSymbol: "delete.left", repeats: true) { [weak self] in
                 self?.erase()
             }
         case .settings: openSettings(.main)
         case .comma, .dot: break    // Typed as ordinary keys.
         }
+    }
+
+    private func loadedCatalog() -> EmojiCatalog {
+        if let catalog { return catalog }
+        let file = Bundle(for: KeyboardViewController.self).url(forResource: "emoji", withExtension: "txt")
+        let text = file.flatMap { try? String(contentsOf: $0, encoding: .utf8) } ?? ""
+        let system = ProcessInfo.processInfo.operatingSystemVersion
+        let made = EmojiCatalog(text: text, newest: EmojiCatalog.newest(major: system.majorVersion, minor: system.minorVersion))
+        catalog = made
+        return made
+    }
+
+    private func pickFoundEmoji(_ emoji: String) {
+        if prefs.haptics { haptic.impactOccurred() }
+        // The box holds the search, so the emoji goes straight to the message.
+        textDocumentProxy.insertText(emoji)
+        emojiMemory.used(emoji)
+    }
+
+    private func showFoundEmoji() {
+        let query = draft.trimmingCharacters(in: .whitespaces)
+        let found = query.isEmpty ? emojiMemory.recent : loadedCatalog().search(query).map(emojiMemory.shown)
+        emojiStrip.show(found, message: query.isEmpty ? "اكتب بالعربي أو الإنجليزي" : "مفيش إيموجي بالكلمة دي")
     }
 
     private func openSettings(_ page: SettingsPage, at offset: CGPoint = .zero) {
@@ -409,7 +487,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     }
 
     private func open(_ content: UIView, _ tool: Tool, trailingTitle: String? = nil, trailingSymbol: String? = nil,
-                      onTrailing: (() -> Void)?) {
+                      repeats: Bool = false, onTrailing: (() -> Void)?) {
         hidePopup()
         let container = PanelContainer(
             content: content, backTitle: language == .arabic ? "أ ب ج" : "ABC",
@@ -417,7 +495,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
                 self?.closePanel()
                 self?.updateSuggestions()
             },
-            trailingTitle: trailingTitle, trailingSymbol: trailingSymbol, onTrailing: onTrailing)
+            trailingTitle: trailingTitle, trailingSymbol: trailingSymbol, repeats: repeats, onTrailing: onTrailing)
         panel = container
         openTool = tool
         suggestionBar.isHidden = true
@@ -451,8 +529,14 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     // MARK: Composing
 
     private func startComposing(_ mode: Composing) {
+        translator.cancel()
         composing = mode
         draft = ""
+        written = ""
+        translated = ""
+        translationStatus = ""
+        afterTranslation = nil
+        emojiStrip.isHidden = mode != .emojiSearch
         lastFix = nil
         composeBar.isHidden = false
         page = .letters
@@ -476,6 +560,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         afterTranslation = nil
         lastFix = nil
         composeBar.isHidden = true
+        emojiStrip.isHidden = true
+        fieldType = nil
+        adaptToField()
         autoCapitalize()
         render()
         buildToolbar()
@@ -490,6 +577,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             composeBar.show(draft: draft, placeholder: "اكتب هنا، والترجمة تنزل في الرسالة",
                             status: translationStatus.isEmpty ? "ترجمة فورية" : translationStatus,
                             action: draft.isEmpty ? nil : "الأصل")
+        case .some(.emojiSearch):
+            composeBar.show(draft: draft, placeholder: "مثال: قهوة", status: "بحث في الإيموجي", action: nil)
+            showFoundEmoji()
         case .some(.shortcutKey):
             composeBar.show(draft: draft, placeholder: "مثال: سع", status: "١ من ٢: اكتب الاختصار", action: "التالي")
         case .some(.shortcutText(let key)):
@@ -507,8 +597,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func composeClosed() {
         guard composing == .translation else {
+            let wasSearch = composing == .emojiSearch
             endComposing()
-            openSettings(.shortcuts)
+            if wasSearch { run(.emoji) } else { openSettings(.shortcuts) }
             return
         }
         // Closing right after the last letter still delivers its translation; a second tap closes at once.
@@ -519,6 +610,8 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
         switch composing {
         case .none: break
+        case .some(.emojiSearch):
+            if let first = emojiStrip.emoji.first { pickFoundEmoji(first) }
         case .some(.translation):
             // Put the typed text itself into the message.
             translator.cancel()
@@ -636,8 +729,15 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     // MARK: KeyViewDelegate
 
-    func keyDown(_ view: KeyView) {
+    func keyDown(_ keyView: KeyView) {
         if prefs.haptics { haptic.impactOccurred() }
+        guard prefs.preview, page != .numeric, case .text = keyView.key.action else { return }
+        let frame = grid.convert(keyView.frame, to: view)
+        let width = max(frame.width + 12, 44)
+        let x = min(max(frame.midX - width / 2, 2), max(view.bounds.width - width - 2, 2))
+        popup.show([keyView.key.label], selected: 0, highlight: false, fontSize: 28,
+                   frame: CGRect(x: x, y: max(frame.minY - 50, 0), width: width, height: 50))
+        popupOwner = keyView
     }
 
     func keyCommit(_ view: KeyView, option: String?) {

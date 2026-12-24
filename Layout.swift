@@ -6,7 +6,7 @@ enum Language: String {
     var spaceLabel: String { self == .arabic ? "AR" : "EN(US)" }
 }
 
-enum Page { case letters, symbols1, symbols2 }
+enum Page { case letters, symbols1, symbols2, numeric }
 enum ShiftState { case off, once, locked }
 
 enum KeyAction: Equatable {
@@ -34,6 +34,9 @@ struct LayoutContext {
     var returnLabel: String
     /// Beside !#1, left of space, right of space.
     var bottom: [Tool] = Slots.bottomDefault
+    var isEmailField = false
+    /// The extra key of a number pad: "." for amounts, "+" for phone numbers.
+    var numericExtra: String?
     var numberRow = true
     var hints = true
 }
@@ -83,6 +86,12 @@ enum Layout {
         ["☆","▪","¤","«","»","¡","¿"]
     ]
 
+    private static let symbolAlternates: [String: [String]] = [
+        "$": ["ر.س","ج.م","€","£"], "-": ["–","—","•"], "%": ["‰"], "=": ["≠","≈"], "<": ["≤","«"], ">": ["≥","»"],
+        "+": ["±"], "/": ["\\"], "*": ["★","•"], "\"": ["“","”","«","»"], "'": ["‘","’"], "&": ["§"], "#": ["№"],
+        "!": ["¡"], "?": ["¿"], "•": ["▪"], "°": ["℃","℉"], "¤": ["©","®","™"]
+    ]
+
     static func rows(_ c: LayoutContext) -> [[Key]] {
         let useEastern = c.language == .arabic && c.arabicDigits
         let digits = useEastern ? eastern : western
@@ -91,6 +100,15 @@ enum Layout {
             Key(action: .text($0), label: $0, alternates: [$1])
         }
         let delete = Key(action: .delete)
+        if c.page == .numeric {
+            func digit(_ s: String) -> Key { Key(action: .text(s), label: s) }
+            let extra = c.numericExtra.map(digit) ?? Key(action: .gap)
+            return [["1","2","3"], ["4","5","6"], ["7","8","9"]].map { $0.map(digit) } + [
+                [extra, digit("0"), delete],
+                [Key(action: .letters, label: c.language == .arabic ? "أ ب ج" : "ABC"), Key(action: .globe),
+                 Key(action: .enter, label: c.returnLabel)]
+            ]
+        }
         var body: [[Key]]
 
         switch c.page {
@@ -113,9 +131,9 @@ enum Layout {
             let gap = Key(action: .gap, weight: 0.5)
             body[1] = [gap] + body[1] + [gap]
             body[2] = [Key(action: .shift, weight: 1.5)] + body[2] + [wide(delete)]
-        case .symbols1, .symbols2:
+        case .symbols1, .symbols2, .numeric:
             let source = c.page == .symbols1 ? symbols1 : symbols2
-            body = source.map { $0.map { Key(action: .text($0), label: $0) } }
+            body = source.map { $0.map { Key(action: .text($0), label: $0, alternates: symbolAlternates[$0] ?? []) } }
             if c.language == .arabic && c.page == .symbols1 {
                 body[2] = ["-","'","\"",":","؛","،","؟"].map { Key(action: .text($0), label: $0) }
             }
@@ -128,6 +146,7 @@ enum Layout {
             : Key(action: .letters, label: c.language == .arabic ? "أ ب ج" : "ABC", weight: 1.4)
         func slot(_ i: Int) -> Key {
             // Web addresses always need a slash beside space.
+            if i == 1 && c.isEmailField { return Key(action: .text("@"), label: "@") }
             if i == 1 && c.isURLField { return Key(action: .text("/"), label: "/") }
             switch c.bottom[i] {
             case .globe: return Key(action: .globe)
@@ -135,7 +154,7 @@ enum Layout {
                 let comma = c.language == .arabic ? "،" : ","
                 return Key(action: .text(comma), label: comma, alternates: c.language == .arabic ? ["؛",":"] : [";",":"])
             case .dot:
-                let more = c.isURLField ? [".com","-","_"] : (c.language == .arabic ? ["،","؟","!","؛"] : [",","?","!",";"])
+                let more = c.isURLField || c.isEmailField ? [".com","-","_"] : (c.language == .arabic ? ["،","؟","!","؛","…"] : [",","?","!",";","…"])
                 return Key(action: .text("."), label: ".", alternates: more)
             case let tool: return Key(action: .tool(tool))
             }

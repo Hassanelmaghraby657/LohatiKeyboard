@@ -1,0 +1,1932 @@
+@وجوه ومشاعر
+😀	1		grinning face cheerful cheery grin happy laugh nice smile smiling teeth اسنان ابتسام ابتسامه عريضه سعيد ضحك فرح فرحان وجه بابتسامه مبتسم
+😃	0.6		grinning face with big eyes awesome grin happy mouth open smile smiling teeth yay اسنان ابتسام ابتسامه بفم مفتوح ابتسم بسمه عظيم وجه مبتسم بعينين كبيرتين ياي
+😄	0.6		grinning face with smiling eyes eye grin happy laugh lol mouth open smile اعين مبتسمه ابتسام ابتسامه بفم مفتوح واعين باسمه عين فرح فم مبسوط وجه مبتسم بعينين باسمتين
+😁	0.6		beaming face with smiling eyes eye grin grinning happy nice smile teeth اسنان اعين مبتسمه اشراقه ابتسامه عين عيون نايس وجه مشرق باعين باسمه بعينين باسمتين مع عينين مبتسمتين يبتسم
+😆	0.6		grinning squinting face closed eyes haha hahaha happy laugh lol mouth open rofl smile smiling ابتسامه باعين مغلقه بفم مفتوح واعين راض ضحك فم قهقه ههه وجه مبتسم بعينين محدقتين مغلقتين يبتسم
+😅	0.6		grinning face with sweat cold dejected excited mouth nervous open smile smiling stress stressed ابتسامه بفم مفتوح وعرق بارد ولكن بعرق سترس عرق مبسوط متوتر مضطرب موتور وجه مبتسم
+🤣	3		rolling on the floor laughing crying face funny haha happy hehe hilarious joy laugh lmao lol rofl roflmao tear ارض المشاعر والضحك بالدموع بكاء تبكي تدحرج دمعه دموع الفرح سعيد ضحك فرح مش قادر مضحك ههه وجه ضاحك يتدحرج علي الارض يا نهار يبكي
+😂	0.6		face with tears of joy crying feels funny haha happy hehe hilarious laugh lmao lol rofl roflmao tear المشاعر والوجوه بدموع الفرح دموع ضحك فرح قهقه مضحك هههه وجه عليه يبكي يضحك ههه ههههه هههههه بضحك نكته hahaha
+🙂	1		slightly smiling face happy smile ابتسامه طفيفه سعيد فرح وجه بابتسامه بسيطه
+🙃	1		upside down face hehe smile مقلوب ههه وجه
+🫠	14		melting face disappear dissolve embarrassed haha heat hot liquid lol melt sarcasm sarcastic احراج اختفاء تذويب ذوبان سائل سخريه سخونه لول هاها وجه يذوب
+🫫	18		cracking face breaking crumbling masking resilience reveal tension transformation انكسار تحول تفتت تقنع توتر صمود كشف وجه يتشقق
+😉	0.6		winking face flirt heartbreaker sexy slide tease wink winks جذاب غمزه مثير وجه يغمز
+😊	0.6		smiling face with eyes blush eye glad satisfied smile اعين مبتسمه ابتسام ابتسامه وجه واعين بتسم بسمه خجول راض عين عيون متورد باسم بعينين باسمتين سعيد مبسوط فرحان happy
+😇	1		smiling face with halo angel angelic angels blessed fairy fairytale fantasy happy innocent peaceful smile spirit tale ارواح ابتسام ابتسامه مع هاله حدوته خرافه روح سلام فرحان قصه مبارك مبسوط مسالم ملائكي ملاك نعمه وجه مبتسم بهاله
+🥰	11		smiling face with hearts 3 adore crush heart ily love romance smile you احب اعشق اعجاب ابتسامه باسم ثلاثه قلوب حب رومانسيه عاشق عشق غرام قلب مبتسم محب معجب مغرم وجه مع يحب
+😍	0.6		smiling face with heart eyes 143 bae eye feels hearts ily kisses love romance romantic smile xoxo اعين علي شكل قلب ابتسام بسمه حب رومانس رومنس عين عيون غرام قلوب مغروم وجه مبتسم بعيون مع عينين جميل جميله روعه يجنن beautiful gorgeous
+🤩	5		star struck excited eyes face grinning smile starry eyed wow اعين بسمه عينان عيون فرح فرحان قهقه مبسوط منفعل نجمه نجوم ههه واو وجه بعينين علي شكل
+😘	0.6		face blowing kiss adorbs bae flirt heart ily love lover miss muah romantic smooch xoxo you اشتقت لك بوسه حب رومانس رومانسي رومنسي طرح قبلات غرام قبل قبله قلب ليل وجه يرسل يطرح وحشني قبلاتي kisses
+😗	1		kissing face 143 date dating flirt ily kiss love smooch smooches xoxo you احبك بحبك بوسه تقبيل حب قبله موعد وجه يبعث يقبل
+☺️	0.6		smiling face happy outlined relaxed smile ابتسامه بسمه فرح مبسوط وجه مبتسم مفرغ
+😚	0.6		kissing face with closed eyes 143 bae blush date dating eye flirt ily kisses smooches xoxo اعين مغلقه بوسه تقبيل باعين قبله مع متورد مسكر مغلق مورد موعد وجه يقبل بعينين باسمتين مغلقتين
+😙	1		kissing face with smiling eyes 143 closed date dating eye flirt ily kiss kisses love night smile اعين مبتسمه بوسه تقبيل حب قبله وابتسامه وجه يقبل بعينين باسمتين وعينان مبتسمتان
+🥲	13		smiling face with tear glad grateful happy joy pain proud relieved smile smiley touched امتنان دمع دموع الفرح فخور مبتسم متاثر مرتاح وجه مع دمعه
+😋	0.6		face savoring food delicious eat full hungry savor smile smiling tasty um yum yummy اكل جائع جوعان ذاكي ذكي طعام طيب لذيذ لسان وجه يتلذذ بالطعام يستحسن الطعم يستمتع بالطعم يستلذ
+😛	1		face with tongue awesome cool nice party stuck out sweet احتفال حفله عظيم كول لسان بارز متدل ممدود وجه بلسان
+😜	0.6		winking face with tongue crazy epic eye funny joke loopy nutty party stuck out wacky weirdo wink yolo بضحك عين غريب غمزه لسان بارز وعين غامزه متدلي مع ممدود مجرد تشويق مجنون مزحه مضحك نكته وجه بلسان متدل يضحك
+🤪	5		zany face crazy eye eyes goofy large small اخوت صغير عين عيون مجنونه غريب الاطوار مجنون وجه الشكل
+😝	0.6		squinting face with tongue closed eye eyes gross horrible omg stuck out taste whatever yolo اعين مغلقه عين عيون غير معقول لا يصدق لسان متدل واعين متدلي ممدود مش مقرف مقزز نكهه وجه بعينين محدقتين ولسان بارز مغلقتين يا الهي الله
+🤑	1		money mouth face paid بؤ تم ثروه ثري دفع غني فلوس فم يملؤه المال قروش مال مصاري وجه بلسان من
+🤗	1		smiling face with open hands hug hugging ابتسامه سعيد عبوطه عناق غمره مبسوط وجه بابتسامه يعانق يد
+🤭	5		face with hand over mouth giggle giggling oops realization secret shock sudden surprise whoops اوبس تقهقه سر قهقهه لاحظت مفاجاه ههه وجه ضاحك مع يد تغطي الفم عليه
+🫢	14		face with open eyes and hand over mouth amazement awe disbelief embarrass gasp omg quiet scared shock surprise احراج حيره خوف دهشه ذهول صدمه عدم تصديق مفاجاه وجه بعينين مفتوحتين ويد تغطي الفم يا الهي
+🫣	14		face with peeking eye captivated embarrass hide hiding peek peep scared shy stare اختلاس النظر تحديق مفتون وجه يختلس
+🤫	5		shushing face quiet shh shush اخرس اصمت اهدا سكون ششش صمت هدوء وجه يطلب الصمت
+🤔	1		thinking face chin consider hmm ponder pondering wondering افكر تامل تفكير وجه يفكر بفكر think
+🫡	14		saluting face ok good luck maam respect salute sir troops yes احترام تحيه حسنا عسكر مشمس نعم سيدتي سيدي وجه يلقي التحيه
+🤐	1		zipper mouth face keep quiet secret shut zip بؤ تم سر سكر سوسته فم قفل كتمان لن اتكلم مكتوم وجه بفم مقفل
+🤨	5		face with raised eyebrow disapproval disbelief distrust emoji hmm mild skeptic skeptical skepticism surprise what حاجب مرفوع شاكك غير راض موافق كولبير لا يعجبني متفاجئ مشكك هممم وجه بحاجب مرتفع يشك
+😐	0.7		neutral face awkward blank deadpan expressionless fine jealous meh oh shade straight unamused unhappy unimpressed whatever جمود حياد حياديه غيران غيور لا تعليق يضحك ما بضحك محايد من دون تعبير وجه
+😑	1		expressionless face awkward dead fine inexpressive jealous meh not oh omg straight uh unhappy unimpressed whatever تعبير غريب غير مبسوط معقول غيران غيور لا اصدق تعليق ما هذا من دون اي ميت وجه بدون
+😶	1		face without mouth awkward blank expressionless mouthless mute quiet secret silence silent speechless بؤ بدون فم تم سر سكون صامت صمت لا استطيع التعبير اصدق مكتوم وجه
+🫥	14		dotted line face depressed disappear hidden hide introvert invisible meh whatever wtv ايا كان اختفاء خفي غير مرئي مكتئب منطوي منعزل وجه محدد بنقاط يختفي
+😶‍🌫️	13.1		face in clouds absentminded fog head راس في الغيوم شارد الذهن وجه الضباب
+😏	0.6		smirking face boss dapper flirt homie kidding leer shade slick sly smirk smug snicker suave suspicious swag ابتسامه متكلفه تكلف حاجب حواجب خبث خبيث ريس زعيم غمزه ماكر مدير مزح مكر وجه بابتسامه متكلف
+😒	0.6		unamused face bored fine jealous jel jelly pissed smh ugh uhh unhappy weird whatever تعيس غضبان غير سعيد مستمتع غيران غيور ملل ممل وجه
+🙄	1		face with rolling eyes eyeroll shade ugh whatever اعين اف اوف المشاعر والوجوه بالعينين الدواره طوافه عين عينان عيون وجه باعين دواره بعينين تدوران يووه
+😬	1		grimacing face awk awkward dentist grimace grinning smile smiling اسنان ابتسامه بسمه حركات طبيبي عبوس لا شيء وجه متجهم يبتسم
+😮‍💨	13.1		face exhaling blow blowing exhale exhausted gasp groan relief sigh smiley smoke whisper whistle احباط راحه زفير سعال صفير عابس متعب محبط مرهق معاناه همس وجه يزفر الهواء يتلهث يلهث
+🤥	3		lying face liar lie pinocchio بينوكيو كاذب كذاب كذب وجه
+🫨	15		shaking face crazy daze earthquake omg panic shock surprise vibrate whoa wow اندهاش اهتزاز ذعر ذهول زلزال صدمه هزه ارضيه وجه يهتز يا الهي يرتجف يرتعد
+🙂‍↔️	15.1		head shaking horizontally no shake راس يهتز افقيا لا رفض
+🙂‍↕️	15.1		head shaking vertically nod yes راس يهتز عموديا موافقه نعم
+😌	0.6		relieved face calm peace relief zen خي راحه سكينه سلام طمانينه مرتاح مطمئن وجه
+😔	0.6		pensive face awful bored dejected died disappointed losing lost sad sucks تامل تعاسه تعيس حزن حزين خائب خاب املي خساره خسران متامل مخيب مكتئب موت وجه وفاه
+😪	0.6		sleepy face crying good night sad sleep sleeping tired ابكي بكاء بكي تبكي تعبان حزين دمعه دموع متعب ناعس نعس نعسان وجه يبكي
+🤤	3		drooling face بزق شهي لذيذ لعاب مشهي وجه بلعاب سائل
+😴	1		sleeping face bed bedtime good goodnight nap night sleep tired whatever yawn zzz المشاعر ووجوه النوم والنعاس تثاؤب تعبان تعسيله شخير قيلوله مرهق نائم نايم نعسان نوم وجه وقت هنام تصبح sleepy
+🫩	16		face with bags under eyes bored exhausted fatigued late sleepy tired weary متعب مرهق نعاس وجه بانتفاخ تحت العين
+😷	0.6		face with medical mask cold dentist dermatologist doctor dr germs medicine sick انفلونزا برد بكتيريا جراثيم جرثومه حكيم زكام طبيب اسنان كمامه طبيه متوعك صحيا مريض وجه بكمامه
+🤒	1		face with thermometer ill sick ترمومتر تعبان حراره ساخن مريض ميزان وجه بترمومتر مع للحراره عيان
+🤕	1		face with head bandage hurt injury ouch الم اصابه جرح عصابه مضمد معصوب وجه بعصابه راس علي الراس
+🤢	3		nauseated face gross nasty sick vomit استفراغ استفرغ اشمئزاز تقيا تقيؤ حومه كبد غثيان قرف مريض مصاب بغثيان وجه متقزز مشمئز وع
+🤮	5		face vomiting barf ew gross puke sick spew throw up vomit استفراغ تقيؤ قيء مريض وجه يتقيا يستفرغ
+🤧	3		sneezing face fever flu gesundheit sick sneeze انفلونزا حراره حمه زكام زكمه ساخن صحه عطس مريض وجه يعطس يرحمك الله يرحمكم
+🥵	11		hot face dying feverish heat panting red faced stroke sweating tongue حار حراره مرتفعه حمي سخن ضربات القلب ضربه شمس عيان لسان محرور محموم مريض مصاب بالحمي مولع نار وجه احمر وش يطلع لسانه يعرق يموت
+🥶	11		cold face blue faced freezing frostbite icicles subzero teeth ازرق بارد تثليج تحت الصفر دون رقاقات الثلج عضه الصقيع كتله ثلج متجمد متكتك مجلد وجه باللون الازرق وش مزرق يتجمد يشعر ببروده
+🥴	11		woozy face dizzy drunk eyes intoxicated mouth tipsy uneven wavy ثمل دائخ دايخ دوار دوخه سكران سكير عينان غير متساويتين متزن فم متموج مخمور مدروخ مسمم مصاب بدوار مصطل وجه
+😵	0.6		face with crossed out eyes dead dizzy feels knocked sick tired تعبان دائخ دايخ دوار مدودخ مرهق مريض مصاب بالدوار وجه
+😵‍💫	13.1		face with spiral eyes confused dizzy hypnotized omg smiley trouble whoa woah woozy حلزون حيره دائخ دوامه دوخه عيون دائخه لولبي منوم وجه بعينين دائختين
+🤯	5		exploding head blown explode mind mindblown no shocked way انفجار راس ينفجر لا مجال يصدق متفاجئ مصدوم وجه براس منفجر
+🤠	3		cowboy hat face cowgirl برنيطه راعي بقر قبعه كاوبوي وجه بقبعه
+🥳	11		partying face bday birthday celebrate celebration excited happy hat hooray horn party احتفل احتفال المشاعر والاحتفالات بوق حفله طاقيه طرطور عيد ميلاد فرح قبعه قرن كاب مبتهج متحمس نحتفل وجه محتفل يحتفل
+🥸	13		disguised face disguise eyebrow glasses incognito moustache mustache nose person spy tache tash انف خشن رجولي قناع متخف متخفي مقنع نظارات وجع وجه
+😎	1		smiling face with sunglasses awesome beach bright bro chilling cool rad relaxed shades slay smile style swag win ابتسام ابتسامه مع نظاره شمس استرخاء بحر بسمه جذاب ربح رزه عوينات فله كول نظارات شمسيه وجه مبتسم بنظاره يبتسم يربح جامد
+🤓	1		nerd face brainy clever expert geek gifted glasses intelligent smart خبير دافور ذكي عبقري ماهر نابغ نظارات وجه
+🧐	5		face with monocle classy fancy rich stuffy wealthy باهظ تحقيق تدقيق غني كلاس مونوكل نظاره احاديه وجه مع لعين واحده
+😕	1		confused face befuddled confusing dunno frown hm meh not sad sorry sure اسف حائر حزين حيران حيره ضائع ضايع غير اكيد متاكد لا ادري اعرف ما بعرف متحير وجه
+🫤	14		face with diagonal mouth confused confusion disappointed doubt doubtful frustrated frustration meh skeptical unsure whatever wtv ايا كان خائب الامل خيبه امل شك غير متاكد محبط مرتبك وجه بفم مائل
+😟	1		worried face anxious butterflies nerves nervous sad stress stressed surprised worry حزين ستريس قلق متفاجئ متوتر منزعج مهموم وجه
+🙁	1		slightly frowning face frown sad حزين زعلان عابس وجه قليلا
+☹️	0.7		frowning face frown sad حزين زعلان عابس عبوس وجه
+😮	1		face with open mouth believe forgot omg shocked surprised sympathy unbelievable unreal whoa wow you غير معقول فم مفتوح لا اصدق يصدق متفاجئ مش مصدوم مندهش نسيت واو وجه بفم
+😯	1		hushed face epic omg stunned surprised whoa woah عجيب غير معقول لا اصدق يصدق متفاجئ مدهوش مذهول مشدوه مكتوم الصوت وجه مخفوت يا الهي
+😲	0.6		astonished face cost no omg shocked totally way غير معقول لا اصدق مش مصدوم مندهش تماما وجه يا الهي ربي
+😳	0.6		flushed face amazed awkward crazy dazed dead disbelief embarrassed geez heat hot impressed jeez what wow حار حراره خجلان شوب عطاك عمرو غريب غير معقول لا اصدق ما بصدق متورد متوفي مصاب بدوار ميت وجه
+🫪	17		distorted face anxiety bloated panic shocked surprised vulnerable توتر ذعر ماخوذ مذهول منتفخ مندهش واهن وجه باعين زائعه
+🥺	11		pleading face begging big eyes mercy not please pretty puppy sad why اعين كبيره استعطاف تحديق تذلل توسل حزين رجاء رحمه عيون جاحظه لم لا ما المانع محدق محملق وجه ملتمس يبرق يحملق يرجو يستعطف
+🥹	14		face holding back tears admiration aww cry embarrassed feelings grateful gratitude joy please proud resist sad امتنان بكاء حزين دموع الفرحه غاضب فخور مشاعر مقاومه وجه يحبس دموعه
+😦	1		frowning face with open mouth caught frown guard scared scary surprise what wow شو عابس عبوس بفم مفتوح فم ماذا متفاجئ مخيف مفاجئه وجع وجه
+😧	1		anguished face forgot scared scary stressed surprise unhappy what wow تالم تعيس خائف متعب متفاجئ مخيف مكروب مهموم نسيت وجه
+😨	0.6		fearful face afraid anxious blame fear scared worried خائف مرعوب مهموم هم وجه
+😰	0.6		anxious face with sweat blue cold eek mouth nervous open rushed scared yikes ازرق توتر خائف خوف عرق بارد فم مفتوح وعرق متوتر مرعوب مهموم وجه يتصبب عرقا باردا بفم
+😥	0.6		sad but relieved face anxious call close complicated disappointed not sweat time whew احباط حزين خاب املي خي خيبه امل عرق عشعره عصوص ونقطه عل قد عنتفي قلق محبط معرقل معقد وجه
+😢	0.6		crying face awful cry feels miss sad tear triste unhappy اشتقت اشتياق بكاء تعيس حزين دمعه دموع شوق مش مبسوط وجه باك يبكي زعلان حزن sorry
+😭	0.6		loudly crying face bawling cry sad sob tear tears unhappy بكاء تعيس حزن حزين دموع صراخ وجه يبكي مرتفعا بعيط ابكي
+😱	0.6		face screaming in fear epic fearful munch scared scream screamer shocked surprised woah خائف خرعه خوف ذعر صارخ صدمه عويل مرعوب مصدوم هلع وجه يصرخ خوفا omg
+😖	0.6		confounded face annoyed confused cringe distraught feels frustrated mad sad تائه حائر ضائع غاضب غضبان مجنون محبط محتار مدبرس مرتبك وجه
+😣	0.6		persevering face concentrate concentration focus headache persevere الم راس تركيز ثابر جديه صداع مثابره وجع وجه جاد يركز
+😞	0.6		disappointed face awful blame dejected fail losing sad unhappy تعيس حزين خاب املي الامل زعل زعلان فشل محبط مخيب وجه
+😓	0.6		downcast face with sweat close cold feels headache nervous sad scared yikes الم راس برد توتر حزين خائف زمطت صداع عرق متوتر وجع وجه بعرق بارد متعرق عليه
+😩	0.6		weary face crying fail feels hungry mad nooo sad sleepy tired unhappy تعبان تعيس جائع غضب غضبان متعب مجهد مرهق نعس نعسان وجه ضجر
+😫	0.6		tired face cost feels nap sad sneeze احساس تعب تعبان حزين عطس متعب مجهد مرهق وجه
+🥱	12		yawning face bedtime bored goodnight nap night sleep sleepy tired whatever yawn zzz تثاؤب ضيق غير متحمس متعب متململ ملل نعسان وجه متثائب يتثاءب
+😤	0.6		face with steam from nose anger angry feels fume fuming furious fury mad triumph unhappy won بخار جنون عصبي غاضب غضب فوز مجنون مش مبسوط معصب نصر وجه بانف يصدر بخارا
+😡	0.6		enraged face anger angry feels mad maddening pouting rage red shade unhappy upset احمر جنون غاضب غضب غضبان متجهم الوجه مجنون مقطب هائج وجه مشتاط غضبا ومتجهم متعصب عصبي
+😠	0.6		angry face anger blame feels frustrated mad maddening rage shade unhappy upset تلوم جنون غاضب غضب غضبان لائم مجنون معصب ملامه هائج وجه يلوم
+🤬	5		face with symbols on mouth censor cursing cussing mad pissed swearing رقابه سب سباب شتائم شتم عصبي غاضب غضب غضبان لعن مسبات وجه مع رموز علي الفم يسب يشتم
+😈	1		smiling face with horns demon devil evil fairy fairytale fantasy purple shade smile tale ابتسام ابتسامه وقرون حدوته خرافه عصبي غاضب غضبان قرون قصه معصب وجه مبتسم بقرنين
+👿	0.6		angry face with horns demon devil evil fairy fairytale fantasy imp mischievous purple shade tale ابليس حدوته خرافه شيطان صغير عفريت غضب غضبان قرون قصه وجه غاضب بقرنين
+💀	0.6		skull body dead death face fairy fairytale im lmao monster tale yolo جسم جمجمه حدوته خرافه قصه موت ميت وجه وحش
+☠️	1		skull and crossbones bone dead death face monster جسد جمجمه بعظمتين متصالبتين شبح عظام عظم كروس ميت وفاه
+💩	0.6		pile of poo bs comic doo dung face fml monster poop smelly smh stink stinks stinky turd براز تفو خراء خيسه رائحه كريهه روث فضلات قرف كريه كومه مقرف وحش
+🤡	3		clown face مهرج وجه
+👹	0.6		ogre creature devil face fairy fairytale fantasy mask monster scary tale ابليس جني حدوته خرافه رعب شيطان غول قصه قناع وجه وحش ياباني
+👺	0.6		goblin angry creature face fairy fairytale fantasy mask mean monster tale حدوته خرافه شرير عفريت غضب قناع كائن وجه وحش ياباني
+👻	0.6		ghost boo creature excited face fairy fairytale fantasy halloween haunting monster scary silly tale جني حدوته خرافه شبح قصه مخيف مسكون هلوين وجه
+👽	0.6		alien creature extraterrestrial face fairy fairytale fantasy monster space tale ufo اليان حدوته خرافه فضاء قصه كائن غريب فضائي مخلوق وجه يوفو
+👾	0.6		alien monster creature extraterrestrial face fairy fairytale fantasy game gamer games pixelated space tale ufo اليان العاب الكترونيه كمبيوتر بيكسل حدوته خرافه قصه كائن فضائي لعبه وجه وحش غريب يوفو
+🤖	1		robot face monster انسان الي روبوت مسخ وجه وحش
+😺	0.6		grinning cat animal face mouth open smile smiling ابتسام ابتسامه قطه بفم مفتوح بؤ بسه بسينه بيسه تم حيوان فم قط هر وجه مبتسم
+😸	0.6		grinning cat with smiling eyes animal eye face grin smile ابتسام ابتسامه عريضه قطه باعين باسمه بسينه بيسه حيوان عين عيون قط هر هره وجه مبتسم بعينين باسمتين وعيون مبتسمه
+😹	0.6		cat with tears of joy animal face laugh laughing lol tear بسينه بيسه حيوان دمعه دموع ضحك فرح قطه مضحك هر ههه وجه بدموع
+😻	0.6		smiling cat with heart eyes animal eye face love smile اعين ابتسامه قطه واعين قلب بسمه بسين حب حيوان عينان عيون قط قلوب هر هره وجه مبتسم بعين علي شكل بعينين
+😼	0.6		cat with wry smile animal face ironic ابتسامه ساخره استهزاء بسينه بيسه حيوان ساخر سخريه قط هر وجه قطه بابتسامه ممتعضه يستهزئ
+😽	0.6		kissing cat animal closed eye eyes face kiss اعين مغلقه بسينه بوسه بيسه تقبيل قبله قط قطه هر وجه تقبل
+🙀	0.6		weary cat animal face oh surprised اندهاش شديد بسينه حيوان رباه قط لا اصدق ما بصدق متعجب هر هره وجه قطه قلق مجهد يا الهي
+😿	0.6		crying cat animal cry face sad tear ابكي بسه بسينه بكاء بكي بيسه تبكي حزين حيوان دمعه دموع قط هر وجه قطه يبكي
+😾	0.6		pouting cat animal face بس بسينه بيسه تكشير حيوان قط مقطب هر هره وجه قطه عابس
+🙈	0.6		see no evil monkey embarrassed face forbidden forgot gesture hide omg prohibited scared secret smh watch اشاره ابعد عن الشر اختباء تاشير حجب العين حيوان خجل دخيلك سر سعدان شر قرد يحجب عينيه كلا لا يري مخيف ممنوع نسيان يا الهي
+🙉	0.6		hear no evil monkey animal ears face forbidden gesture listen not prohibited secret shh tmi اشاره اذن بدون تلميح حجب الاذنين حيوان سر سعدان سماع صوت منخفض واطي قرد يحجب اذنيه كلا لا اسمع ممنوع يدان علي الاذن يسمع
+🙊	0.6		speak no evil monkey animal face forbidden gesture not oops prohibited quiet secret stealth اشاره احفظ لسانك اصمت تاشير تكلم جرصه حجب الكلام حيوان سعدان شر قرد يحجب كلامه كلا كلام لا اتكلم تخبر احد ممنوع
+💌	0.6		love letter heart mail romance valentine حب خطاب رساله عليها قلب رومانس رومانسيه رومنس عيد الحب غرام
+💘	0.6		heart with arrow 143 adorbs cupid date emotion ily love romance valentine حب رومانس رومنس سهم عشاق غرام فالنتاين قلب وسهم مشاعر
+💝	0.6		heart with ribbon 143 anniversary emotion ily kisses valentine xoxo احبك بابيون حب رومنسيه شريطه غرام فالنتين قلب عليه شريط مشاعر
+💖	0.6		sparkling heart 143 emotion excited good ily kisses morning night sparkle xoxo اثاره احبك تصبح علي خير حب حياتي رمز صباح قبلات قلب لامع مشاعر
+💗	0.6		growing heart 143 emotion excited heartpulse ily kisses muah nervous pulse xoxo اثاره بحبك اكتر تشويق توتر حب قلب ينمو قلبي عم بخبط بنطنط مشاعر موتر ينبض
+💓	0.6		beating heart 143 cardio emotion heartbeat ily love pulsating pulse حب خفقان غرام قلب يخفق مشاعر نبض
+💞	0.6		revolving hearts 143 adorbs anniversary emotion heart جذاب حب قلب دوار قلوب تدور حول بعضها مثير مشاعر
+💕	0.6		two hearts 143 anniversary date dating emotion heart ily kisses love loving xoxo احبه احبك حب حياتي رومنسيه سنويه عطف غرام في الحب قلبان مشاعر مواعده
+💟	0.6		heart decoration 143 emotion hearth purple white بنفسجي حنين زخرفه قلب ابيض مشاعر
+❣️	1		heart exclamation bang heavy mark punctuation تعجب حب رمز علامه قلب علي شكل
+💔	0.6		broken heart break crushed emotion heartbroken lonely sad انكسار حزين فارط قلب مكسور منفطر مؤسف محزن مشاعر الخاطر وحيد
+❤️‍🔥	13.1		heart on fire burn love lust sacred القلب المقدس حب حريق عشق قلب يحترق
+❤️‍🩹	13.1		mending heart healthier improving recovering recuperating well استرداد الصحه استشفاء تحسن تماثل للشفاء صحه افضل قلب يتعافي
+❤️	0.6		red heart emotion love احبك بحبك حب رمز غرام قلب احمر يحب حبيبي حبيبتي قلبي
+🩷	15		pink heart 143 adorable cute emotion ily like love special sweet احبك اعجاب حب زهري فاتن قلب وردي
+🧡	5		orange heart 143 اورانج برتقاله برتقالي قلب
+💛	0.6		yellow heart 143 cardiac emotion ily love اصفر احبك حب حياتي رومنسيه قلب مشاعر
+💚	0.6		green heart 143 emotion ily love romantic اخضر احبك حب رومنسيه غرام قلب مشاعر
+💙	0.6		blue heart 143 emotion ily love romance ازرق احبك حب رومانس رومانسي رومنس رومنسيه غرام قلب مشاعر
+🩵	15		light blue heart 143 cute cyan emotion ily like love sky special teal ازرق سماوي فاتح مخضر اعجاب استثنائي حب رقيق شرشيري عاطفه عشق قلب
+💜	0.6		purple heart 143 bestest emotion ily love ١٤٣ ارجواني احبك رمز قلب مشاعر موف
+🤎	12		brown heart 143 بني حب قلب يحب
+🖤	3		black heart evil wicked اسود شر شرير قلب
+🩶	15		grey heart 143 emotion gray ily love silver slate special احبك حب رمادي صخري عاطفه فضي قلب مشاعر خاصه
+🤍	12		white heart 143 ابيض اشكال بياض حب شكل صفاء قلب مسامحه نقاء يحب
+💋	0.6		kiss mark dating emotion heart kissing lips romance sexy بوسه حب رومانس رومانسيه رومنس سيكسي شفاه علامه قبله مشاعر موعد
+💯	0.6		hundred points 100 true a+ agree clearly definitely faithful fleek full keep perfect point score truth yup نقطه اكيد درجه ما في شك مائه بالمائه مزبوط ميه بالميه
+💢	0.6		anger symbol angry comic mad upset جنون رمز الغضب علامه غضب مجنون مشاعر
+🫯	17		fight cloud argument brawl debate disagreement ruckus wrestle اقتتال جدال جلبه خلاف شجار مشاجره مصارعه نزاع نقاش سحابه
+💥	0.6		collision bomb boom collide comic explode انفجار بوم تصادم رمز فرقع مشاعر هزل
+💫	0.6		dizzy comic shining shooting star stars تخيل حركه النجوم دوار دوخه ساطع شهاب ظريف فكاهي لامع مشاعر نجمه مستديره نجوم هزل
+💦	0.6		sweat droplets comic drip droplet drops splashing squirt water wet work workout تمرين رش شتا شتي عرق يتصبب قطرات ماء مبلل عرقا مشاعر مطر هزل
+💨	0.6		dashing away cloud comic dash fart fast go gone gotta running smoke انطلاقه جري دخان ريح سريع ضراط غيمه فساء لازم روح مشاعر هرب هزل يدخن يضرط يفسي
+🕳️	0.7		hole بخش ثقب حفره
+💬	0.6		speech balloon bubble comic dialog message sms talk text typing الخ بالونه تشات حوار دردشه رمز فقاعه كلام فكره همممم
+👁️‍🗨️	2		eye in speech bubble balloon witness تفسير حديث شاهد عين في فقاعه كلام تفسيريه
+🗨️	2		left speech bubble balloon dialog حديث حوار دردشه فقاعه كلام يسري يمني
+🗯️	0.7		right anger bubble angry balloon mad بالون جنون غضب فقاعه يمني مصدوم
+💭	1		thought balloon bubble cartoon cloud comic daydream decisions dream idea invent invention realize think thoughts wonder احلام افكار اختراع بالونه تفكير حلم فقاعه فكر فكره قرار هزل
+💤	0.6		zzz comic good goodnight night sleep sleeping sleepy tired المشاعر والوجوه الضاحكه تعب تعبان رمز ززززز شخير مشاعر مكسر مهدود نعسان نوم
+@ناس وحركات
+👋	0.6	👋🏻 👋🏼 👋🏽 👋🏾 👋🏿	waving hand bye cya g2g greetings gtg hello hey hi later outtie ttfn ttyl wave yo you اهلا الي اللقاء انظر باي بدي روح تاشير ترحيب تلويح لاحقا مرحبا هاي هلا يد باليد سلام
+🤚	3	🤚🏻 🤚🏼 🤚🏽 🤚🏾 🤚🏿	raised back of hand backhand انا ظاهر يد ظهر مرفوعه كف مرحبا مرفوع
+🖐️	0.7	🖐🏻 🖐🏼 🖐🏽 🖐🏾 🖐🏿	hand with fingers splayed finger raised stop اصبع تباعد توقف جسد سؤال كف يد مرفوعه باصابع متفرقه
+✋	0.6	✋🏻 ✋🏼 ✋🏽 ✋🏾 ✋🏿	raised hand 5 five high stop برافو توقف جسد ستوب قبضه كف مرحبا يد مرفوعه
+🖖	1	🖖🏻 🖖🏼 🖖🏽 🖖🏾 🖖🏿	vulcan salute finger hand hands اصبع تحيه فولكان جسد سبوك ستار تريك كف يد
+🫱	14	🫱🏻 🫱🏼 🫱🏽 🫱🏾 🫱🏿	rightwards hand handshake hold reach right rightward shake باتجاه اليمين يد يصافح يمين
+🫲	14	🫲🏻 🫲🏼 🫲🏽 🫲🏾 🫲🏿	leftwards hand handshake hold left leftward reach shake باتجاه اليسار يد يسار يصافح يمسك بيده اليسري
+🫳	14	🫳🏻 🫳🏼 🫳🏽 🫳🏾 🫳🏿	palm down hand dismiss drop dropped pick shoo up اسقاط تجاهل راحه يد للاسفل صرف طرد
+🫴	14	🫴🏻 🫴🏼 🫴🏽 🫴🏾 🫴🏿	palm up hand beckon catch come hold know lift me offer tell امساك باليد ايماءه التقاط تعال راحه يد للاعلي عرض
+🫷	15	🫷🏻 🫷🏼 🫷🏽 🫷🏾 🫷🏿	leftwards pushing hand block five halt high hold leftward pause push refuse slap stop wait ايقاف انتظار انتظر قليلا توقف حسبك دفع رفض كفك كفي منع مهلا يد تدفع يسارا يسار
+🫸	15	🫸🏻 🫸🏼 🫸🏽 🫸🏾 🫸🏿	rightwards pushing hand block five halt high hold pause push refuse rightward slap stop wait ايقاف انتظار انتظر تمهل توقف مؤقتا حسبك دفع رفض كفك كفي ممنوع منع مهلا يد تدفع يمينا يمين
+👌	0.6	👌🏻 👌🏼 👌🏽 👌🏾 👌🏿	ok hand awesome bet dope fleek fosho got gotcha legit okay pinch rad sure sweet three اوكي الاشخاص وايماءات موافقه الراي بالضبط تمام عظيم علامه قرص قرصه ممتاز موافق ميه يد تشير للموافقه مظبوط perfect excellent
+🤌	13	🤌🏻 🤌🏼 🤌🏽 🤌🏾 🤌🏿	pinched fingers gesture hand hold huh interrogation patience relax sarcastic ugh what zip اصابع مضمومه ايماءه باليد انتظر تهكم جسم صبرا ضم مهلا يد
+🤏	12	🤏🏻 🤏🏼 🤏🏽 🤏🏾 🤏🏿	pinching hand amount bit fingers little small sort اصابع تافه شوي صغير قليل كميه صغيره مثال مقدار ضئيل يد تشير بمقدار
+✌️	0.6	✌🏻 ✌🏼 ✌🏽 ✌🏾 ✌🏿	victory hand peace اشاره انتصار سلام علامه النصر مقص نصر يد
+🤞	3	🤞🏻 🤞🏼 🤞🏽 🤞🏾 🤞🏿	crossed fingers cross finger hand luck اصابع مشبكه امنيه اشاره انشاء الله انشالله حظ يد
+🫰	14	🫰🏻 🫰🏼 🫰🏽 🫰🏾 🫰🏿	hand with index finger and thumb crossed 3 expensive heart love money snap اموال انطباق حب غال قلب يد مع تقاطع السبابه والابهام
+🤟	5	🤟🏻 🤟🏼 🤟🏽 🤟🏾 🤟🏿	love you gesture ily fingers hand three احبك اصابع اشاره بحبك تاشير ثلاثه يد
+🤘	1	🤘🏻 🤘🏼 🤘🏽 🤘🏾 🤘🏿	sign of the horns finger hand rock on اشاره قرون اصبع الناس والاعضاء جسد روك يد
+🤙	3	🤙🏻 🤙🏼 🤙🏽 🤙🏾 🤙🏿	call me hand shaka hang loose اشاره للاتصال اتصال اتصل علي تاشير تلفنلي تلفنيلي كلمني مكالمه يد
+👈	0.6	👈🏻 👈🏼 👈🏽 👈🏾 👈🏿	backhand index pointing left finger hand point اشاره اصبع لليسار السبابه تاشير يد يسار
+👉	0.6	👉🏻 👉🏼 👉🏽 👉🏾 👉🏿	backhand index pointing right finger hand point اشاره اصبع لليمين السبابه تاشير يد يمين
+👆	0.6	👆🏻 👆🏼 👆🏽 👆🏾 👆🏿	backhand index pointing up finger hand point اشاره اصبع لاعلي السبابه تاشير فوق يد
+🖕	1	🖕🏻 🖕🏼 🖕🏽 🖕🏾 🖕🏿	middle finger hand اصبع الوسطي جسد يد
+👇	0.6	👇🏻 👇🏼 👇🏽 👇🏾 👇🏿	backhand index pointing down finger hand point ادني اسفل اشاره اصبع لاسفل السبابه تحت يد
+☝️	0.6	☝🏻 ☝🏼 ☝🏽 ☝🏾 ☝🏿	index pointing up finger hand point this اعلي اشاره اصبع تاشير جسد سبابه لاعلي يشير فوق يد
+🫵	14	🫵🏻 🫵🏼 🫵🏽 🫵🏾 🫵🏿	index pointing at the viewer finger hand poke you انت اشاره اصبع السبابه يشير الي الناظر وكز يد
+👍	0.6	👍🏻 👍🏼 👍🏽 👍🏾 👍🏿	thumbs up +1 good hand like thumb yes اعلي اوكي ابهام اشاره اصبع الاشخاص والابهام لاعلي تمام حلو عظيم علامه قبول كده موافق ميه نعم يد اوك ماشي ok okay agree
+👎	0.6	👎🏻 👎🏼 👎🏽 👎🏾 👎🏿	thumbs down 1 bad dislike good hand no nope thumb افاا اسفل ابهام رفض سيئ علامه كلا لا يعجبني ما مش منيح يد
+🫹	18	🫹🏻 🫹🏼 🫹🏽 🫹🏾 🫹🏿	leftwards thumb sign grip left neutral point that this اشاره الشمال اليسار ذلك عادي قبضه هذا الابهام الي
+🫺	18	🫺🏻 🫺🏼 🫺🏽 🫺🏾 🫺🏿	rightwards thumb sign grip neutral point right that this اشاره اليمين ذلك عادي قبضه هذا الابهام الي
+✊	0.6	✊🏻 ✊🏼 ✊🏽 ✊🏾 ✊🏿	raised fist clenched hand punch solidarity ترابط تضامن جسد قبضه يد مرفوعه وحده
+👊	0.6	👊🏻 👊🏼 👊🏽 👊🏾 👊🏿	oncoming fist absolutely agree boom bro bruh bump clenched correct hand knuckle pound punch rock ttyl اكيد بوكس صحيح ضربه قبضه يد كف
+🤛	3	🤛🏻 🤛🏼 🤛🏽 🤛🏾 🤛🏿	left facing fist leftwards بوكس قبضه لليسار يسار
+🤜	3	🤜🏻 🤜🏼 🤜🏽 🤜🏾 🤜🏿	right facing fist rightwards بوكس قبضه لليمين يد يمين
+👏	0.6	👏🏻 👏🏼 👏🏽 👏🏾 👏🏿	clapping hands applause approval awesome clap congrats congratulations excited good great hand homie job nice prayed well yay اصلي ايادي تزقيف تصفيق تصلي زقف صلاه صلي عظيم علامه مبروك يد تصفق يدان تصفقان يصلي برافو احسنت bravo
+🙌	0.6	🙌🏻 🙌🏼 🙌🏽 🙌🏾 🙌🏿	raising hands celebration gesture hand hooray praise raised اشاره احتفال اليدان تاشير تشجيع تهييص رفع اليدين احتفالا مرفوعه هيصه يد يدان
+🫶	14	🫶🏻 🫶🏼 🫶🏽 🫶🏾 🫶🏿	heart hands 3 love you احبك ايدي متشابكه علي شكل قلب حب يدان
+👐	0.6	👐🏻 👐🏼 👐🏽 👐🏾 👐🏿	open hands hand hug jazz swerve اثاره تحمس حماس عبطه عبوطه علامه فتح اليدين غمره متحمس مشوق مفتوح مفتوحه يد يدان مفتوحتان
+🤲	5	🤲🏻 🤲🏼 🤲🏽 🤲🏾 🤲🏿	palms up together cupped dua hands pray prayer wish اتمني امنيه استخاره دعاء دعوات راحتان مفتوحتان صلاه يد يدان تصليان يارب امين ادعيلي ameen
+🤝	3	🤝🏻 🤝🏼 🤝🏽 🤝🏾 🤝🏿	handshake agreement deal hand meeting shake اتفاق اجتماع صفقه مصافحه يد اتفقنا
+🙏	0.6	🙏🏻 🙏🏼 🙏🏽 🙏🏾 🙏🏿	folded hands appreciate ask beg blessed bow cmon five gesture hand high please pray thanks thx امين اداء صلاه انشاء الله اشاره انشالله استخاره ان شاء تاشير تصلي شكرا مبارك مشكور ممتن يتضرع يد يدان مضمومتان يصلي متشكر ممنون لوسمحت thank
+✍️	0.7	✍🏻 ✍🏼 ✍🏽 ✍🏾 ✍🏿	writing hand write اكتب تكتب كتابه يد كاتبه يكتب
+💅	0.6	💅🏻 💅🏼 💅🏽 💅🏾 💅🏿	nail polish bored care cosmetics done makeup manicure whatever اظافر اكلادور تجميل تهذيب زهق زهقانه ضفير طلاء مانكير مانيكور مستحضرات مناكير منكير
+🤳	3	🤳🏻 🤳🏼 🤳🏽 🤳🏾 🤳🏿	selfie camera phone سيلفي صوره ذاتيه ذاتييه كاميرا موبايل هاتف
+💪	0.6	💪🏻 💪🏼 💪🏽 💪🏾 💪🏿	flexed biceps arm beast bench bodybuilder bro curls flex gains gym jacked muscle press ripped strong weightlift تمارين جيم حامل اثقال رفع الاوزان رياضه عضلات عضله الذراع قوه قوي قويه مرنه هزل شد
+🦾	12		mechanical arm accessibility prosthetic امكانيه الوصول احتياجات خاصه ترقيع ذراع اصطناعيه صناعيه روبوت طرف صناعي يد
+🦿	12		mechanical leg accessibility prosthetic امكانيه الوصول احتياجات خاصه ترقيع رجل ركله روبوت ساق اصطناعيه صناعيه طرف صناعي
+🦵	11	🦵🏻 🦵🏼 🦵🏽 🦵🏾 🦵🏿	leg bent foot kick knee limb رجل ركبه ركل ركله ساق طرف فخذ قدم ورك
+🦶	11	🦶🏻 🦶🏼 🦶🏽 🦶🏾 🦶🏿	foot ankle feet kick stomp اقدام تعثر دس رجل رفسه ركل ركله شلوت شوطه عظام عظمه عقب قدم كاحل كعب مفصل
+👂	0.6	👂🏻 👂🏼 👂🏽 👂🏾 👂🏿	ear body ears hear hearing listen listening sound اذن استماع استمع جسم دينه سمع صوت
+🦻	12	🦻🏻 🦻🏼 🦻🏽 🦻🏾 🦻🏿	ear with hearing aid accessibility hard اداه سمع اذن مع جهاز سمعي امكانيه الوصول احتياجات خاصه سماعه ضعف السمع ضعيف طب مساعده سمعيه وجه
+👃	0.6	👃🏻 👃🏼 👃🏽 👃🏾 👃🏿	nose body noses nosey odor smell smells انف جسم حشري حشور خشم رائحه شم منخار منخور وجه
+🧠	5		brain intelligent smart حاذق دماغ ذكي مخ نخاع
+🫀	13		anatomical heart beat cardiology heartbeat organ pulse real red انسان تشريح القلب جسم دقات طب طبيب قلب عضو حقيقي مشاعر نبض وسط
+🫁	13		lungs breath breathe exhalation inhalation lung organ respiration تنفس جسم جهاز التنفس رئتان زفير شهيق عضو هواء نقي
+🦷	11		tooth dentist pearly teeth white ابيض اسنان دكتور سنان سن سنه ضرس طبيب لاليء لؤلؤ لؤلؤه لؤلؤي
+🦴	11		bone bones dog skeleton wishbone ترقوه عضمه عظام عظم عظمه كلب هيكل عظمي
+👀	0.6		eyes body eye face googly look looking omg peep see seeing اعين بص تبحلق عينان عيون نظر وجه يا الهي يبحلق يبصبص
+👁️	0.7		eye 1 body one جسد عسلي عين
+👅	0.6		tongue body lick slurp جسم لحس لحسه لسان لعق وجه
+👄	0.6		mouth beauty body kiss kissing lips lipstick براطم بوسه تقبيل جسم شفاف شفايف شفتان فم قبله وجه
+🫦	14		biting lip anxious bite fear flirt flirting kiss lipstick nervous sexy uncomfortable worried worry احمر شفاه اثاره خوف عض الشفاه قبله قلق متضايق متوتر مشغول البال مغازله
+👶	0.6	👶🏻 👶🏼 👶🏽 👶🏾 👶🏿	baby babies children goo infant newborn pregnant young اطفال بيبي حامل حبل حبله رضيع صغير طفل
+🧒	5	🧒🏻 🧒🏼 🧒🏽 🧒🏾 🧒🏿	child bright eyed grandchild kid young younger حفيد صغير طفل ولد
+👦	0.6	👦🏻 👦🏼 👦🏽 👦🏾 👦🏿	boy bright eyed child grandson kid son young younger ذكر شاب شب صبي ولد
+👧	0.6	👧🏻 👧🏼 👧🏽 👧🏾 👧🏿	girl virgo bright eyed child daughter granddaughter kid young younger zodiac انثي ابنه بنت بنتوته بنوته بنيه سيده شابه شعر مربوط طفله فتاه
+🧑	5	🧑🏻 🧑🏼 🧑🏽 🧑🏾 🧑🏿	person adult بالغ راشد شخص كبير وجه
+👱	0.6	👱🏻 👱🏼 👱🏽 👱🏾 👱🏿	person blond hair haired human اشخاص اشقر انسان رجل شخص شعر قصه وجه
+👨	0.6	👨🏻 👨🏼 👨🏽 👨🏾 👨🏿	man adult bro اخ اشقر بالغ خي رجال رجل شب شخص صاحب صبي صديق كبير
+🧔	5	🧔🏻 🧔🏼 🧔🏽 🧔🏾 🧔🏿	person beard bearded whiskers دقن شخص بلحيه مع لحيه ملتحي
+🧔‍♂️	13.1	🧔🏻‍♂️ 🧔🏼‍♂️ 🧔🏽‍♂️ 🧔🏾‍♂️ 🧔🏿‍♂️	man beard bearded whiskers رجل بلحيه مع لحيه
+🧔‍♀️	13.1	🧔🏻‍♀️ 🧔🏼‍♀️ 🧔🏽‍♀️ 🧔🏾‍♀️ 🧔🏿‍♀️	woman beard bearded whiskers امراه بلحيه مع لحيه
+👨‍🦰	11	👨🏻‍🦰 👨🏼‍🦰 👨🏽‍🦰 👨🏾‍🦰 👨🏿‍🦰	man red hair adult bro اخ اشقر بالغ خي رجال رجل شب شخص شعر احمر صاحب صبي صديق كبير
+👨‍🦱	11	👨🏻‍🦱 👨🏼‍🦱 👨🏽‍🦱 👨🏾‍🦱 👨🏿‍🦱	man curly hair adult bro اخ اشقر بالغ خي رجال رجل شب شخص شعر مجعد صاحب صبي صديق كبير
+👨‍🦳	11	👨🏻‍🦳 👨🏼‍🦳 👨🏽‍🦳 👨🏾‍🦳 👨🏿‍🦳	man white hair adult bro اخ اشقر بالغ خي رجال رجل شب شخص شعر ابيض صاحب صبي صديق كبير
+👨‍🦲	11	👨🏻‍🦲 👨🏼‍🦲 👨🏽‍🦲 👨🏾‍🦲 👨🏿‍🦲	man bald adult bro اخ اصلع اشقر بالغ خي رجال رجل شب شخص صاحب صبي صديق كبير
+👩	0.6	👩🏻 👩🏼 👩🏽 👩🏾 👩🏿	woman adult lady اشقر انثي انسه امراه بالغه سيده شخص شقراء قصه شعر كبيره
+👩‍🦰	11	👩🏻‍🦰 👩🏼‍🦰 👩🏽‍🦰 👩🏾‍🦰 👩🏿‍🦰	woman red hair adult lady اشقر انثي انسه امراه بالغه سيده شخص شعر احمر شقراء قصه كبيره
+🧑‍🦰	12.1	🧑🏻‍🦰 🧑🏼‍🦰 🧑🏽‍🦰 🧑🏾‍🦰 🧑🏿‍🦰	person red hair adult بالغ راشد شخص شعر احمر كبير وجه
+👩‍🦱	11	👩🏻‍🦱 👩🏼‍🦱 👩🏽‍🦱 👩🏾‍🦱 👩🏿‍🦱	woman curly hair adult lady اشقر انثي انسه امراه بالغه سيده شخص شعر مجعد شقراء قصه كبيره
+🧑‍🦱	12.1	🧑🏻‍🦱 🧑🏼‍🦱 🧑🏽‍🦱 🧑🏾‍🦱 🧑🏿‍🦱	person curly hair adult بالغ راشد شخص شعر مجعد كبير وجه
+👩‍🦳	11	👩🏻‍🦳 👩🏼‍🦳 👩🏽‍🦳 👩🏾‍🦳 👩🏿‍🦳	woman white hair adult lady اشقر انثي انسه امراه بالغه سيده شخص شعر ابيض شقراء قصه كبيره
+🧑‍🦳	12.1	🧑🏻‍🦳 🧑🏼‍🦳 🧑🏽‍🦳 🧑🏾‍🦳 🧑🏿‍🦳	person white hair adult بالغ راشد شخص شعر ابيض كبير وجه
+👩‍🦲	11	👩🏻‍🦲 👩🏼‍🦲 👩🏽‍🦲 👩🏾‍🦲 👩🏿‍🦲	woman bald adult lady اشقر اصلع انثي انسه امراه بالغه سيده شخص شقراء قصه شعر كبيره
+🧑‍🦲	12.1	🧑🏻‍🦲 🧑🏼‍🦲 🧑🏽‍🦲 🧑🏾‍🦲 🧑🏿‍🦲	person bald adult اصلع بالغ راشد شخص كبير وجه
+👱‍♀️	4	👱🏻‍♀️ 👱🏼‍♀️ 👱🏽‍♀️ 👱🏾‍♀️ 👱🏿‍♀️	woman blond hair haired blonde امراه شقراء الشعر سيده
+👱‍♂️	4	👱🏻‍♂️ 👱🏼‍♂️ 👱🏽‍♂️ 👱🏾‍♂️ 👱🏿‍♂️	man blond hair haired اشقر رجل الشعر
+🧓	5	🧓🏻 🧓🏼 🧓🏽 🧓🏾 🧓🏿	older person adult elderly grandparent old wise بالغ اكبر في السن جد ختيار رجل شايب شيخ عجوز كبير كهل
+👴	0.6	👴🏻 👴🏼 👴🏽 👴🏾 👴🏿	old man adult bald elderly gramps grandfather grandpa wise اشخاص جد جدو رجل سيدي شخص عجوز كهل
+👵	0.6	👵🏻 👵🏼 👵🏽 👵🏾 👵🏿	old woman adult elderly grandma grandmother granny lady wise اشخاص امراه تيتا جده جدتي حكيمه ختياره ستي سيده شقراء عجوز
+🙍	0.6	🙍🏻 🙍🏼 🙍🏽 🙍🏾 🙍🏿	person frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset اشخاص اشاره امراه حزين ساخط سيده شخص عابس محبط منزعج
+🙍‍♂️	4	🙍🏻‍♂️ 🙍🏼‍♂️ 🙍🏽‍♂️ 🙍🏾‍♂️ 🙍🏿‍♂️	man frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset اشاره تاشير رجل عابس عاقد الحاجبين عبوس غاضب غضبان متجهم مقطب الجبين
+🙍‍♀️	4	🙍🏻‍♀️ 🙍🏼‍♀️ 🙍🏽‍♀️ 🙍🏾‍♀️ 🙍🏿‍♀️	woman frowning annoyed disappointed disgruntled disturbed frown frustrated gesture irritated upset عبوسه متجهمه مقطبه الجبين
+🙎	0.6	🙎🏻 🙎🏼 🙎🏽 🙎🏾 🙎🏿	person pouting disappointed downtrodden frown grimace scowl sulk upset whine اشخاص اشاره امراه تجهم حزين خيبه امل سيده شخص متجهم عابس متجهمه منزعج
+🙎‍♂️	4	🙎🏻‍♂️ 🙎🏼‍♂️ 🙎🏽‍♂️ 🙎🏾‍♂️ 🙎🏿‍♂️	man pouting disappointed downtrodden frown grimace scowl sulk upset whine تاشير رجل عابس عاقد الحاجبين عبوس متجهم مقطب الجبين
+🙎‍♀️	4	🙎🏻‍♀️ 🙎🏼‍♀️ 🙎🏽‍♀️ 🙎🏾‍♀️ 🙎🏿‍♀️	woman pouting disappointed downtrodden frown grimace scowl sulk upset whine سيده عابسه عبوسه متجهمه مقطبه الجبين
+🙅	0.6	🙅🏻 🙅🏼 🙅🏽 🙅🏾 🙅🏿	person gesturing no forbidden gesture hand not prohibit اشخاص امر سيء اشاره رفض امراه توقف سيده كاراتيه كفايه لا ممنوع يد
+🙅‍♂️	4	🙅🏻‍♂️ 🙅🏼‍♂️ 🙅🏽‍♂️ 🙅🏾‍♂️ 🙅🏿‍♂️	man gesturing no forbidden gesture hand not prohibit اشاره رفض تاشير غير موافق كلا لا محظور ممنوع يد
+🙅‍♀️	4	🙅🏻‍♀️ 🙅🏼‍♀️ 🙅🏽‍♀️ 🙅🏾‍♀️ 🙅🏿‍♀️	woman gesturing no forbidden gesture hand not prohibit اشاره رفض غير موافقه
+🙆	0.6	🙆🏻 🙆🏼 🙆🏽 🙆🏾 🙆🏿	person gesturing ok exercise gesture hand omg اشخاص اشاره تمرين مضبوط موافقه نعم وجه يا الهي الله يد
+🙆‍♂️	4	🙆🏻‍♂️ 🙆🏼‍♂️ 🙆🏽‍♂️ 🙆🏾‍♂️ 🙆🏿‍♂️	man gesturing ok exercise gesture hand omg او كي اشاره موافقه تاشير تمرين رجل موافق يا الهي الله يتمرن
+🙆‍♀️	4	🙆🏻‍♀️ 🙆🏼‍♀️ 🙆🏽‍♀️ 🙆🏾‍♀️ 🙆🏿‍♀️	woman gesturing ok exercise gesture hand omg اشاره موافقه
+💁	0.6	💁🏻 💁🏼 💁🏽 💁🏾 💁🏿	person tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever اشخاص امراه بجديه بقشيش حركه الشعر سخريه شخص بيد مائله كف لا يهمني مساعده معلومات يد
+💁‍♂️	4	💁🏻‍♂️ 💁🏼‍♂️ 💁🏽‍♂️ 💁🏾‍♂️ 💁🏿‍♂️	man tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever ثرثره ديفا رجل بيد مائله ساخر سخريه كف كفتوح مساعده معلومات يد
+💁‍♀️	4	💁🏻‍♀️ 💁🏼‍♀️ 💁🏽‍♀️ 💁🏾‍♀️ 💁🏿‍♀️	woman tipping hand fetch flick flip gossip sarcasm sarcastic sassy seriously whatever سيده بيد مائله يد
+🙋	0.6	🙋🏻 🙋🏼 🙋🏽 🙋🏾 🙋🏿	person raising hand gesture here know me pick question raise اشخاص اعرف انا اشاره امراه رفع اليد سؤال سعاده سيده شخص يرفع يده هنا يد
+🙋‍♂️	4	🙋🏻‍♂️ 🙋🏼‍♂️ 🙋🏽‍♂️ 🙋🏾‍♂️ 🙋🏿‍♂️	man raising hand gesture here know me pick question raise اجيب اسئله اعرف انا اشاره تاشير جواب رجل يرفع يده سؤال شخص معرفه يد مرفوعه
+🙋‍♀️	4	🙋🏻‍♀️ 🙋🏼‍♀️ 🙋🏽‍♀️ 🙋🏾‍♀️ 🙋🏿‍♀️	woman raising hand gesture here know me pick question raise سيده ترفع يدها يد مرفوعه
+🧏	12	🧏🏻 🧏🏼 🧏🏽 🧏🏾 🧏🏿	deaf person accessibility ear gesture hear اذن اصم امكانيه الوصول احتياجات خاصه سماع شخص صمم ضعف السمع ضعيف لا اسمعك ينصت
+🧏‍♂️	12	🧏🏻‍♂️ 🧏🏼‍♂️ 🧏🏽‍♂️ 🧏🏾‍♂️ 🧏🏿‍♂️	deaf man accessibility ear gesture hear اصم رجل صمم
+🧏‍♀️	12	🧏🏻‍♀️ 🧏🏼‍♀️ 🧏🏽‍♀️ 🧏🏾‍♀️ 🧏🏿‍♀️	deaf woman accessibility ear gesture hear سيده صماء صمم
+🙇	0.6	🙇🏻 🙇🏼 🙇🏽 🙇🏾 🙇🏿	person bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry اسف اشخاص اشاره اعتذار انحناء شديد تامل رافه رجل ينحني شخص يتاسف اعتذارا ندم يغفر
+🙇‍♂️	4	🙇🏻‍♂️ 🙇🏼‍♂️ 🙇🏽‍♂️ 🙇🏾‍♂️ 🙇🏿‍♂️	man bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry امتنان انحناء رجل ينحني اعتذارا ركوع
+🙇‍♀️	4	🙇🏻‍♀️ 🙇🏼‍♀️ 🙇🏽‍♀️ 🙇🏾‍♀️ 🙇🏿‍♀️	woman bowing apology ask beg bow favor forgive gesture meditate meditation pity regret sorry اسف اشاره اعتذار اعتذر امتنان امراه انحناء تامل راكع ركوع سوري سيده تنحني اعتذارا
+🤦	3	🤦🏻 🤦🏼 🤦🏽 🤦🏾 🤦🏿	person facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh اشخاص احباط راحه يد سخط شخص محبط صدمه لا اعتقد ذلك ليس مجددا يا الهي
+🤦‍♂️	4	🤦🏻‍♂️ 🤦🏼‍♂️ 🤦🏽‍♂️ 🤦🏾‍♂️ 🤦🏿‍♂️	man facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh اشخاص احباط السخط رجل يشعر باحباط صدمه عدم تصديق لا اصدق ليس مجددا وضع اليد علي الوجه يا الهي
+🤦‍♀️	4	🤦🏻‍♀️ 🤦🏼‍♀️ 🤦🏽‍♀️ 🤦🏾‍♀️ 🤦🏿‍♀️	woman facepalming again bewilder disbelief exasperation facepalm no not oh omg shock smh اشخاص احباط السخط امراه حيره سيده تشعر باحباط صدمه عدم تصديق لا ليس مجددا يا الهي
+🤷	3	🤷🏻 🤷🏼 🤷🏽 🤷🏾 🤷🏿	person shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who اشخاص ايا كان احتمال جهل ربما شك لا اعرف مبالاه يوجد فرق من يدري هزه الكتف
+🤷‍♂️	4	🤷🏻‍♂️ 🤷🏼‍♂️ 🤷🏽‍♂️ 🤷🏾‍♂️ 🤷🏿‍♂️	man shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who اشخاص ايا كان استهجان ربما رجل لا يبالي اعرف مبالاه يهمني ما بعرف من يدري هز الكتف
+🤷‍♀️	4	🤷🏻‍♀️ 🤷🏼‍♀️ 🤷🏽‍♀️ 🤷🏾‍♀️ 🤷🏿‍♀️	woman shrugging doubt dunno guess idk ignorance indifference knows maybe shrug whatever who اشخاص ايا كان استهجان امراه ربما سيده لا تبالي شك اعلم مبالاه يهم ما بعرف من يدري هز الكتف
+🧑‍⚕️	12.1	🧑🏻‍⚕️ 🧑🏼‍⚕️ 🧑🏽‍⚕️ 🧑🏾‍⚕️ 🧑🏿‍⚕️	health worker doctor healthcare nurse therapist رعايه صحيه طبيب معالج ممرض موظف بقطاع الصحه
+👨‍⚕️	4	👨🏻‍⚕️ 👨🏼‍⚕️ 👨🏽‍⚕️ 👨🏾‍⚕️ 👨🏿‍⚕️	man health worker doctor healthcare nurse therapist دكتور رجل رعايه صحيه طبيب عامل بقطاع الصحه معالج ممرض
+👩‍⚕️	4	👩🏻‍⚕️ 👩🏼‍⚕️ 👩🏽‍⚕️ 👩🏾‍⚕️ 👩🏿‍⚕️	woman health worker doctor healthcare nurse therapist امراه دكتوره رعايه صحيه طبيبه عامله بقطاع الصحه معالجه ممرضه
+🧑‍🎓	12.1	🧑🏻‍🎓 🧑🏼‍🎓 🧑🏽‍🎓 🧑🏾‍🎓 🧑🏿‍🎓	student graduate خريج طالب
+👨‍🎓	4	👨🏻‍🎓 👨🏼‍🎓 👨🏽‍🎓 👨🏾‍🎓 👨🏿‍🎓	man student graduate تلميذ خريج رجل طالب
+👩‍🎓	4	👩🏻‍🎓 👩🏼‍🎓 👩🏽‍🎓 👩🏾‍🎓 👩🏿‍🎓	woman student graduate امراه تخرج تلميذه خريجه سيده طالبه
+🧑‍🏫	12.1	🧑🏻‍🏫 🧑🏼‍🏫 🧑🏽‍🏫 🧑🏾‍🏫 🧑🏿‍🏫	teacher instructor lecturer professor استاذ مدرس معلم
+👨‍🏫	4	👨🏻‍🏫 👨🏼‍🏫 👨🏽‍🏫 👨🏾‍🏫 👨🏿‍🏫	man teacher instructor lecturer professor استاذ جامعي بروفسور رجل مدرس مربي معلم
+👩‍🏫	4	👩🏻‍🏫 👩🏼‍🏫 👩🏽‍🏫 👩🏾‍🏫 👩🏿‍🏫	woman teacher instructor lecturer professor استاذه جامعيه امراه سيده مدرسه مربيه معلمه نظارات
+🧑‍⚖️	12.1	🧑🏻‍⚖️ 🧑🏼‍⚖️ 🧑🏽‍⚖️ 🧑🏾‍⚖️ 🧑🏿‍⚖️	judge justice law scales عداله عدل قاضي
+👨‍⚖️	4	👨🏻‍⚖️ 👨🏼‍⚖️ 👨🏽‍⚖️ 👨🏾‍⚖️ 👨🏿‍⚖️	man judge justice law scales رجل عداله عدل قاض
+👩‍⚖️	4	👩🏻‍⚖️ 👩🏼‍⚖️ 👩🏽‍⚖️ 👩🏾‍⚖️ 👩🏿‍⚖️	woman judge justice law scales امراه عداله عدل قاضيه
+🧑‍🌾	12.1	🧑🏻‍🌾 🧑🏼‍🌾 🧑🏽‍🌾 🧑🏾‍🌾 🧑🏿‍🌾	farmer gardener rancher عامل زراعي فلاح مزارع منسق حدائق
+👨‍🌾	4	👨🏻‍🌾 👨🏼‍🌾 👨🏽‍🌾 👨🏾‍🌾 👨🏿‍🌾	man farmer gardener rancher رجل عامل زراعي فلاح مزارع منسق حدائق
+👩‍🌾	4	👩🏻‍🌾 👩🏼‍🌾 👩🏽‍🌾 👩🏾‍🌾 👩🏿‍🌾	woman farmer gardener rancher امراه سيده عامله زراعيه فلاحه مزارعه منسقه حدائق
+🧑‍🍳	12.1	🧑🏻‍🍳 🧑🏼‍🍳 🧑🏽‍🍳 🧑🏾‍🍳 🧑🏿‍🍳	cook chef شيف طاه طاهي طباخ
+👨‍🍳	4	👨🏻‍🍳 👨🏼‍🍳 👨🏽‍🍳 👨🏾‍🍳 👨🏿‍🍳	man cook chef رجل شيف طاه طباخ طبخ
+👩‍🍳	4	👩🏻‍🍳 👩🏼‍🍳 👩🏽‍🍳 👩🏾‍🍳 👩🏿‍🍳	woman cook chef امراه سيده شيف طاهيه طباخه
+🧑‍🔧	12.1	🧑🏻‍🔧 🧑🏼‍🔧 🧑🏽‍🔧 🧑🏾‍🔧 🧑🏿‍🔧	mechanic electrician plumber tradesperson تاجر حرفي خبير ميكانيكي سباك كهربائي
+👨‍🔧	4	👨🏻‍🔧 👨🏼‍🔧 👨🏽‍🔧 👨🏾‍🔧 👨🏿‍🔧	man mechanic electrician plumber tradesperson حرفي سمكري سنغري سنكري عامل ميكانيسيان ميكانيكي
+👩‍🔧	4	👩🏻‍🔧 👩🏼‍🔧 👩🏽‍🔧 👩🏾‍🔧 👩🏿‍🔧	woman mechanic electrician plumber tradesperson امراه حرفيه سمكريه سيده عامله كهربائيه مهنيه ميكانيكيه
+🧑‍🏭	12.1	🧑🏻‍🏭 🧑🏼‍🏭 🧑🏽‍🏭 🧑🏾‍🏭 🧑🏿‍🏭	factory worker assembly industrial تجميع صناعه عامل في مصنع
+👨‍🏭	4	👨🏻‍🏭 👨🏼‍🏭 👨🏽‍🏭 👨🏾‍🏭 👨🏿‍🏭	man factory worker assembly industrial تجميع رجل صناعه عامل مصنع
+👩‍🏭	4	👩🏻‍🏭 👩🏼‍🏭 👩🏽‍🏭 👩🏾‍🏭 👩🏿‍🏭	woman factory worker assembly industrial امراه تجميع سيده صناعه عامله مصنع
+🧑‍💼	12.1	🧑🏻‍💼 🧑🏼‍💼 🧑🏽‍💼 🧑🏾‍💼 🧑🏿‍💼	office worker architect business manager white collar شركه مدير مهندس موظف مكتب
+👨‍💼	4	👨🏻‍💼 👨🏼‍💼 👨🏽‍💼 👨🏾‍💼 👨🏿‍💼	man office worker architect business manager white collar رجل شركه مدير مكتب مهندس موظف
+👩‍💼	4	👩🏻‍💼 👩🏼‍💼 👩🏽‍💼 👩🏾‍💼 👩🏿‍💼	woman office worker architect business manager white collar امراه سيده شركه مديره مكتب مهندسه موظفه
+🧑‍🔬	12.1	🧑🏻‍🔬 🧑🏼‍🔬 🧑🏽‍🔬 🧑🏾‍🔬 🧑🏿‍🔬	scientist biologist chemist engineer mathematician physicist بيولوجي عالم فيزيائي كيميائي مهندس
+👨‍🔬	4	👨🏻‍🔬 👨🏼‍🔬 👨🏽‍🔬 👨🏾‍🔬 👨🏿‍🔬	man scientist biologist chemist engineer mathematician physicist بيولوجي رجل رياضي رياضيات عالم فيزيائي كيميائي مهندس
+👩‍🔬	4	👩🏻‍🔬 👩🏼‍🔬 👩🏽‍🔬 👩🏾‍🔬 👩🏿‍🔬	woman scientist biologist chemist engineer mathematician physicist امراه بيولوجيه سيده عالمه فيزيائيه كيميائيه مهندسه
+🧑‍💻	12.1	🧑🏻‍💻 🧑🏼‍💻 🧑🏽‍💻 🧑🏾‍💻 🧑🏿‍💻	technologist coder computer developer inventor software تقني خبير تكنولوجيا عالم مبرمج مصمم اكواد
+👨‍💻	4	👨🏻‍💻 👨🏼‍💻 👨🏽‍💻 👨🏾‍💻 👨🏿‍💻	man technologist coder computer developer inventor software تقني خبير تكنولوجي رجل عالم تكنولوجيا كمبيوتر مبتكر مبرمج مخترع مصمم اكواد
+👩‍💻	4	👩🏻‍💻 👩🏼‍💻 👩🏽‍💻 👩🏾‍💻 👩🏿‍💻	woman technologist coder computer developer inventor software امراه تقنيه خبيره تكنولوجيا سيده عالمه كمبيوتر مبتكره مبرمجه مخترعه مصممه اكواد
+🧑‍🎤	12.1	🧑🏻‍🎤 🧑🏼‍🎤 🧑🏽‍🎤 🧑🏾‍🎤 🧑🏿‍🎤	singer actor entertainer rock rockstar star استعراضي فنان مطرب مغني نجم
+👨‍🎤	4	👨🏻‍🎤 👨🏼‍🎤 👨🏽‍🎤 👨🏾‍🎤 👨🏿‍🎤	man singer actor entertainer rock rockstar star رجل روك مطرب مغني ممثل نجم وان مان شو
+👩‍🎤	4	👩🏻‍🎤 👩🏼‍🎤 👩🏽‍🎤 👩🏾‍🎤 👩🏿‍🎤	woman singer actor entertainer rock rockstar star امراه سيده مطربه مغنيه ممثله نجمه
+🧑‍🎨	12.1	🧑🏻‍🎨 🧑🏼‍🎨 🧑🏽‍🎨 🧑🏾‍🎨 🧑🏿‍🎨	artist palette رسام فنان رسم
+👨‍🎨	4	👨🏻‍🎨 👨🏼‍🎨 👨🏽‍🎨 👨🏾‍🎨 👨🏿‍🎨	man artist palette الوان باليت تلوين رجل رسام فنان
+👩‍🎨	4	👩🏻‍🎨 👩🏼‍🎨 👩🏽‍🎨 👩🏾‍🎨 👩🏿‍🎨	woman artist palette الوان امراه رسامه سيده فنانه
+🧑‍✈️	12.1	🧑🏻‍✈️ 🧑🏼‍✈️ 🧑🏽‍✈️ 🧑🏾‍✈️ 🧑🏿‍✈️	pilot plane ربان طائره طيار
+👨‍✈️	4	👨🏻‍✈️ 👨🏼‍✈️ 👨🏽‍✈️ 👨🏾‍✈️ 👨🏿‍✈️	man pilot plane ربان طائره رجل طيار قائد كابتن كبتن مسافر
+👩‍✈️	4	👩🏻‍✈️ 👩🏼‍✈️ 👩🏽‍✈️ 👩🏾‍✈️ 👩🏿‍✈️	woman pilot plane امراه ربانه طائره طياره طيرجيه قائده كابتن كبتن مسافره
+🧑‍🚀	12.1	🧑🏻‍🚀 🧑🏼‍🚀 🧑🏽‍🚀 🧑🏾‍🚀 🧑🏿‍🚀	astronaut rocket space رائد الفضاء فضاء صاروخ
+👨‍🚀	4	👨🏻‍🚀 👨🏼‍🚀 👨🏽‍🚀 👨🏾‍🚀 👨🏿‍🚀	man astronaut rocket space رائد فضاء رجل صاروخ عالم ملاح
+👩‍🚀	4	👩🏻‍🚀 👩🏼‍🚀 👩🏽‍🚀 👩🏾‍🚀 👩🏿‍🚀	woman astronaut rocket space امراه رائده فضاء سيده ملاحه
+🧑‍🚒	12.1	🧑🏻‍🚒 🧑🏼‍🚒 🧑🏽‍🚒 🧑🏾‍🚒 🧑🏿‍🚒	firefighter fire firetruck اطفائي عربه اطفاء
+👨‍🚒	4	👨🏻‍🚒 👨🏼‍🚒 👨🏽‍🚒 👨🏾‍🚒 👨🏿‍🚒	man firefighter fire firetruck اطفاء اطفئجي اطفائيه حريق رجل مطافئ عامل
+👩‍🚒	4	👩🏻‍🚒 👩🏼‍🚒 👩🏽‍🚒 👩🏾‍🚒 👩🏿‍🚒	woman firefighter fire firetruck اطفاجيه اطفائيه امراه حريق سيده اطفاء مطافئ عامله
+👮	0.6	👮🏻 👮🏼 👮🏽 👮🏾 👮🏿	police officer apprehend arrest citation cop law over pulled undercover اشخاص اعتقال القانون درك رجل شرطه شرطي ضابط
+👮‍♂️	4	👮🏻‍♂️ 👮🏼‍♂️ 👮🏽‍♂️ 👮🏾‍♂️ 👮🏿‍♂️	man police officer apprehend arrest citation cop law over pulled undercover شرطه شرطي ضابط
+👮‍♀️	4	👮🏻‍♀️ 👮🏼‍♀️ 👮🏽‍♀️ 👮🏾‍♀️ 👮🏿‍♀️	woman police officer apprehend arrest citation cop law over pulled undercover اشخاص اعتقال القانون امراه توقيف جندرمه درك شرطه شرطيه ضابطه
+🕵️	0.7	🕵🏻 🕵🏼 🕵🏽 🕵🏾 🕵🏿	detective sleuth spy المحقق وحيد جاسوس رجل شخص يحقق عميل مباحث محقق مفتش
+🕵️‍♂️	4	🕵🏻‍♂️ 🕵🏼‍♂️ 🕵🏽‍♂️ 🕵🏾‍♂️ 🕵🏿‍♂️	man detective sleuth spy تحقيق سري رجل مباحث محقق
+🕵️‍♀️	4	🕵🏻‍♀️ 🕵🏼‍♀️ 🕵🏽‍♀️ 🕵🏾‍♀️ 🕵🏿‍♀️	woman detective sleuth spy امراه بوليس سري تحقيق جاسوسه جندرمه درك سيده مباحث محققه
+💂	0.6	💂🏻 💂🏼 💂🏽 💂🏾 💂🏿	guard buckingham helmet london palace بكنغهام حارس خفير خوذه درك رجل لندن
+💂‍♂️	4	💂🏻‍♂️ 💂🏼‍♂️ 💂🏽‍♂️ 💂🏾‍♂️ 💂🏿‍♂️	man guard buckingham helmet london palace حارس خفير رجل حراسه
+💂‍♀️	4	💂🏻‍♀️ 💂🏼‍♀️ 💂🏽‍♀️ 💂🏾‍♀️ 💂🏿‍♀️	woman guard buckingham helmet london palace امراه باكينغهام حارسه حرس خفيره لندن
+🥷	13	🥷🏻 🥷🏼 🥷🏽 🥷🏾 🥷🏿	ninja assassin fight fighter hidden person secret skills sly soldier stealth war خفي شخص متخف متخفي محارب مقاتل مقنع نينجا
+👷	0.6	👷🏻 👷🏼 👷🏽 👷🏾 👷🏿	construction worker build fix hardhat hat man person rebuild remodel repair work اشخاص اصلاح بناء خوذه رجل شخص يعمل في البناء شغل عامل عمل قبعه معمرجي
+👷‍♂️	4	👷🏻‍♂️ 👷🏼‍♂️ 👷🏽‍♂️ 👷🏾‍♂️ 👷🏿‍♂️	man construction worker build fix hardhat hat rebuild remodel repair work بناء تشييد عامل
+👷‍♀️	4	👷🏻‍♀️ 👷🏼‍♀️ 👷🏽‍♀️ 👷🏾‍♀️ 👷🏿‍♀️	woman construction worker build fix hardhat hat man rebuild remodel repair work امراه بناء تشييد شغل عامله عمل معمرجيه
+🫅	14	🫅🏻 🫅🏼 🫅🏽 🫅🏾 🫅🏿	person with crown monarch noble regal royal royalty اسره ملكيه تاج شخص يرتدي تاجا عرش ملك ملكه
+🤴	3	🤴🏻 🤴🏼 🤴🏽 🤴🏾 🤴🏿	prince crown fairy fairytale fantasy king royal royalty tale امير برنس رجل سمو ملكي
+👸	0.6	👸🏻 👸🏼 👸🏽 👸🏾 👸🏿	princess crown fairy fairytale fantasy queen royal royalty tale اشخاص اميره تاج حدوته خرافه قصه ملكه
+👳	0.6	👳🏻 👳🏼 👳🏽 👳🏾 👳🏿	person wearing turban اشخاص رجل بعمامه يرتدي عمامه شخص متعمم شيخ يتعمم
+👳‍♂️	4	👳🏻‍♂️ 👳🏼‍♂️ 👳🏽‍♂️ 👳🏾‍♂️ 👳🏿‍♂️	man wearing turban رجل يرتدي عمامه
+👳‍♀️	4	👳🏻‍♀️ 👳🏼‍♀️ 👳🏽‍♀️ 👳🏾‍♀️ 👳🏿‍♀️	woman wearing turban امراه سيده ترتدي عمامه
+👲	0.6	👲🏻 👲🏼 👲🏽 👲🏾 👲🏿	person with skullcap chinese cap gua guapi hat mao pi اشخاص رجل بعمامه صينيه يرتدي قبعه غوا بي ماو قلنسوه
+🧕	5	🧕🏻 🧕🏼 🧕🏽 🧕🏾 🧕🏿	woman with headscarf bandana head hijab kerchief mantilla tichel امراه محجبه حجاب متحجبه
+🤵	3	🤵🏻 🤵🏼 🤵🏽 🤵🏾 🤵🏿	person in tuxedo formal wedding بدله رجل بملابس سهره زوج شخص ببدله رسميه في عريس ملابس
+🤵‍♂️	13	🤵🏻‍♂️ 🤵🏼‍♂️ 🤵🏽‍♂️ 🤵🏾‍♂️ 🤵🏿‍♂️	man in tuxedo formal groom wedding بدله رسميه رجل في يرتدي
+🤵‍♀️	13	🤵🏻‍♀️ 🤵🏼‍♀️ 🤵🏽‍♀️ 🤵🏾‍♀️ 🤵🏿‍♀️	woman in tuxedo formal wedding امراه ببدله رسميه ترتدي بدله
+👰	0.6	👰🏻 👰🏼 👰🏽 👰🏾 👰🏿	person with veil wedding اشخاص امراه حجاب زفاف زواج زوجه سيده طرحه عرس عروس بحجاب بطرحه
+👰‍♂️	13	👰🏻‍♂️ 👰🏼‍♂️ 👰🏽‍♂️ 👰🏾‍♂️ 👰🏿‍♂️	man with veil wedding رجل بطرحه يرتدي طرحه
+👰‍♀️	13	👰🏻‍♀️ 👰🏼‍♀️ 👰🏽‍♀️ 👰🏾‍♀️ 👰🏿‍♀️	woman with veil bride wedding امراه بطرحه ترتدي طرحه
+🤰	3	🤰🏻 🤰🏼 🤰🏽 🤰🏾 🤰🏿	pregnant woman امراه بيبي حامل حبل حبله سيده
+🫃	14	🫃🏻 🫃🏼 🫃🏽 🫃🏾 🫃🏿	pregnant man belly bloated full overeat بطن حامل رجل ممتلئ منتفخ
+🫄	14	🫄🏻 🫄🏼 🫄🏽 🫄🏾 🫄🏿	pregnant person belly bloated full overeat stuffed بطن حامل شخص ممتلئ منتفخ
+🤱	5	🤱🏻 🤱🏼 🤱🏽 🤱🏾 🤱🏿	breast feeding baby mom mother nursing woman ام امومه ترضيع رضاعه رضيع شخص صدر طفل مرضعه
+👩‍🍼	13	👩🏻‍🍼 👩🏼‍🍼 👩🏽‍🍼 👩🏾‍🍼 👩🏿‍🍼	woman feeding baby feed mom mother nanny newborn nursing امومه امراه ترضع طفلا تغذيه حليب رضاعه رضيع رعايه شخص طفل مولود
+👨‍🍼	13	👨🏻‍🍼 👨🏼‍🍼 👨🏽‍🍼 👨🏾‍🍼 👨🏿‍🍼	man feeding baby dad father feed nanny newborn nursing ابوه امومه تربيه رجل يرضع طفلا رضاعه رضيع رعايه شخص طفل مولود
+🧑‍🍼	13	🧑🏻‍🍼 🧑🏼‍🍼 🧑🏽‍🍼 🧑🏾‍🍼 🧑🏿‍🍼	person feeding baby feed nanny newborn nursing parent ابوه امومه تربيه رضاعه رضيع رعايه شخص يرضع طفلا طفل مرضعه مولود
+👼	0.6	👼🏻 👼🏼 👼🏽 👼🏾 👼🏿	baby angel church face fairy fairytale fantasy tale حدوته خرافه طفل ملاك قصه كنيسه وجه
+🎅	0.6	🎅🏻 🎅🏼 🎅🏽 🎅🏾 🎅🏿	santa claus christmas celebration fairy fantasy father holiday merry tale xmas بابا نويل حدوته خرافه سانتا كلوز عيد الميلاد قصه
+🤶	3	🤶🏻 🤶🏼 🤶🏽 🤶🏾 🤶🏿	mrs claus christmas celebration fairy fantasy holiday merry mother santa tale xmas ام سانتا كلوز سيده عيد الميلاد كريسماس ماما نويل
+🧑‍🎄	13	🧑🏻‍🎄 🧑🏼‍🎄 🧑🏽‍🎄 🧑🏾‍🎄 🧑🏿‍🎄	mx claus christmas celebration fairy fantasy holiday merry santa tale xmas امنيات بابا نويل بهجه راس السنه سانتا كلوز شخص عام جديد عيد الميلاد كريسماس هدايا
+🦸	11	🦸🏻 🦸🏼 🦸🏽 🦸🏾 🦸🏿	superhero good hero superpower باتمان بطل بطله خارق سوبرمان سوبرهيرو طيب قوه خارقه قوي منقذ
+🦸‍♂️	11	🦸🏻‍♂️ 🦸🏼‍♂️ 🦸🏽‍♂️ 🦸🏾‍♂️ 🦸🏿‍♂️	man superhero good hero superpower بطل خارق رجل طيب قوه خارقه
+🦸‍♀️	11	🦸🏻‍♀️ 🦸🏼‍♀️ 🦸🏽‍♀️ 🦸🏾‍♀️ 🦸🏿‍♀️	woman superhero good hero heroine superpower بطل بطله خارقه سيده طيب قوه
+🦹	11	🦹🏻 🦹🏼 🦹🏽 🦹🏾 🦹🏿	supervillain bad criminal evil superpower villain اشخاص اجرامي بطل جريمه خارق سيء شر شرير شريره قوه خارقه قوي مؤذ مجرم هيرو
+🦹‍♂️	11	🦹🏻‍♂️ 🦹🏼‍♂️ 🦹🏽‍♂️ 🦹🏾‍♂️ 🦹🏿‍♂️	man supervillain bad criminal evil superpower villain جريمه رجل شر شرير خارق قوه خارقه مجرم
+🦹‍♀️	11	🦹🏻‍♀️ 🦹🏼‍♀️ 🦹🏽‍♀️ 🦹🏾‍♀️ 🦹🏿‍♀️	woman supervillain bad criminal evil superpower villain جريمه شر شريره خارقه قوه مجرمه
+🧙	5	🧙🏻 🧙🏼 🧙🏽 🧙🏾 🧙🏿	mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard اساطير اشخاص تعويذه حكايات ساحر سحر سحره شعوذه عراب عراف مشعوذ
+🧙‍♂️	5	🧙🏻‍♂️ 🧙🏼‍♂️ 🧙🏽‍♂️ 🧙🏾‍♂️ 🧙🏿‍♂️	man mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard ساحر
+🧙‍♀️	5	🧙🏻‍♀️ 🧙🏼‍♀️ 🧙🏽‍♀️ 🧙🏾‍♀️ 🧙🏿‍♀️	woman mage fantasy magic play sorcerer sorceress sorcery spell summon witch wizard ساحره
+🧚	5	🧚🏻 🧚🏼 🧚🏽 🧚🏾 🧚🏿	fairy fairytale fantasy myth person pixie tale wings اجنحه اساطير اشخاص بيتر بان تنه ورنه جنيه خياليه حكايات عرابه
+🧚‍♂️	5	🧚🏻‍♂️ 🧚🏼‍♂️ 🧚🏽‍♂️ 🧚🏾‍♂️ 🧚🏿‍♂️	man fairy oberon puck fairytale fantasy myth person pixie tale wings جني
+🧚‍♀️	5	🧚🏻‍♀️ 🧚🏼‍♀️ 🧚🏽‍♀️ 🧚🏾‍♀️ 🧚🏿‍♀️	woman fairy titania fairytale fantasy myth person pixie tale wings جنيه
+🧛	5	🧛🏻 🧛🏼 🧛🏽 🧛🏾 🧛🏿	vampire dracula blood fangs halloween scary supernatural teeth undead اساطير اسنان اشخاص انياب خيال دراكولا دم فامباير مصاص دماء
+🧛‍♂️	5	🧛🏻‍♂️ 🧛🏼‍♂️ 🧛🏽‍♂️ 🧛🏾‍♂️ 🧛🏿‍♂️	man vampire blood fangs halloween scary supernatural teeth undead مصاص دماء
+🧛‍♀️	5	🧛🏻‍♀️ 🧛🏼‍♀️ 🧛🏽‍♀️ 🧛🏾‍♀️ 🧛🏿‍♀️	woman vampire blood fangs halloween scary supernatural teeth undead مصاصه دماء
+🧜	5	🧜🏻 🧜🏼 🧜🏽 🧜🏾 🧜🏿	merperson creature fairytale folklore ocean sea siren trident اشخاص جنيه بحر حكايات حوريه عروس البحر فولكلور قصص خياليه كائن بحري بجسد بشري وذيل سمكه مخلوق
+🧜‍♂️	5	🧜🏻‍♂️ 🧜🏼‍♂️ 🧜🏽‍♂️ 🧜🏾‍♂️ 🧜🏿‍♂️	merman neptune poseidon triton creature fairytale folklore ocean sea siren trident مخلوق له جسد رجل وذيل سمكه
+🧜‍♀️	5	🧜🏻‍♀️ 🧜🏼‍♀️ 🧜🏽‍♀️ 🧜🏾‍♀️ 🧜🏿‍♀️	mermaid creature fairytale folklore merwoman ocean sea siren trident حوريه بحر عروسه البحر
+🧝	5	🧝🏻 🧝🏼 🧝🏽 🧝🏾 🧝🏿	elf elves enchantment fantasy folklore magic magical myth اساطير اشخاص الف ايلف جني صغير خيال عفريت كائن سحري ليغولاس مخلوق
+🧝‍♂️	5	🧝🏻‍♂️ 🧝🏼‍♂️ 🧝🏽‍♂️ 🧝🏾‍♂️ 🧝🏿‍♂️	man elf elves enchantment fantasy folklore magic magical myth جني صغير ذكر الف ايلف كائن سحري مخلوق
+🧝‍♀️	5	🧝🏻‍♀️ 🧝🏼‍♀️ 🧝🏽‍♀️ 🧝🏾‍♀️ 🧝🏿‍♀️	woman elf elves enchantment fantasy folklore magic magical myth انثي الف ايلف جنيه صغيره كائن سحري مخلوقه سحريه
+🧞	5		genie djinn fantasy jinn lamp myth rub wishes اساطير اشخاص امنيات جن جني حكايات عفريت علاء الدين مارد سحري مصباح
+🧞‍♂️	5		man genie djinn fantasy jinn lamp myth rub wishes مارد
+🧞‍♀️	5		woman genie djinn fantasy jinn lamp myth rub wishes مارده
+🧟	5		zombie apocalypse dead halloween horror scary undead walking اشخاص رعب زومبي مخيف مرعب مفزع موتي احياء
+🧟‍♂️	5		man zombie apocalypse dead halloween horror scary undead walking اموات احياء رجل رعب زومبي مخيف ميت هالوين يمشي كالميت
+🧟‍♀️	5		woman zombie apocalypse dead halloween horror scary undead walking اموات احياء امراه رعب زومبي مخيف ميت هالوين يمشي كالميت
+🧌	14		troll fairy fantasy monster tale trolling الترول بعبع شبح وحش
+🫈	17		hairy creature bigfoot cryptid forest giant sasquatch woodwose yeti انسان بربري بيغ فوت ساسكواتش عملاق غول مخلوق ضخم كائن مشعر
+💆	0.6	💆🏻 💆🏼 💆🏽 💆🏾 💆🏿	person getting massage face headache relax relaxing salon soothe spa tension therapy treatment اشخاص استرخاء امراه تدليك راحه شخص يحصل علي مساج صالون صداع علاج وجع راس
+💆‍♂️	4	💆🏻‍♂️ 💆🏼‍♂️ 💆🏽‍♂️ 💆🏾‍♂️ 💆🏿‍♂️	man getting massage face headache relax relaxing salon soothe spa tension therapy treatment ارتخاء تدليك لرجل توتر رلاكس صالون صداع مرتخي مساج وجع راس
+💆‍♀️	4	💆🏻‍♀️ 💆🏼‍♀️ 💆🏽‍♀️ 💆🏾‍♀️ 💆🏿‍♀️	woman getting massage face headache relax relaxing salon soothe spa tension therapy treatment تدليك لسيده مساج
+💇	0.6	💇🏻 💇🏼 💇🏽 💇🏾 💇🏿	person getting haircut barber beauty chop cosmetology cut groom hair parlor shears style اشخاص امراه تجميل جمال حلاق حلاقه الشعر شخص يقص شعره شعر صالون قص محل
+💇‍♂️	4	💇🏻‍♂️ 💇🏼‍♂️ 💇🏽‍♂️ 💇🏾‍♂️ 💇🏿‍♂️	man getting haircut barber beauty chop cosmetology cut groom hair parlor person shears style تجميل حلاق شعر صالون قص قصه يقص شعره
+💇‍♀️	4	💇🏻‍♀️ 💇🏼‍♀️ 💇🏽‍♀️ 💇🏾‍♀️ 💇🏿‍♀️	woman getting haircut barber beauty chop cosmetology cut groom hair parlor person shears style تقص شعرها قص شعر
+🚶	0.6	🚶🏻 🚶🏼 🚶🏽 🚶🏾 🚶🏿	person walking amble gait hike man pace pedestrian stride stroll walk اشخاص خطوات سير شخص يسير كزدره كزدوره مشي نزهه
+🚶‍♂️	4	🚶🏻‍♂️ 🚶🏼‍♂️ 🚶🏽‍♂️ 🚶🏾‍♂️ 🚶🏿‍♂️	man walking amble gait hike pace pedestrian stride stroll walk سائر ماش مترجل
+🚶‍♀️	4	🚶🏻‍♀️ 🚶🏼‍♀️ 🚶🏽‍♀️ 🚶🏾‍♀️ 🚶🏿‍♀️	woman walking amble gait hike man pace pedestrian stride stroll walk امراه تمشي سائره ماشيه مترجله
+🚶‍➡️	15.1	🚶🏻‍➡️ 🚶🏼‍➡️ 🚶🏽‍➡️ 🚶🏾‍➡️ 🚶🏿‍➡️	person walking facing right amble gait hike man pace pedestrian stride stroll walk اشخاص خطوات سير شخص يسير كزدره كزدوره لليمين متجه مشي نزهه
+🚶‍♀️‍➡️	15.1	🚶🏻‍♀️‍➡️ 🚶🏼‍♀️‍➡️ 🚶🏽‍♀️‍➡️ 🚶🏾‍♀️‍➡️ 🚶🏿‍♀️‍➡️	woman walking facing right amble gait hike man pace pedestrian stride stroll walk امراه تمشي سائره لليمين ماشيه متجه مترجله
+🚶‍♂️‍➡️	15.1	🚶🏻‍♂️‍➡️ 🚶🏼‍♂️‍➡️ 🚶🏽‍♂️‍➡️ 🚶🏾‍♂️‍➡️ 🚶🏿‍♂️‍➡️	man walking facing right amble gait hike pace pedestrian stride stroll walk سائر لليمين ماش متجه مترجل
+🧍	12	🧍🏻 🧍🏼 🧍🏽 🧍🏾 🧍🏿	person standing stand شخص واقف طفل مهذب وقوف يخفي يديه يقف
+🧍‍♂️	12	🧍🏻‍♂️ 🧍🏼‍♂️ 🧍🏽‍♂️ 🧍🏾‍♂️ 🧍🏿‍♂️	man standing stand رجل واقف وقوف يقف
+🧍‍♀️	12	🧍🏻‍♀️ 🧍🏼‍♀️ 🧍🏽‍♀️ 🧍🏾‍♀️ 🧍🏿‍♀️	woman standing stand تقف سيده واقفه وقوف
+🧎	12	🧎🏻 🧎🏼 🧎🏽 🧎🏾 🧎🏿	person kneeling kneel knees تشهد ركبه ركبتان ركبتين ركوع شخص جالس علي ركبتيه صلاه طفل يصلي
+🧎‍♂️	12	🧎🏻‍♂️ 🧎🏼‍♂️ 🧎🏽‍♂️ 🧎🏾‍♂️ 🧎🏿‍♂️	man kneeling kneel knees رجل جالس علي ركبتيه ركبه ركبتان ركبتين ركوع
+🧎‍♀️	12	🧎🏻‍♀️ 🧎🏼‍♀️ 🧎🏽‍♀️ 🧎🏾‍♀️ 🧎🏿‍♀️	woman kneeling kneel knees ركبه ركبتان ركبتين ركوع سيده جالسه علي ركبتيها
+🧎‍➡️	15.1	🧎🏻‍➡️ 🧎🏼‍➡️ 🧎🏽‍➡️ 🧎🏾‍➡️ 🧎🏿‍➡️	person kneeling facing right kneel knees تشهد ركبه ركبتان ركبتين ركوع شخص جالس علي ركبتيه صلاه طفل لليمين متجه يصلي
+🧎‍♀️‍➡️	15.1	🧎🏻‍♀️‍➡️ 🧎🏼‍♀️‍➡️ 🧎🏽‍♀️‍➡️ 🧎🏾‍♀️‍➡️ 🧎🏿‍♀️‍➡️	woman kneeling facing right kneel knees ركبه ركبتان ركبتين ركوع سيده جالسه علي ركبتيها لليمين متجه
+🧎‍♂️‍➡️	15.1	🧎🏻‍♂️‍➡️ 🧎🏼‍♂️‍➡️ 🧎🏽‍♂️‍➡️ 🧎🏾‍♂️‍➡️ 🧎🏿‍♂️‍➡️	man kneeling facing right kneel knees رجل جالس علي ركبتيه ركبه ركبتان ركبتين ركوع لليمين متجه
+🧑‍🦯	12.1	🧑🏻‍🦯 🧑🏼‍🦯 🧑🏽‍🦯 🧑🏾‍🦯 🧑🏿‍🦯	person with white cane accessibility blind probing اعمي احتياجات خاصه شخص مع عصا سير ضرير كفيف
+🧑‍🦯‍➡️	15.1	🧑🏻‍🦯‍➡️ 🧑🏼‍🦯‍➡️ 🧑🏽‍🦯‍➡️ 🧑🏾‍🦯‍➡️ 🧑🏿‍🦯‍➡️	person with white cane facing right accessibility blind probing اعمي احتياجات خاصه شخص مع عصا سير ضرير كفيف لليمين متجه
+👨‍🦯	12	👨🏻‍🦯 👨🏼‍🦯 👨🏽‍🦯 👨🏾‍🦯 👨🏿‍🦯	man with white cane accessibility blind probing اعمي اعاقه امكانيه الوصول احتياجات خاصه ذو رجل بعصا سير شخص ضرير كفيف مشي معاق مكفوف يمشي
+👨‍🦯‍➡️	15.1	👨🏻‍🦯‍➡️ 👨🏼‍🦯‍➡️ 👨🏽‍🦯‍➡️ 👨🏾‍🦯‍➡️ 👨🏿‍🦯‍➡️	man with white cane facing right accessibility blind probing اعمي اعاقه امكانيه الوصول احتياجات خاصه ذو رجل بعصا سير شخص ضرير كفيف لليمين متجه مشي معاق مكفوف يمشي
+👩‍🦯	12	👩🏻‍🦯 👩🏼‍🦯 👩🏽‍🦯 👩🏾‍🦯 👩🏿‍🦯	woman with white cane accessibility blind probing اعمي امكانيه الوصول احتياجات خاصه ذات سيده بعصا سير شخص ضريره عصا بيضاء عمياء كفيفه معاقه
+👩‍🦯‍➡️	15.1	👩🏻‍🦯‍➡️ 👩🏼‍🦯‍➡️ 👩🏽‍🦯‍➡️ 👩🏾‍🦯‍➡️ 👩🏿‍🦯‍➡️	woman with white cane facing right accessibility blind probing اعمي امكانيه الوصول احتياجات خاصه ذات سيده بعصا سير شخص ضريره عصا بيضاء عمياء كفيفه لليمين متجه معاقه
+🧑‍🦼	12.1	🧑🏻‍🦼 🧑🏼‍🦼 🧑🏽‍🦼 🧑🏾‍🦼 🧑🏿‍🦼	person in motorized wheelchair accessibility احتياجات خاصه شخص علي كرسي متحرك كهربائي
+🧑‍🦼‍➡️	15.1	🧑🏻‍🦼‍➡️ 🧑🏼‍🦼‍➡️ 🧑🏽‍🦼‍➡️ 🧑🏾‍🦼‍➡️ 🧑🏿‍🦼‍➡️	person in motorized wheelchair facing right accessibility احتياجات خاصه شخص علي كرسي متحرك كهربائي لليمين متجه
+👨‍🦼	12	👨🏻‍🦼 👨🏼‍🦼 👨🏽‍🦼 👨🏾‍🦼 👨🏿‍🦼	man in motorized wheelchair accessibility امكانيه الوصول احتياجات خاصه رجل علي كرسي متحرك كهربائي شخص طب قعيد مقعد وسيله
+👨‍🦼‍➡️	15.1	👨🏻‍🦼‍➡️ 👨🏼‍🦼‍➡️ 👨🏽‍🦼‍➡️ 👨🏾‍🦼‍➡️ 👨🏿‍🦼‍➡️	man in motorized wheelchair facing right accessibility امكانيه الوصول احتياجات خاصه رجل علي كرسي متحرك كهربائي شخص طب قعيد لليمين متجه مقعد وسيله
+👩‍🦼	12	👩🏻‍🦼 👩🏼‍🦼 👩🏽‍🦼 👩🏾‍🦼 👩🏿‍🦼	woman in motorized wheelchair accessibility امكانيه الوصول احتياجات خاصه سيده علي كرسي متحرك كهربائي شخص طب قعيده معاق مقعده وسيله
+👩‍🦼‍➡️	15.1	👩🏻‍🦼‍➡️ 👩🏼‍🦼‍➡️ 👩🏽‍🦼‍➡️ 👩🏾‍🦼‍➡️ 👩🏿‍🦼‍➡️	woman in motorized wheelchair facing right accessibility امكانيه الوصول احتياجات خاصه سيده علي كرسي متحرك كهربائي شخص طب قعيده لليمين متجه معاق مقعده وسيله
+🧑‍🦽	12.1	🧑🏻‍🦽 🧑🏼‍🦽 🧑🏽‍🦽 🧑🏾‍🦽 🧑🏿‍🦽	person in manual wheelchair accessibility احتياجات خاصه شخص علي كرسي متحرك يدوي
+🧑‍🦽‍➡️	15.1	🧑🏻‍🦽‍➡️ 🧑🏼‍🦽‍➡️ 🧑🏽‍🦽‍➡️ 🧑🏾‍🦽‍➡️ 🧑🏿‍🦽‍➡️	person in manual wheelchair facing right accessibility احتياجات خاصه شخص علي كرسي متحرك يدوي لليمين متجه
+👨‍🦽	12	👨🏻‍🦽 👨🏼‍🦽 👨🏽‍🦽 👨🏾‍🦽 👨🏿‍🦽	man in manual wheelchair accessibility اعاقه امكانيه الوصول احتياجات خاصه رجل علي كرسي متحرك يدوي شخص قعيد بعجل معاق مقعد
+👨‍🦽‍➡️	15.1	👨🏻‍🦽‍➡️ 👨🏼‍🦽‍➡️ 👨🏽‍🦽‍➡️ 👨🏾‍🦽‍➡️ 👨🏿‍🦽‍➡️	man in manual wheelchair facing right accessibility اعاقه امكانيه الوصول احتياجات خاصه رجل علي كرسي متحرك يدوي شخص قعيد بعجل لليمين متجه معاق مقعد
+👩‍🦽	12	👩🏻‍🦽 👩🏼‍🦽 👩🏽‍🦽 👩🏾‍🦽 👩🏿‍🦽	woman in manual wheelchair accessibility امكانيه الوصول احتياجات خاصه سيده علي كرسي متحرك يدوي شخص قعيده مقعده وسيله
+👩‍🦽‍➡️	15.1	👩🏻‍🦽‍➡️ 👩🏼‍🦽‍➡️ 👩🏽‍🦽‍➡️ 👩🏾‍🦽‍➡️ 👩🏿‍🦽‍➡️	woman in manual wheelchair facing right accessibility امكانيه الوصول احتياجات خاصه سيده علي كرسي متحرك يدوي شخص قعيده لليمين متجه مقعده وسيله
+🏃	0.6	🏃🏻 🏃🏼 🏃🏽 🏃🏾 🏃🏿	person running fast hurry marathon move quick race racing run rush speed اشخاص جري حركه ركض رياضه سريع شخص يجري عداء ماراثون مستعجل
+🏃‍♂️	4	🏃🏻‍♂️ 🏃🏼‍♂️ 🏃🏽‍♂️ 🏃🏾‍♂️ 🏃🏿‍♂️	man running fast hurry marathon move quick race racing run rush speed راكض يجري يركض يعدو
+🏃‍♀️	4	🏃🏻‍♀️ 🏃🏼‍♀️ 🏃🏽‍♀️ 🏃🏾‍♀️ 🏃🏿‍♀️	woman running fast hurry marathon move quick race racing run rush speed اتيه امراه تجري تركض تعدو راكضه ركض سرعه سريعه عجله عدو ماراتون مستعجله
+🏃‍➡️	15.1	🏃🏻‍➡️ 🏃🏼‍➡️ 🏃🏽‍➡️ 🏃🏾‍➡️ 🏃🏿‍➡️	person running facing right fast hurry marathon move quick race racing run rush speed اشخاص جري حركه ركض رياضه سريع شخص يجري عداء لليمين ماراثون متجه مستعجل
+🏃‍♀️‍➡️	15.1	🏃🏻‍♀️‍➡️ 🏃🏼‍♀️‍➡️ 🏃🏽‍♀️‍➡️ 🏃🏾‍♀️‍➡️ 🏃🏿‍♀️‍➡️	woman running facing right fast hurry marathon move quick race racing run rush speed اتيه امراه تجري تركض تعدو راكضه ركض سرعه سريعه عجله عدو لليمين ماراتون متجه مستعجله
+🏃‍♂️‍➡️	15.1	🏃🏻‍♂️‍➡️ 🏃🏼‍♂️‍➡️ 🏃🏽‍♂️‍➡️ 🏃🏾‍♂️‍➡️ 🏃🏿‍♂️‍➡️	man running facing right fast hurry marathon move quick race racing run rush speed راكض لليمين متجه يجري يركض يعدو
+🧑‍🩰	17	🧑🏻‍🩰 🧑🏼‍🩰 🧑🏽‍🩰 🧑🏾‍🩰 🧑🏿‍🩰	ballet dancer الباليه راقصه باليه
+💃	0.6	💃🏻 💃🏼 💃🏽 💃🏾 💃🏿	woman dancing dance dancer elegant festive flair flamenco groove lets salsa tango اشخاص تنغو راقصه رقص فلامينكو
+🕺	3	🕺🏻 🕺🏼 🕺🏽 🕺🏾 🕺🏿	man dancing dance dancer elegant festive flair flamenco groove lets salsa tango اناقه انيق تانغو راقص رجل يرقص رقص سلسا فلامينكو متانق
+🕴️	0.7	🕴🏻 🕴🏼 🕴🏽 🕴🏾 🕴🏿	person in suit levitating business اعمال بدله رجل يرتقي
+👯	0.6	👯🏻 👯🏼 👯🏽 👯🏾 👯🏿	people with bunny ears bestie bff counterpart dancer double ear identical pair party partying soulmate twin twinsies اذن ارنبيه اشخاص احتفال امراه بنات راقصه توام رفيق رقص شخصان يرقصان صديق متماثل
+👯‍♂️	4	👯🏻‍♂️ 👯🏼‍♂️ 👯🏽‍♂️ 👯🏾‍♂️ 👯🏿‍♂️	men with bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies ارنب اصدقاء توام توم حفل حفله رجلان يرقصان رقص
+👯‍♀️	4	👯🏻‍♀️ 👯🏼‍♀️ 👯🏽‍♀️ 👯🏾‍♀️ 👯🏿‍♀️	women with bunny ears bestie bff counterpart dancer double ear identical pair party partying people soulmate twin twinsies امراتان ترقصان حفل رقص
+🧖	5	🧖🏻 🧖🏼 🧖🏽 🧖🏾 🧖🏿	person in steamy room day luxurious pamper relax sauna spa steam steambath unwind اشخاص استرخاء تجميل حمام بخار راحه ساونا سونا شخص في عنايه
+🧖‍♂️	5	🧖🏻‍♂️ 🧖🏼‍♂️ 🧖🏽‍♂️ 🧖🏾‍♂️ 🧖🏿‍♂️	man in steamy room day luxurious pamper relax sauna spa steam steambath unwind رجل في حمام بخار
+🧖‍♀️	5	🧖🏻‍♀️ 🧖🏼‍♀️ 🧖🏽‍♀️ 🧖🏾‍♀️ 🧖🏿‍♀️	woman in steamy room day luxurious pamper relax sauna spa steam steambath unwind امراه في حمام بخار
+🧗	5	🧗🏻 🧗🏼 🧗🏽 🧗🏾 🧗🏿	person climbing climb climber mountain rock scale up اشخاص تسلق جبال رياضه شخص يتسلق صخور صعود متسلقه مغامره وصوليه
+🧗‍♂️	5	🧗🏻‍♂️ 🧗🏼‍♂️ 🧗🏽‍♂️ 🧗🏾‍♂️ 🧗🏿‍♂️	man climbing climb climber mountain rock scale up رجل يتسلق
+🧗‍♀️	5	🧗🏻‍♀️ 🧗🏼‍♀️ 🧗🏽‍♀️ 🧗🏾‍♀️ 🧗🏿‍♀️	woman climbing climb climber mountain rock scale up امراه تتسلق
+🤺	3		person fencing fencer sword رياضه سيف شخص مبارز مبارزه
+🏇	1	🏇🏻 🏇🏼 🏇🏽 🏇🏾 🏇🏿	horse racing jockey racehorse riding sport حصان خيل ركوب الخيل رياضه سباق خيول سبق فرس مباراه
+⛷️	0.7		skier ski snow تزحلق تزلج ثلج جليد رياضه سكي متزلج علي الثلج
+🏂	0.6	🏂🏻 🏂🏼 🏂🏽 🏂🏾 🏂🏿	snowboarder ski snow snowboard sport تزلج رياضه سكي سنو بورد لوح متزلج
+🏌️	0.7	🏌🏻 🏌🏼 🏌🏽 🏌🏾 🏌🏿	person golfing ball birdie caddy driving golf green pga putt range tee اشخاص انطلاق جولف رجل شخص يلعب غولف ضرب الكره كره مضرب
+🏌️‍♂️	4	🏌🏻‍♂️ 🏌🏼‍♂️ 🏌🏽‍♂️ 🏌🏾‍♂️ 🏌🏿‍♂️	man golfing ball birdie caddy driving golf green pga putt range tee غولف لاعب
+🏌️‍♀️	4	🏌🏻‍♀️ 🏌🏼‍♀️ 🏌🏽‍♀️ 🏌🏾‍♀️ 🏌🏿‍♀️	woman golfing ball birdie caddy driving golf green pga putt range tee جولف طابه غولف كره لاعبه
+🏄	0.6	🏄🏻 🏄🏼 🏄🏽 🏄🏾 🏄🏿	person surfing beach ocean sport surf surfer swell waves اشخاص امواج بحر ركوب رياضه شاطئ شخص يركب الامواج محيط موج موجه طويله
+🏄‍♂️	4	🏄🏻‍♂️ 🏄🏼‍♂️ 🏄🏽‍♂️ 🏄🏾‍♂️ 🏄🏿‍♂️	man surfing beach ocean sport surf surfer swell waves تزلج راكب امواج ركوب
+🏄‍♀️	4	🏄🏻‍♀️ 🏄🏼‍♀️ 🏄🏽‍♀️ 🏄🏾‍♀️ 🏄🏿‍♀️	woman surfing beach ocean person sport surf surfer swell waves امواج امراه بحر راكبه ركمجه ركوب سورف سيده شخص موج
+🚣	1	🚣🏻 🚣🏼 🚣🏽 🚣🏾 🚣🏿	person rowing boat canoe cruise fishing lake oar paddle raft river row rowboat اشخاص بحيره تجديف رياضه زورق شخص يجدف بزورق صيد سمك قارب مجداف مركبه نهر
+🚣‍♂️	4	🚣🏻‍♂️ 🚣🏼‍♂️ 🚣🏽‍♂️ 🚣🏾‍♂️ 🚣🏿‍♂️	man rowing boat canoe cruise fishing lake oar paddle raft river row rowboat تجديف رجل يجدف بقارب قارب
+🚣‍♀️	4	🚣🏻‍♀️ 🚣🏼‍♀️ 🚣🏽‍♀️ 🚣🏾‍♀️ 🚣🏿‍♀️	woman rowing boat canoe cruise fishing lake oar paddle raft river row rowboat بحر بحيره تجديف رحله زورق سيده تجدف بقارب شختوره صيد سمك قارب
+🏊	0.6	🏊🏻 🏊🏼 🏊🏽 🏊🏾 🏊🏿	person swimming freestyle sport swim swimmer triathlon اشخاص بحر رياضه سباح سباحه حره سباق ثلاثي شخص يسبح مسبح
+🏊‍♂️	4	🏊🏻‍♂️ 🏊🏼‍♂️ 🏊🏽‍♂️ 🏊🏾‍♂️ 🏊🏿‍♂️	man swimming freestyle sport swim swimmer triathlon سباح يسبح يعوم
+🏊‍♀️	4	🏊🏻‍♀️ 🏊🏼‍♀️ 🏊🏽‍♀️ 🏊🏾‍♀️ 🏊🏿‍♀️	woman swimming freestyle man sport swim swimmer triathlon امراه تسبح تعوم رياضه سباحه سيده
+⛹️	0.7	⛹🏻 ⛹🏼 ⛹🏽 ⛹🏾 ⛹🏿	person bouncing ball athletic basketball championship dribble net player throw اشخاص باسكت بول رميه حره رياضه رياضي شخص وكره كره سله مباراه مراوغه
+⛹️‍♂️	4	⛹🏻‍♂️ ⛹🏼‍♂️ ⛹🏽‍♂️ ⛹🏾‍♂️ ⛹🏿‍♂️	man bouncing ball athletic basketball championship dribble net player throw رجل وكره كره
+⛹️‍♀️	4	⛹🏻‍♀️ ⛹🏼‍♀️ ⛹🏽‍♀️ ⛹🏾‍♀️ ⛹🏿‍♀️	woman bouncing ball athletic basketball championship dribble net player throw باسكت بول باسكتبول رياضه سيده وكره شخص طابه كره سله لاعبه
+🏋️	0.7	🏋🏻 🏋🏼 🏋🏽 🏋🏾 🏋🏿	person lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout اثقال اشخاص اوزان تمرين رافع رفع الاثقال رياضه شخص يرفع لاعب كمال اجسام
+🏋️‍♂️	4	🏋🏻‍♂️ 🏋🏼‍♂️ 🏋🏽‍♂️ 🏋🏾‍♂️ 🏋🏿‍♂️	man lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout رافع اثقال رفع
+🏋️‍♀️	4	🏋🏻‍♀️ 🏋🏼‍♀️ 🏋🏽‍♀️ 🏋🏾‍♀️ 🏋🏿‍♀️	woman lifting weights barbell bodybuilder deadlift lifter powerlifting weight weightlifter workout اثقال اوزان امراه تمرين رافعه رفع رياضه سيده
+🚴	1	🚴🏻 🚴🏼 🚴🏽 🚴🏾 🚴🏿	person biking bicycle bicyclist bike cycle cyclist riding sport اشخاص بيسيكليت دراجه ركوب الدرجات رياضه سبق سيكل شخص يركب
+🚴‍♂️	4	🚴🏻‍♂️ 🚴🏼‍♂️ 🚴🏽‍♂️ 🚴🏾‍♂️ 🚴🏿‍♂️	man biking bicycle bicyclist bike cycle cyclist riding sport دراج دراجه راكب
+🚴‍♀️	4	🚴🏻‍♀️ 🚴🏼‍♀️ 🚴🏽‍♀️ 🚴🏾‍♀️ 🚴🏿‍♀️	woman biking bicycle bicyclist bike cycle cyclist riding sport بيسيكليت دراجه راكبه رياضه سباق
+🚵	1	🚵🏻 🚵🏼 🚵🏽 🚵🏾 🚵🏿	person mountain biking bicycle bicyclist bike cycle cyclist riding sport اشخاص الدراجات الجبليه بيسيكليت جبال دراجه راكب في الجبال ركوب رياضه سيكل شخص يركب
+🚵‍♂️	4	🚵🏻‍♂️ 🚵🏼‍♂️ 🚵🏽‍♂️ 🚵🏾‍♂️ 🚵🏿‍♂️	man mountain biking bicycle bicyclist bike cycle cyclist riding sport جبال دراجه صعود متسلق بدراجه
+🚵‍♀️	4	🚵🏻‍♀️ 🚵🏼‍♀️ 🚵🏽‍♀️ 🚵🏾‍♀️ 🚵🏿‍♀️	woman mountain biking bicycle bicyclist bike cycle cyclist riding sport جبال دراجه سيكل صعود متسلقه بدراجه
+🤸	3	🤸🏻 🤸🏼 🤸🏽 🤸🏾 🤸🏿	person cartwheeling active cartwheel excited flip gymnastics happy somersault اشخاص جمباز حركه العجله رياضه سعيد شخص يؤدي شقلبه عجله متحمس نشيط
+🤸‍♂️	4	🤸🏻‍♂️ 🤸🏼‍♂️ 🤸🏽‍♂️ 🤸🏾‍♂️ 🤸🏿‍♂️	man cartwheeling active cartwheel excited flip gymnastics happy somersault اشخاص جمباز رجل يفعل حركه العجله رياضه سعيد شقلبه عجله متحمس نشيط
+🤸‍♀️	4	🤸🏻‍♀️ 🤸🏼‍♀️ 🤸🏽‍♀️ 🤸🏾‍♀️ 🤸🏿‍♀️	woman cartwheeling active cartwheel excited flip gymnastics happy somersault اشخاص الجمباز امراه جمباز حركه العجله رياضه سعيد سيده تفعل شقلبه عجله متحمس نشيط
+🤼	3	🤼🏻 🤼🏼 🤼🏽 🤼🏾 🤼🏿	people wrestling combat duel grapple ring tournament wrestle اشخاص بطوله مصارعه حلبه رياضه شخص قتال مبارزه مصارع مصارعون
+🤼‍♂️	4	🤼🏻‍♂️ 🤼🏼‍♂️ 🤼🏽‍♂️ 🤼🏾‍♂️ 🤼🏿‍♂️	men wrestling combat duel grapple ring tournament wrestle اشخاص بطوله مصارعه تعادل حلبه رجال رياضه قتال مباراه يلعب
+🤼‍♀️	4	🤼🏻‍♀️ 🤼🏼‍♀️ 🤼🏽‍♀️ 🤼🏾‍♀️ 🤼🏿‍♀️	women wrestling combat duel grapple ring tournament wrestle اشخاص بطوله تصارع حلبه رياضه سيدات قتال مصارعه نساء
+🤽	3	🤽🏻 🤽🏼 🤽🏽 🤽🏾 🤽🏿	person playing water polo sport swimming waterpolo اشخاص العاب مائيه انشطه الاشخاص والجسد رياضه سباحه شخص يلعب كره ماء
+🤽‍♂️	4	🤽🏻‍♂️ 🤽🏼‍♂️ 🤽🏽‍♂️ 🤽🏾‍♂️ 🤽🏿‍♂️	man playing water polo sport swimming waterpolo اشخاص انشطه رجل رياضه مائيه سباحه كره ماء لاعب مسبح واتر بولو
+🤽‍♀️	4	🤽🏻‍♀️ 🤽🏼‍♀️ 🤽🏽‍♀️ 🤽🏾‍♀️ 🤽🏿‍♀️	woman playing water polo sport swimming waterpolo اشخاص السباحه امراه رياضه مائيه سيده كره الماء ماء لاعبه واتر بولو
+🤾	3	🤾🏻 🤾🏼 🤾🏽 🤾🏾 🤾🏿	person playing handball athletics ball catch chuck hurl lob pitch sport throw toss اشخاص التقاط الكره رجل يلعب كره يد رفع رمي رميه قصيره رياضه شخص لاعب مباراه
+🤾‍♂️	4	🤾🏻‍♂️ 🤾🏼‍♂️ 🤾🏽‍♂️ 🤾🏾‍♂️ 🤾🏿‍♂️	man playing handball athletics ball catch chuck hurl lob pitch sport throw toss رجال رجل رياضه كره يد لاعب
+🤾‍♀️	4	🤾🏻‍♀️ 🤾🏼‍♀️ 🤾🏽‍♀️ 🤾🏾‍♀️ 🤾🏿‍♀️	woman playing handball athletics ball catch chuck hurl lob pitch sport throw toss اشخاص التقاط الملعب امراه رفع الكره رمي رياضه سيده كره يد لاعبه
+🤹	3	🤹🏻 🤹🏼 🤹🏽 🤹🏾 🤹🏿	person juggling act balance balancing handle juggle manage multitask skill اشخاص اداره بهلوان تعامل تعدد المهام تلاعب توازن شخص يؤدي العابا بهلوانيه شعوذه مهاره
+🤹‍♂️	4	🤹🏻‍♂️ 🤹🏼‍♂️ 🤹🏽‍♂️ 🤹🏾‍♂️ 🤹🏿‍♂️	man juggling act balance balancing handle juggle manage multitask skill اشخاص العاب خفه اداره تعامل تلاعب توازن خدع رجل شعوذه لاعب قذف الكرات مهام متعدده
+🤹‍♀️	4	🤹🏻‍♀️ 🤹🏼‍♀️ 🤹🏽‍♀️ 🤹🏾‍♀️ 🤹🏿‍♀️	woman juggling act balance balancing handle juggle manage multitask skill العاب الخفه امراه تعدد المهام خدع سيده كره لاعبه قذف كرات لعبه مهام متعدده
+🧘	5	🧘🏻 🧘🏼 🧘🏽 🧘🏾 🧘🏿	person in lotus position cross legged legs meditation peace relax serenity yoga yogi zen اشخاص استرخاء تامل راحه سكون شخص متربع صفاء متربعه هدوء يوجا يوغا
+🧘‍♂️	5	🧘🏻‍♂️ 🧘🏼‍♂️ 🧘🏽‍♂️ 🧘🏾‍♂️ 🧘🏿‍♂️	man in lotus position cross legged legs meditation peace relax serenity yoga yogi zen رجل متربع
+🧘‍♀️	5	🧘🏻‍♀️ 🧘🏼‍♀️ 🧘🏽‍♀️ 🧘🏾‍♀️ 🧘🏿‍♀️	woman in lotus position cross legged legs meditation peace relax serenity yoga yogi zen امراه متربعه
+🛀	0.6	🛀🏻 🛀🏼 🛀🏽 🛀🏾 🛀🏿	person taking bath bathtub tub استحمام بانيو حوض دوش شخص يستحم
+🛌	1	🛌🏻 🛌🏼 🛌🏽 🛌🏾 🛌🏿	person in bed bedtime good goodnight hotel nap night sleep tired zzz استلقاء الاشخاص والاستلقاء علي السرير اوتيل راحه شخص سرير فندق في سابع نومه نائم نايم نوم ينام
+🧑‍🤝‍🧑	12	🧑🏻‍🤝‍🧑🏻 🧑🏼‍🤝‍🧑🏼 🧑🏽‍🤝‍🧑🏽 🧑🏾‍🤝‍🧑🏾 🧑🏿‍🤝‍🧑🏿	people holding hands bae bestie bff couple dating flirt friends hand hold twins اخلاء اشخاص اصدقاء ايدي توام شخص صداقه ولدان يد يدان يمسكون بايدي بعضهم
+👭	1	👭🏻 👭🏼 👭🏽 👭🏾 👭🏿	women holding hands bae bestie bff couple dating flirt friends girls hand hold sisters twins اخت اخوات امراه امراتان بنات ثنائي سيده سيدتان صداقه صديقات صديقه صديقتان يد بيد تمسكان بعضهما
+👫	0.6	👫🏻 👫🏼 👫🏽 👫🏾 👫🏿	woman and man holding hands bae bestie bff couple dating flirt friends hand hold twins اشخاص اصدقاء امراه ثنائي حب رجل وامراه يمسكان بيد بعضهما زوج غرام مغروم موعد يد
+👬	1	👬🏻 👬🏼 👬🏽 👬🏾 👬🏿	men holding hands bae bestie bff boys brothers couple dating flirt friends hand hold twins اخ اخلاء اصدقاء اخوه توام ثنائي رجل رجلان صديق يد بيد يمسكان بعضهما
+💏	0.6	💏🏻 💏🏼 💏🏽 💏🏾 💏🏿	kiss anniversary babe bae couple date dating heart love mwah person romance together xoxo اشخاص تقبيل ثنائي حب حبيبي رومانس رومانسيه رومنس زوج عيد زواج غرام قبله قلب موعد
+👩‍❤️‍💋‍👨	2	👩🏻‍❤️‍💋‍👨🏻 👩🏼‍❤️‍💋‍👨🏼 👩🏽‍❤️‍💋‍👨🏽 👩🏾‍❤️‍💋‍👨🏾 👩🏿‍❤️‍💋‍👨🏿	kiss woman man anniversary babe bae couple date dating heart love mwah person romance together xoxo اشخاص تقبيل ثنائي حب حبيبي رجل رومانس رومانسيه رومنس زوج سيده عيد زواج غرام قبله قلب موعد ورجل
+👨‍❤️‍💋‍👨	2	👨🏻‍❤️‍💋‍👨🏻 👨🏼‍❤️‍💋‍👨🏼 👨🏽‍❤️‍💋‍👨🏽 👨🏾‍❤️‍💋‍👨🏾 👨🏿‍❤️‍💋‍👨🏿	kiss man anniversary babe bae couple date dating heart love mwah person romance together xoxo اشخاص تقبيل ثنائي حب حبيبي رجل رومانس رومانسيه رومنس زوج عيد زواج غرام قبله قلب موعد ورجل
+👩‍❤️‍💋‍👩	2	👩🏻‍❤️‍💋‍👩🏻 👩🏼‍❤️‍💋‍👩🏼 👩🏽‍❤️‍💋‍👩🏽 👩🏾‍❤️‍💋‍👩🏾 👩🏿‍❤️‍💋‍👩🏿	kiss woman anniversary babe bae couple date dating heart love mwah person romance together xoxo اشخاص تقبيل ثنائي حب حبيبي رومانس رومانسيه رومنس زوج سيده عيد زواج غرام قبله قلب موعد وسيده
+💑	0.6	💑🏻 💑🏼 💑🏽 💑🏾 💑🏿	couple with heart anniversary babe bae dating kiss love person relationship romance together you اشخاص ثنائي حب حبيبي رومانس رومانسيه رومنس زوج وقلب غرام قلب
+👩‍❤️‍👨	2	👩🏻‍❤️‍👨🏻 👩🏼‍❤️‍👨🏼 👩🏽‍❤️‍👨🏽 👩🏾‍❤️‍👨🏾 👩🏿‍❤️‍👨🏿	couple with heart woman man anniversary babe bae dating kiss love person relationship romance together you اشخاص ثنائي حب حبيبي رجل رومانس رومانسيه رومنس زوج وقلب سيده غرام قلب ورجل
+👨‍❤️‍👨	2	👨🏻‍❤️‍👨🏻 👨🏼‍❤️‍👨🏼 👨🏽‍❤️‍👨🏽 👨🏾‍❤️‍👨🏾 👨🏿‍❤️‍👨🏿	couple with heart man anniversary babe bae dating kiss love person relationship romance together you اشخاص ثنائي حب حبيبي رجل رومانس رومانسيه رومنس زوج وقلب غرام قلب ورجل
+👩‍❤️‍👩	2	👩🏻‍❤️‍👩🏻 👩🏼‍❤️‍👩🏼 👩🏽‍❤️‍👩🏽 👩🏾‍❤️‍👩🏾 👩🏿‍❤️‍👩🏿	couple with heart woman anniversary babe bae dating kiss love person relationship romance together you اشخاص ثنائي حب حبيبي رومانس رومانسيه رومنس زوج وقلب سيده غرام قلب وسيده
+👨‍👩‍👦	2		family man woman boy child اب اسره اشخاص ام رجل سيده صبي طفل عائله وسيده وصبي
+👨‍👩‍👧	2		family man woman girl child اب اسره اشخاص ام رجل سيده طفل عائله فتاه وسيده وفتاه
+👨‍👩‍👧‍👦	2		family man woman girl boy child اب اسره اشخاص ام رجل سيده صبي طفل عائله فتاه وسيده وفتاه وصبي
+👨‍👩‍👦‍👦	2		family man woman boy child اب اسره اشخاص ام رجل سيده صبي طفل عائله وسيده وصبي
+👨‍👩‍👧‍👧	2		family man woman girl child اب اسره اشخاص ام رجل سيده طفل عائله فتاه وسيده وفتاه
+👨‍👨‍👦	2		family man boy child اب اسره اشخاص ام رجل صبي طفل عائله ورجل وصبي
+👨‍👨‍👧	2		family man girl child اب اسره اشخاص ام رجل طفل عائله فتاه ورجل وفتاه
+👨‍👨‍👧‍👦	2		family man girl boy child اب اسره اشخاص ام رجل صبي طفل عائله فتاه ورجل وفتاه وصبي
+👨‍👨‍👦‍👦	2		family man boy child اب اسره اشخاص ام رجل صبي طفل عائله ورجل وصبي
+👨‍👨‍👧‍👧	2		family man girl child اب اسره اشخاص ام رجل طفل عائله فتاه ورجل وفتاه
+👩‍👩‍👦	2		family woman boy child اب اسره اشخاص ام سيده صبي طفل عائله وسيده وصبي
+👩‍👩‍👧	2		family woman girl child اب اسره اشخاص ام سيده طفل عائله فتاه وسيده وفتاه
+👩‍👩‍👧‍👦	2		family woman girl boy child اب اسره اشخاص ام سيده صبي طفل عائله فتاه وسيده وفتاه وصبي
+👩‍👩‍👦‍👦	2		family woman boy child اب اسره اشخاص ام سيده صبي طفل عائله وسيده وصبي
+👩‍👩‍👧‍👧	2		family woman girl child اب اسره اشخاص ام سيده طفل عائله فتاه وسيده وفتاه
+👨‍👦	4		family man boy child اب اسره اشخاص ام رجل صبي طفل عائله وصبي
+👨‍👦‍👦	4		family man boy child اب اسره اشخاص ام رجل صبي طفل عائله وصبي
+👨‍👧	4		family man girl child اب اسره اشخاص ام رجل طفل عائله فتاه وفتاه
+👨‍👧‍👦	4		family man girl boy child اب اسره اشخاص ام رجل صبي طفل عائله فتاه وفتاه وصبي
+👨‍👧‍👧	4		family man girl child اب اسره اشخاص ام رجل طفل عائله فتاه وفتاه
+👩‍👦	4		family woman boy child اب اسره اشخاص ام سيده صبي طفل عائله وصبي
+👩‍👦‍👦	4		family woman boy child اب اسره اشخاص ام سيده صبي طفل عائله وصبي
+👩‍👧	4		family woman girl child اب اسره اشخاص ام سيده طفل عائله فتاه وفتاه
+👩‍👧‍👦	4		family woman girl boy child اب اسره اشخاص ام سيده صبي طفل عائله فتاه وفتاه وصبي
+👩‍👧‍👧	4		family woman girl child اب اسره اشخاص ام سيده طفل عائله فتاه وفتاه
+🗣️	0.7		speaking head face silhouette speak تحدث حديث راس تتحدث صراخ صرخ صريخ صوت عالي ظل عيط عييط كلام نطق وجه
+👤	0.6		bust in silhouette mysterious shadow اشخاص خفي شخص صوره ظليه ظل غامض غير معروف مبهم مخفي
+👥	1		busts in silhouette bff bust everyone friend friends people اشخاص اصحاب اصدقاء الجميع الكل صاحب صديق صورتان ظليتان ظل كلنا
+🫂	13		people hugging comfort embrace farewell friendship goodbye hello hug love thanks احتواء ترحيب توديع حب حضن دعم شخصان يتعانقان شكر عناق
+👪	0.6		family child اب اسره اشخاص ام طفل عائله
+🧑‍🧑‍🧒	15.1		family adult child اب اسره ام بالغ بالغه بالغين طفل عائله والد والده
+🧑‍🧑‍🧒‍🧒	15.1		family adult child اب اخ اخت اسره ام بنت طفل طفله عائله والد والده ولد بالغ بالغه
+🧑‍🧒	15.1		family adult child اسره بالغ طفل عائله
+🧑‍🧒‍🧒	15.1		family adult child اسره بالغ بالغه طفل طفله عائله
+👣	0.6		footprints barefoot clothing footprint omw print walk اثر قدم قدمين امشي تمشي جسم حافي خطي دعسات يمشي
+🫆	16		fingerprint clue crime detective forensics identity mystery print safety trace ادله جنائيه امان بصمه هويه
+@حيوانات وطبيعة
+🐵	0.6		monkey face animal banana ادغال حيوان سعدان شاذي قرد موز وجه مهتم
+🐒	0.6		monkey animal banana حيوان سعدان شاذي قرد موز
+🦍	3		gorilla animal افريقيا جوريلا حديقه الحيوان الحيوانات حيوان غوريلا
+🦧	12		orangutan animal ape monkey اورانجوتان اورانغوتان انسان الغاب الغابه حيوان غوريلا قرد
+🐶	0.6		dog face adorbs animal pet puppies puppy اليف حيوان كلب مزرعه وجه
+🐕	0.7		dog animal animals dogs pet اليف حيوان كلب مزرعه
+🦮	12		guide dog accessibility animal blind اعمي ارشاد اعاقه امكانيه الوصول احتياجات خاصه حيوان دليل ضرير كفيف كلب مساعده
+🐕‍🦺	12		service dog accessibility animal assistance اعمي امكانيه الوصول احتياجات خاصه حيوان خدمه رمز الوفاء سيرفيس دوغ ضرير كفيف كلب مساعده
+🐩	0.6		poodle animal dog fluffy بودل حيوان كلب منفوش
+🐺	0.6		wolf animal face حيوان ذئب وجه
+🦊	3		fox animal face ثعلب حيوان محتال واوي وجه
+🦝	11		raccoon animal curious sly حيوان خبيث راقون راكون فضولي لئيم ماكر محتال مخادع نمس
+🐱	0.6		cat face animal kitten kitty pet اليف بسه بيسه حيوان قط قطه هر هره هريره وجه
+🐈	0.7		cat animal animals cats kitten pet اليف بسه بسينه بيسه حيوان قط قطه هريره
+🐈‍⬛	13		black cat animal feline halloween meow unlucky اسود اليف حيوان سوداء سيئ الحظ شؤم طبيعه فال سيء قطه مياو هر
+🦁	1		lion leo alpha animal face mane order rawr roar safari strong zodiac ابراج اسد الابراج برج زئير سفاري صحراء قوي لبده وجه
+🐯	0.6		tiger face animal big cat predator حيوان قط كبير قطه كبيره مفترس نمر وجه
+🐅	1		tiger animal big cat predator zoo حديقه الحيوانات حيوان قط كبير مفترس نمر
+🐆	1		leopard animal big cat predator zoo بري تشيتا حديقه الحيوانات حيوان شيتا فهد قط كبير قطه كبيره مفترس نمر
+🐴	0.6		horse face animal dressage equine farm horses حصان حيوان خيل ركوب فرس مزرعه مهر وجه
+🫎	15		moose alces animal antlers elk mammal ايل ثديات ثدييات حيوان قرون موظ
+🫏	15		donkey animal ass burro hinny mammal mule stubborn بغل ثديات ثدييات جحش حظيره حمار حيوان عنيد غبي
+🐎	0.6		horse animal equestrian farm racehorse racing حصان حيوان خيل ركوب سباق احصنه فرس مزرعه
+🦄	1		unicorn face احادي القرن حصان ابيض وجه قرن يونيكورن
+🦓	5		zebra animal stripe حمار الوحش وحشي حيوان زيبرا مخطط
+🦌	3		deer animal حيوان غزال
+🦬	13		bison animal buffalo herd wisent بايسن ثور امريكي جاموس حيوان طبيعه قطيع مصارعه ثيران هائج
+🐮	0.6		cow face animal farm milk moo بقره حليب حيوان لبن مزرعه موو وجه
+🐂	1		ox taurus animal animals bull farm zodiac ابراج الابراج برج الثور تور ثور حيوان فحل فدان مزرعه
+🐃	1		water buffalo animal zoo جاموس مائي جاموسه حديقه الحيوانات حيوان فدان
+🐄	1		cow animal animals farm milk moo بقره حليب حيوان لبن مزرعه موو
+🐷	0.6		pig face animal bacon farm pork حيوان خنزير مزرعه وجه
+🐖	1		pig animal bacon farm pork sow جومبو حيوان خنزير دهن سمين مزرعه
+🐗	0.6		boar animal pig حيوان خنزير بري صراع العروش
+🐽	0.6		pig nose animal face farm smell snout انف كبير حيوان خنزير مزرعه وجه يشتم
+🐏	1		ram aries animal horns male sheep zodiac zoo ابراج الابراج برج الحمل حديقه الحيوان حمل حيوان خروف فحل قرون كبش مزرعه
+🐑	0.6		ewe animal baa farm female fluffy lamb sheep wool حيوان خاروف خراف خروف صوف مااااء مزرعه
+🐐	1		goat capricorn animal farm milk zodiac ابراج الابراج برج الجدي جدي حليب حيوان عنزه لبن ماعز مزرعه معزايه معزه
+🐪	1		camel animal desert dromedary hump one بعير جمل وحيد السنام حردبه حيوان سفينه الصحراء سنام صحراء
+🐫	0.6		two hump camel animal bactrian desert بعير جمل ثنائي السنام حردبه حيوان سفينه الصحراء سنام صحراء
+🦙	11		llama alpaca animal guanaco vicuña wool الباكا البكه الاباكا الفكونه اللاما جمل حيوان حيون الغوناق صوف غوناق فكونه فيكونيا لاما
+🦒	5		giraffe animal spots حيوان زرافه منقط نقط
+🐘	0.6		elephant animal افريقيا حيوان خرطوم ضخم فيل
+🦣	13		mammoth animal extinction large tusk wooly انياب حيوان صوف ضخم طبيعه فيل ماموث منقرض
+🦏	3		rhinoceros animal حيوان رينو ضخم وحيد القرن
+🦛	11		hippopotamus animal hippo برنيق جاموس البحر حيوان سيد قشطه فرس النهر هيبو
+🐭	0.6		mouse face animal حيوان فار فاره وجه
+🐁	1		mouse animal animals جردون جرذ حيوان فار ابيض فاره
+🐀	1		rat animal جردون جرذ حيوان فار كبير
+🐹	0.6		hamster animal face pet حديقه حيوان فار همستر وجه الهمستر
+🐰	0.6		rabbit face animal bunny pet ارنب ارنوب اذن طويله اسنان اليف حيوان وجه
+🐇	1		rabbit animal bunny pet ارنب ارنوب اذن طويله اليف حيوان قفز
+🐿️	0.7		chipmunk animal squirrel بلوط حيوان ذيل طويل سنجاب
+🦫	13		beaver animal dam teeth حيوان سد سمور طبيعه فار قندس قوارض كلب الماء
+🦔	5		hedgehog animal spiny حيوان شائك شوك قنفد قنفذ قنفذه مشوك
+🦇	3		bat animal vampire حيوان خفاش مصاص وطواط
+🐻	0.6		bear animal face grizzly growl honey حيوان دب اشهب عسل وجه
+🐻‍❄️	13		polar bear animal arctic white ابيض القطب الشمالي دب قطبي
+🐨	0.6		koala animal australia bear down face marsupial under استراليا حيوان دب كوالا وجه
+🐼	0.6		panda animal bamboo face بامبو باندا حيوان دب قصب البامبو وجه
+🦥	12		sloth lazy slow الكسلان بطيء حيوان كسلان كسول
+🦦	12		otter animal fishing playful استرخاء ثعلب الماء حيوان حيوانات صيد قندس لعوب
+🦨	12		skunk animal stink حيوان رائحه كريهه سكنك ظربان مقرف مقزز
+🦘	11		kangaroo animal joey jump marsupial استراليا جراب جيب حيوان فرح فرحه قفز قفزه قنغر كانجرو كانغرو كنغر كيس مرح
+🦡	11		badger animal honey pester ابو كعب ابن عرس الغرير حيوان رائحه كريهه غرير العسل غريراء مزعج
+🐾	0.6		paw prints feet paws print اثار حوافر حيوان طبعات رجل طبعه قوائم
+🦃	1		turkey bird gobble thanksgiving حبش دجاح ديك رومي عيد الشكر كركره
+🐔	0.6		chicken animal bird ornithology حيوان دجاج دجاجه طائر طير فرخه مزرعه وجه ديك
+🐓	1		rooster animal bird ornithology حيوان ديك طائر طير مزرعه
+🐣	0.6		hatching chick animal baby bird egg بيضه حيوان صوص فقس كتكوت خارج البيضه
+🐤	0.6		baby chick animal bird ornithology حيوان صوص طائر كتكوت صغير
+🐥	0.6		front facing baby chick animal bird newborn ornithology بيبي رضيع صوص طائر كتكوت صغير بوجه للامام مولود جديد
+🐦	0.6		bird animal ornithology حيوان طائر طير عصفور منقار وجه
+🐧	0.6		penguin animal antarctica bird ornithology القاره القطبيه بطريق جليد طائر قطب
+🕊️	0.7		dove bird fly ornithology peace ترفرف حمامه زيتون سلام طائر طير عصفور هواء يرفرف يمامه
+🦅	3		eagle animal bird ornithology جوارح حيوان صحراء صقر طائر طاير طير عقاب نسر
+🦆	3		duck animal bird ornithology بطه حيوان طائر طير
+🦢	11		swan animal bird cygnet duckling ornithology ugly اوز اوزه عراقي البطه السوداء بجع بجعه بحيره تم حيوان سوان طائر فرخ وز وزه
+🦉	3		owl animal bird ornithology wise بومه حكمه حكيم حيوان رشيد طائر
+🦤	13		dodo animal bird extinction large ornithology بطه حيوان ريش ضخم طائر الدودو طبيعه منقار منقرض موريشيوس
+🪶	13		feather bird flight light plumage تحليق حيوان خفيف ريشه طائر طبيعه
+🦩	12		flamingo animal bird flamboyant ornithology tropical استوائي طائر طير فلامينجو فلامينغو لامع مبهج مبهرج
+🦚	11		peacock animal bird colorful ornithology ostentatious peahen pretty proud انثي الطاووس الطاووسه حيوان طائر جميل طاووس طاووسه فتباهي فخور متباه متفاخر ملون يتباهي يتفاخر
+🦜	11		parrot animal bird ornithology pirate talk اصوات الوان ببغاء بغبغان تقليد تكلم حيوان طائر قراصنه قرصان كلام يتكلم يرغي
+🪽	15		wing angelic ascend aviation bird fly flying heavenly mythology soar اساطير بريء جناح سماوي طائر طيران عصفور ملائكي ملاك يحلق يصعد
+🐦‍⬛	15		black bird animal beak caw corvid crow ornithology raven rook اسود حيوان صياح طائر غداف غراب قاق منقار نعيق
+🪿	15		goose animal bird duck flock fowl gaggle gander geese honk ornithology silly اوز اوزه بطه حيوان ساذج سرب صياح طائر طير
+🐦‍🔥	15.1		phoenix ascend ascension emerge fantasy firebird glory immortal rebirth reincarnation reinvent renewal revival revive rise transform احياء الحيوانات والطبيعه العنقاء خالد خيال طائر النار انبعاث تناسخ صعود ولاده جديده
+🐸	0.6		frog animal face اميره حيوان ضفدع وجه
+🐊	1		crocodile animal zoo تمساح جلد متمسح حديقه الحيوانات حيوان فلوريدا
+🐢	0.6		turtle animal terrapin tortoise حيوان زلحفه سلحفاه مزرعه
+🦎	3		lizard animal reptile حيوان زواحف سحليه سقايه شخته عظاءه
+🐍	0.6		snake ophiuchus animal bearer serpent zodiac ابراج افعه الابراج الحواء برج ثعبان حيه حيوان كوكبه
+🐲	0.6		dragon face animal fairy fairytale tale اسطوري تنين حيوان خرافه شوارب طويله قبيح قصه وجه اخضر
+🐉	1		dragon animal fairy fairytale knights tale اخضر اسطوري تنين حدوته حيه حيوان خرافه صراع العروش صيني فارس قصه
+🦕	5		sauropod brachiosaurus brontosaurus dinosaur diplodocus برونتوزوروس حيوان ديناصور صوروبودا منقرض
+🦖	5		rex tyrannosaurus dinosaur التيرانوصور ترايناصور تي ريكس حيوان ديناصور
+🐳	0.6		spouting whale animal beach face ocean ابراج بحر برج حوت بنافوره حيوان شاطيء محيط نافوره
+🐋	1		whale animal beach ocean بحر حوت حيوان شاطيء طبيعه محيط
+🐬	0.6		dolphin animal beach flipper ocean بحر حيوان دلفين دولفين زعانف شاطيء محيط
+🫍	17		orca marine ocean whale المحيط بحري حوت الاوركا الحوت القاتل
+🦭	13		seal animal lion ocean sea اسد البحر حيوان طبيعه عجل فقمه كلب مائي
+🐟	0.6		fish pisces animal dinner fishes fishing zodiac اصطياد بحر برج حيوان سمك سمكه صيد عشاء غداء محيط
+🐠	0.6		tropical fish animal fishes استوائي بحر حيوان ريف سمك سمكه استوائيه محيط
+🐡	0.6		blowfish animal fish بحر حيوان سمك سمكه منتفخه طبيعه محيط
+🦈	3		shark animal fish سمكه قرش محيط
+🐙	0.6		octopus animal creature ocean اخطبوط حيوان محيط مخلوق
+🐚	0.6		spiral shell animal beach conch sea بحر حيوان شاطيء صدفه حلزونيه صفد
+🪸	14		coral change climate ocean reef sea المحيط بحر تغير المناخ شعب مرجانيه مرجان
+🪼	15		jellyfish animal aquarium burn invertebrate jelly life marine ocean ouch plankton sea sting stinger tentacles الم بحر بحري حوض سمك حياه بحريه حيوان سمكه هلاميه عوالق قنديل لافقري لدغه لسعه لوامس هلامي
+🦀	1		crab cancer zodiac ارجل ابراج اكل بحري بحر برج حيوان سرطان سلطعان سلطعون صيد محيط
+🦞	11		lobster animal bisque claws seafood اكل استاكوزا حمرا البحر بيسك جراد جمبري حساء حيوان سرطان شوربه قرصه كابوريا كركند كلابات ماكولات بحريه مخالب مرق مرقه
+🦐	3		shrimp food shellfish small اكل بحر جمبري حيوان شرمب طعام قريدس محار
+🦑	3		squid animal food mollusk اكل بحر حبار حيوان صبيدج طعام محيط
+🦪	12		oyster diving pearl بحر جندوفلي صدف صدفه طعام غطس كنز كنوز لؤلؤ محار محاره
+🐌	0.6		snail animal escargot garden nature slug بزاق بزاقه بزيق حلزون حيوان طبيعه قوقع مزبلط
+🦋	3		butterfly insect pretty بابيون بستان جمال حشره طبيعه فراشه
+🫌	18		monarch butterfly caterpillar change fragile hope insect metamorphosis migration transformation امل التبدل الشكلي تحول تحويل تغيير المظهر حشره ضعيف هجره يرقانه يسروع فراشه ملكيه
+🐛	0.6		bug animal garden insect ام اربعه واربعين ٤٤ بستان بق حديقه حشره حيوان دوده يرقانه
+🐜	0.6		ant animal garden insect بستان حديقه حشره حيوان نمله
+🐝	0.6		honeybee animal bee bumblebee honey insect nature spring الربيع الطبيعه حشره حيوان ربيع طنانه عسل نحل نحله
+🪲	13		beetle animal bug insect افه خضراء حشره حيوان خنفساء طبيعه
+🐞	0.6		lady beetle animal garden insect ladybird ladybug nature بستان حديقه حشره خنفساء خنفسه دعسوقه طبيعه
+🦗	5		cricket orthoptera animal bug grasshopper insect جدجد جراد جندب حشره قبوط
+🪳	13		cockroach animal insect pest roach جدجد حشره حيوان صرصور مبيد حشري مقرف
+🕷️	0.7		spider animal insect ثمان ارجل حشره عنكبوت
+🕸️	0.7		spider web حشره شبكه عنكبوت ويب
+🦂	1		scorpion scorpio scorpius zodiac ابراج الابراج برج حشره عقرب مسم يعقس
+🦟	11		mosquito bite disease fever insect malaria pest virus برغش بعوضه حشره حمي عدوي عضه عقسه فيرس فيروس قرصه لدغه مرض ملاريا ناموسه
+🪰	13		fly animal disease insect maggot pest rotting باعوضه بعوضه حشره حيوان ذبابه طبيعه عفن مرض نفايات يرقه
+🪱	13		worm animal annelid earthworm parasite بريمه حشره حيوان دوده ارض علقيه طبيعه طفيليات متطفل
+🦠	11		microbe amoeba bacteria science virus اميبا بكتيريا جراثيم جرثوم جرثومه علوم فيرس فيروس فيروسات ميكروب ميكروبات
+💐	0.6		bouquet anniversary birthday date flower love plant romance احتفال ازهار باقه زهور ورد بوكيه حب ذكري سنويه رومانس رومانسيه رومنس عيد ميلاد غرام موعد نبات
+🌸	0.6		cherry blossom flower plant spring springtime بستان جمال حديقه ربيع زهره الكرز كرز نبات ورده
+💮	0.6		white flower رمز زهور طابع ورده بيضاء
+🪷	14		lotus buddhism hinduism beauty calm flower peace purity serenity البوذيه الهند الهندوسيه جمال زهره سكون صفاء فيتنام لوتس هدوء
+🏵️	0.7		rosette plant ميداليه نبات نيشان ورديه وسام
+🌹	0.6		rose beauty elegant flower love plant red valentine احمر اناقه جمال جميل زهره عيد الحب العشاق نبات ورده ورد
+🥀	3		wilted flower dying تموت ذابله زهره زوال ورده يبست
+🌺	0.6		hibiscus flower plant بستان زهره كركديه نبات
+🌻	0.6		sunflower flower outdoors plant sun حديقه دوار الشمس طبيعه عباد نبات نزهه
+🌼	0.6		blossom buttercup dandelion flower plant اصفر حديقه ديزي زهره نبات
+🌷	0.6		tulip blossom flower growth plant اناقه بستان توليب زهره التوليب نبات
+🪻	15		hyacinth bloom bluebonnet flower indigo lavender lilac lupine plant purple shrub snapdragon spring violet ارجواني ازرق نيلي ازهار القلنسوه الزرقاء بنفسجي فاتح ترمس تفتح خزامه خزامي ربيع زهره الخطم الياقوتيه شجيره لافندر ليلك مكحله نبات النيله
+🌱	0.6		seedling plant sapling sprout young بستان تنبت حديقه زريعه شتله صغير طبيعه نبته يافع
+🪴	13		potted plant decor grow house nurturing pot اصيص بدون فائده ديكور رعايه زراعه زينه صبار طبيعه ممل منزل نبته في وعاء
+🌲	1		evergreen tree christmas forest pine شجره دائمه الخضره صنوبر عيد الميلاد غابه نبات
+🌳	1		deciduous tree forest green habitat shedding اخضرار تساقط خضار شجره زائله الخضره غابه متساقط موطن نبات
+🌴	0.6		palm tree beach plant tropical استوائي بحر شاطيء شجره نبات نخله نخيل
+🌵	0.6		cactus desert drought nature plant الطبيعه جفاف صبار صبيره صحراء طبيعه قحط نبات
+🌾	0.6		sheaf of rice ear grain grains plant ارز حبوب حزمه من الارز رز زرع سنبله نبات ورق
+🌿	0.6		herb leaf plant بستان عشب نبته ورق
+☘️	1		shamrock irish plant ايرلندي حظ شامروك نبات النفل
+🍀	0.6		four leaf clover 4 irish lucky plant اربعه ايرلندي باتريك برسيم حظ نبات ورقه رباعيه
+🍁	0.6		maple leaf falling خريف سقوط قيقب نبات ورقه شجر القيقب قبقب
+🍂	0.6		fallen leaf autumn fall falling اوراق متساقطه خريف سقوط نبات ورقه
+🍃	0.6		leaf fluttering in wind blow flutter رياح ريح طبيعه نبات هبوب ورقه متطايره
+🪹	14		empty nest branch home nesting بيت تعشيش طائر عش فارغ فرع شجره
+🪺	14		nest with eggs bird branch egg nesting بيض تعشيش حمام طائر عش به عصفور
+🍄	0.6		mushroom fungus toadstool شومبنيو عيش الغراب غراب فطر مشروم
+🪾	16		leafless tree bare barren branches dead drought trunk winter wood الشتاء جرداء جفاف شجره بلا اوراق
+@أكل وشرب
+🍇	0.6		grapes dionysus fruit grape عنب فاكهه فواكه
+🍈	0.6		melon cantaloupe fruit بطيخ اصفر شمام فاكهه فواكه
+🍉	0.6		watermelon fruit بطيخ جبس جح فاكهه فواكه
+🍊	0.6		tangerine citrus fruit nectarine orange vitamin برتقال بو صره فاكهه فواكه فيتامين ليمونه مندرين نكتارين يوسفي
+🍋	1		lemon citrus fruit sour حامض حمضيات فاكهه فواكه ليمون موالح
+🍋‍🟩	15.1		lime acidity citrus cocktail fruit garnish key margarita mojito refreshing salsa sour tangy tequila tropical zest اخضر استوائي الليم الماكولات والمشروبات حامض فاكهه حمضيات عصير فواكه ليم ليمون منعش
+🍌	0.6		banana fruit potassium بوتاسيوم فاكهه فواكه موز
+🍍	0.6		pineapple colada fruit pina tropical اناناس فاكهه فواكه
+🥭	11		mango food fruit tropical اكل استوائي استوائيه طعام فاكهه مانجا مانجه مانجو
+🍎	0.6		red apple diet food fruit health ripe تفاح احمر تفاحه فاكهه فواكه
+🍏	0.6		green apple fruit تفاح اخضر فاكهه فواكه
+🍐	1		pear fruit اجاص فاكهه فواكه كمثري نجاص
+🍑	0.6		peach fruit خوخ دراق درانقه فاكهه فواكه
+🍒	0.6		cherries berries cherry fruit red فاكهه فواكه كرز
+🍓	0.6		strawberry berry fruit فاكهه فراوله فريز فواكه
+🫐	13		blueberries berries berry bilberry blue blueberry food fruit بري توت حلوه زرع شراب طعام عنب فاكهه كيتو نبات
+🥝	3		kiwi fruit food طعام فاكهه فواكه كيوي
+🍅	0.6		tomato food fruit vegetable بندوره خضار خضرا طماطم
+🫒	13		olive food اوراق ثمار حبات زيت زيتون سلام صحي طعام غصن نبات
+🥥	5		coconut colada palm piña بينيا كولادا جوز الهند هند نخيل
+🥑	3		avocado food fruit افوكا افوكادو طعام فاكهه فواكه
+🍆	0.6		eggplant aubergine vegetable باتنجان باذنجان خضار
+🥔	3		potato food vegetable اكل بطاطا بطاطس خضار خضرا خضروات طعام
+🥕	3		carrot food vegetable جزر خضار خضرا خضروات طعام
+🌽	0.6		ear of corn crops farm maize maze ذره عرنوس كوز
+🌶️	0.7		hot pepper حار شطه فلفل احمر نبات
+🫑	13		bell pepper capsicum food vegetable اخضر حميه خضار دايت سلطه صحي طعام فلفل احمر حلو
+🥒	3		cucumber food pickle vegetable خضار خضرا خضروات خيار طعام كبيس مخللات
+🫝	18		pickle brine condiment cucumber ferment gherkin relish trouble تخليل تخمير خيار كبس كبيس مازق مطيب مقته مكبوس مملح ورطه مخلل
+🥬	11		leafy green bok burgers cabbage choy kale lettuce salad اخضر برجر بوك تشوي جرجير خس خضراء خضره خضروات سلطات سلطه كرفس لفت ملفوف ورقيات خضار ورقي
+🥦	5		broccoli cabbage wild بروكلي بروكولي قرنبيط الشتاء
+🧄	12		garlic flavoring اكل توم ثوم طعام طعم نكهه
+🧅	12		onion flavoring بصل بصله بكاء خضراوات دموع سلطه طعام طعم نكهه
+🥜	3		peanuts food nut peanut vegetable خضروات طعام فستق فول سوداني مكسرات
+🫘	14		beans food kidney legume small بقول بقوليات طعام فاصوليا فول كليه
+🌰	0.6		chestnut almond plant ابو فروه كستنا كستناء كستنه لوز نبات
+🫚	15		ginger root beer health herb natural spice اعشاب بيره توابل جذر الزنجبيل جعه زنجبيل صحه طبيعي عشب
+🫛	15		pea pod beans beanstalk edamame legume soybean vegetable veggie ادامامي بازلاء بقله بقوليات حبوب خضار ساق فول فاصولياء صويا قرن نباتي
+🍄‍🟫	15.1		brown mushroom food fungi fungus nature pizza portobello shiitake shroom spore sprout toppings truffle vegetable vegetarian veggie اضافات البيتزا الماكولات والمشروبات براعم خضروات طبيعي طعام فطر طبيعه خضار بني كماه مشروم نباتي
+🫜	16		root vegetable beet food garden radish salad turnip vegetarian بنجر جذر حديقه خضراوات شمندر لفت جذريه
+🍞	0.6		bread carbs food grain loaf restaurant toast wheat توست خبز رغيف عيش قمح مطعم
+🥐	3		croissant bread breakfast crescent food french roll خبز هلالي الشكل فرنسي كرواسون
+🥖	3		baguette bread food french الخبز الفرنسي باجيت باغيت خبز فرنجي فرنسي طعام
+🫓	13		flatbread arepa bread food gordita lavash naan pita اريبا افطار بيتا جائع خبز مسطح مفرود شطيره شهي طعام عشاء لذيذ لواش نان
+🥨	5		pretzel convoluted twisted بريتزل معرقل معقد ملتف ملتوي
+🥯	11		bagel bakery bread breakfast schmear اكل افطار بايغل بيجل خبز البيجل البيغل دونات دونس طعام عيش كعك مخبز مخبوزات
+🥞	3		pancakes breakfast crêpe food hotcake pancake اكل بانكيك تحلايه حلا حلو حلويات طعام فطائر فطيره كريب
+🧇	12		waffle breakfast indecisive iron ترويقه حلوي حلويات طعام فطور متردد مذبذب وافل
+🧀	1		cheese wedge جبن جبنه قطعه
+🍖	0.6		meat on bone عضم عظم لحم بعظم
+🍗	0.6		poultry leg bone chicken drumstick hungry turkey جوع جوعان جيعان حبش دجاجه ساق عظم فخذ دجاج فراخ
+🥩	5		cut of meat chop lambchop porkchop red steak ستيك قطعه لحم احمر لحمه حمره
+🥓	3		bacon breakfast food meat اكل بيكون طعام لحم خنزير مقدد
+🍔	0.6		hamburger burger eat fast food hungry برغر جوع جوعان جيعان مطعم همبرغر همبورغر برجر
+🍟	0.6		french fries fast food بطاطا بطاطس مقليه فاست فود ماك دونالد ماكدو مطعم
+🍕	0.6		pizza cheese food hungry pepperoni slice اكل بيتزا طعام مطعم
+🌭	1		hot dog frankfurter hotdog sausage سجق فرانكفورتر مقانق نقانق هوت دوغ
+🥪	5		sandwich bread خبز ساندوتش ساندويتش ساندويش عروس عيش
+🌮	1		taco mexican اكل تاكو طعام مكسيكي
+🌯	1		burrito mexican wrap اكل بوريتو سندويتش سندويش طعام عروس مكسيكي
+🫔	13		tamale food mexican pamonha wrapped تامال جائع ساندوتش شطيره شهي طعام لذيذ مكسيك ملفوف وجبه
+🥙	3		stuffed flatbread falafel food gyro kebab جيرو خبز مفرود محشو رغيف ساندويش فلافل شورما طعام كباب محشي
+🧆	12		falafel chickpea meatball حمص طعام طعميه فلافل قرص كرات لحم كره
+🥚	3		egg breakfast food اكل بيض طعام
+🍳	0.6		cooking breakfast easy egg fry frying over pan restaurant side sunny up ام عيون بيض بيضه مقليه ترويقه طبخ طهي فطور قلايه مطعم مقلاه مقلايه
+🥘	3		shallow pan of food casserole paella اكل بايلا طعام فايشه كاسرولا مسطحه مقلاه بها مقلايه
+🍲	0.6		pot of food soup stew اكل حله طعام طنجره مطعم وعاء يخنه
+🫕	13		fondue cheese chocolate food melted pot ski جبن حساء ذائب سائح سويسرا شهي شوكولاته طبيخ طعام فوندو موقد وعاء
+🥣	5		bowl with spoon breakfast cereal congee oatmeal porridge حساء شوربا شوربه طبق وملعقه فطور كاسه مامونيه
+🥗	3		green salad food اخضر اكل خضرا خضراء سلطه طعام
+🍿	1		popcorn corn movie pop بوب كورن بوشار ذره فشار فوشار فيشار فيلم موفي
+🧈	12		butter dairy اكل البان جبن جبنه زبد زبده طعام قشده منتجات
+🧂	11		salt condiment flavor mad salty shaker taste upset بهارات توابل حائر رشاشه ملح مالح مجنون مذاق مستاء ملاحه مملحه نكهه
+🥫	5		canned food can طعام معلب علب ماكولات معلبه معلبات
+🍱	0.6		bento box food اكل بنتو سوشي طعام علبه مطعم ياباني
+🍘	0.6		rice cracker food ارز اكل رز طعام قراقيش كراكرز مقرمشات
+🍙	0.6		rice ball japanese food ارز اكل رز طعام كره مطعم ياباني
+🍚	0.6		cooked rice food ارز مطبوخ اكل رز طعام مطعم
+🍛	0.6		curry rice food ارز وكاري اكل رز بالكاري طعام كاري كبسه مطعم هندي
+🍜	0.6		steaming bowl chopsticks food noodle pho ramen soup اكل ياباني حساء رامن سلطانيه البخار شوبستكس شوربا شوربه طعام مطعم معكرونه مكرونه نودلز
+🍝	0.6		spaghetti food meatballs pasta restaurant اكل ايطالي باستا سباغتي طعام طلياني مطعم معكرونه مكرونه
+🍠	0.6		roasted sweet potato food بطاطا حلوه مشويه معسله بطاطس مطعم
+🍢	0.6		oden food kebab restaurant seafood skewer stick اودين طعام مشكل كباب مشاوي مطعم
+🍣	0.6		sushi food اكل ياباني سوشي طعام مطعم
+🍤	0.6		fried shrimp prawn tempura تامبورا جمبري قريدس مطعم مقلي
+🍥	0.6		fish cake with swirl food pastry restaurant اكل سمك طعام كعكه بشكل حلزوني كفته ملفوفه ماكولات مطعم
+🥮	11		moon cake autumn festival yuèbǐng احتفال الخريف حفله حلويات خريف صين كعكه القمر كيكه مهرجان منتصف
+🍡	0.6		dango japanese dessert skewer stick sweet حلو ياباني حلوي الدانغو من الارز حلويات شيش
+🥟	5		dumpling empanada gyōza jiaozi pierogi potsticker اكل صيني امبانادا زلابي زلابيه صينيه طعام فطاير ماكولات
+🥠	5		fortune cookie prophecy بخت تبصير كعكه الحظ كوكي كوكيز نبوه
+🥡	5		takeout box chopsticks delivery food oyster pail اكل صيني دليفري ديليفيري شوبستيكس علبه طعام للخارج
+🍦	0.6		soft ice cream dessert food icecream restaurant serve sweet ايس كريم مخفف بررد بوظه حلو حلويات مطعم ميري
+🍧	0.6		shaved ice dessert restaurant sweet ايس كريم مجروش بررد بوظه مطعم
+🍨	0.6		ice cream dessert food restaurant sweet ايس كريم بارد برد بوظه حلو حلويات مطعم
+🍩	0.6		doughnut breakfast dessert donut food sweet حلو حلويات دونات كعكه محلاه مطعم
+🍪	0.6		cookie chip chocolate dessert sweet حلو حلويات كعكه كوكي مطعم
+🎂	0.6		birthday cake bday celebration dessert happy pastry sweet احتفال الماكولات والمشروبات تورته عيد ميلاد غاتو كعكه الميلاد كيكه عيدميلاد
+🍰	0.6		shortcake cake dessert pastry slice sweet اكل تحلايه تورته جاتو حلا حلو حلويات شريحه كيكه طعام غاتو قطعه من الكعك كيك مطعم
+🧁	11		cupcake bakery dessert sprinkles sugar sweet treat بهجه تحليه حلاوه حلو حلوي حلويات سكر مرشوش فرحه كاب كيك كب كعك مكوب كعكه صغيره مخبز مخبوزات
+🥧	5		pie apple filling fruit meat pastry pumpkin slice حشوه حلويات فطيره تفاح فواكه لحوم
+🍫	0.6		chocolate bar candy dessert halloween sweet tooth بار شيكولاته حلو حلويات شوكولا شوكولاته ضرسو طيب لوح شوكولاتا شيكولا
+🍬	0.6		candy cavities dessert halloween restaurant sweet tooth wrapper بونبون حلو حلوي حلويات ضرسو طيب كاندي مطعم
+🍭	0.6		lollipop candy dessert food restaurant sweet حلاوه حلو حلويات سوسيت مصاصه مطعم
+🍮	0.6		custard dessert pudding sweet بودينغ حلويات كاسترد كريم كراميل مطعم
+🍯	0.6		honey pot barrel bear food honeypot jar sweet اكل جره حلو حلويات دب صحي عسل مطعم نحل نحله
+🍼	1		baby bottle babies birth born drink infant milk newborn بيبرونه بيبي حليب رضيع زجاجه ارضاع الرضاعه لبن مشروب مصاصه مولود
+🥛	3		glass of milk drink حليب شراب كوب لبن
+☕	0.6		hot beverage cafe caffeine chai coffee drink morning steaming tea بخار زهورات ساخن سخن شاي شراب صباح صبحيه قهوه كوب مشروب
+🫖	13		teapot brew drink food pot tea ابريق شاي شراب ضيافه طعام غلايه مشروب وعاء
+🍵	0.6		teacup without handle beverage cup drink oolong tea شاي شراب فنجان بدون مقبض كاسه
+🍶	0.6		sake bar beverage bottle cup drink restaurant بار زجاجه وفنجان ساكي شراب فنجان مشروب مطعم
+🍾	1		bottle with popping cork bar drink بار زجاجه بسداده مفرقعه سداده شامبانيا شراب شمبانيا قنينه مشروب
+🍷	0.6		wine glass alcohol bar beverage booze club drink drinking drinks restaurant بار خمره شراب كاس كحول مشروب مطعم نبيذ
+🍸	0.6		cocktail glass alcohol bar booze club drink drinking drinks mad martini men شراب كاس عصير كوكتيل كحول مارتيني محل تقديم المشروبات مشروب
+🍹	0.6		tropical drink alcohol bar booze club cocktail drinking drinks drunk mai party tai tropics بار حفل كاسك كحول ماي تاي محل تقديم المشروبات مشروب استوائي
+🍺	0.6		beer mug alcohol ale bar booze drink drinking drinks octoberfest oktoberfest pint stein summer اوكتوبر فيست بار بيره جعه شراب كاس كاسك كحول ماغ مشروب
+🍻	0.6		clinking beer mugs alcohol bar booze bottoms cheers clink drinking drinks بار بيره جعه شيرز كاسا كاسك كحول كوب كوبان محل مشروب
+🥂	3		clinking glasses celebrate clink drink glass احتفال ارتطام حفل شراب شيرز كاس كاسان يرتطمان كاسك مشروب
+🥃	3		tumbler glass liquor scotch shot whiskey whisky شراب كحول كاس كبايه كوب زجاجي ليكور مشروب ويسكي
+🫗	14		pouring liquid accident drink empty glass oops pour spill water اوبس حادث سكب السائل شراب صب فارغ كوب ماء
+🥤	5		cup with straw drink juice malt soda soft water صودا عصير كاس وقشه للشرب ماء مشروب مي
+🧋	13		bubble tea boba food milk pearl حليب شاليموه شاي الفقاعات شراب طعام عصير فقاعات كافيتيريا كوب مشروب مقهي
+🧃	12		beverage box juice straw sweet شاليموه شراب عبوه عصير علبه قنينه كوب مرطبات يشرب
+🧉	12		mate drink بومبيجا جيربا شراب قرعه كوب مته متي مشروب
+🧊	12		ice cold cube iceberg ايس بارد برد ثلج جليدي طعام قمه جليد مكعب مكعبات
+🥢	5		chopsticks hashi jeotgarak kuaizi اكل صيني سوشي شوبستيكس عيدان للاكل
+🍽️	0.7		fork and knife with plate cooking dinner eat اكل سكين شوكه صحن طبخ طبق وشوكه وسكينه طعام طهي عشاء غدا عشا فطار food lunch breakfast
+🍴	0.6		fork and knife breakfast breaky cooking cutlery delicious dinner eat feed food hungry lunch restaurant yum yummy جائع جوع جوعان سكينه شوكه وسكينه صفره طبخ طعام عشاء غدا غذاء فطور ماكولات ومشروبات مطعم
+🥄	3		spoon eat tableware ادوات مائده اكل صفره طعام ملعقه ملقعه
+🔪	0.6		kitchen knife chef cooking hocho tool weapon اداه حاد سكين طهي شيف طبخ قطع مطبخ
+🫙	14		jar condiment container empty nothing sauce store برطمان تخزين حفظ طعام قطرميز
+🏺	1		amphora aquarius cooking drink jug tool weapon zodiac اداه برج جره دلو سلاح شراب طبخ طهي فخاره
+@سفر وأماكن
+🌍	0.7		globe showing europe africa earth world اوروبا وافريقيا افريقيا الارض العالم كره ارضيه تعرض
+🌎	0.7		globe showing americas earth world امريكا اميركا الارض العالم الكره الارضيه كره ارضيه الامريكتان تعرض الامريكتين
+🌏	0.6		globe showing asia australia earth world اسيا واستراليا ارض استراليا الارض العالم طبيعه كره ارضيه كوكب تعرض
+🌐	1		globe with meridians earth internet web world worldwide الارض انترنت خطوط طول عرض رمز كره ارضيه بخطوط نت
+🗺️	0.7		world map خريطه العالم عالم
+🗾	0.6		map of japan اليابان خريطه
+🧭	11		compass direction magnetic navigation orienteering اتجاه استرشاد بالبوصله بوصله تخييم تنقل توجيه سفر مغناطيسي مغناطيسيه ملاحه وجهه
+🏔️	0.7		snow capped mountain cold برد جبل بقمه ثلجيه جليد صقيع قمه مرتفع
+⛰️	0.7		mountain جبل
+🛘	17		landslide avalanche danger disaster earthquake mountain mudslide rocks انهيار طيني جبل خطر صخور كارثه هزه ارضيه انزلاق ارضي
+🌋	0.6		volcano eruption mountain nature انفجار بركان ثوران جبل طبيعه طقس
+🗻	0.6		mount fuji mountain nature ثلج جبل فوجي طبيعه قمه
+🏕️	0.7		camping تخييم خيمه
+🏖️	0.7		beach with umbrella استجمام استرخاء بحر جزيره شاطئ وشمسيه شمسيه مشمس
+🏜️	0.7		desert باديه صحراء
+🏝️	0.7		desert island تالا جزيره صحراويه صحراء نخله
+🏞️	0.7		national park جنينه حديقه وطنيه متنزه
+🏟️	0.7		stadium استاد مدرج ملعب
+🏛️	0.7		classical building اثر قديم كلاسيكي مبني اثري متحف
+🏗️	0.7		building construction crane انشاء انشاءات رافعه سقالات مبني ورشه بناء
+🧱	11		brick bricks clay mortar wall احجار اسمنت حائط حجاره حيط سد طمي طوب طوبه طين ملاط مونه
+🪨	13		rock boulder heavy solid stone tough اماكن تضاريس ثقيل جلمود حجر صخر صخره صلب طوب قاس قسوه وعر
+🪵	13		wood log lumber timber الواح خشب اماكن تصحر جذع شجره حطب قطع لوح مقطوع
+🛖	13		hut home house roundhouse shelter yurt بيت دائري سكن كوخ ماوي مبني مكان منزل يورت
+🏘️	0.7		houses house بلده بناء بيت منازل منزل
+🏚️	0.7		derelict house home حطام قديم مباني مبني مهجور مشعور منزل مهلهل هزه ارضيه
+🏠	0.6		house building country heart home ranch settle simple suburban suburbia where بيت ضاحيه ضيعه فيلا مبني مزرعه منزل البيت
+🏡	0.6		house with garden building country heart home ranch settle simple suburban suburbia where بيت حديقه ضيعه فيلا مبني منزل بحديقه
+🏢	0.6		office building city cubical job تجاري سنتر شغل عمل مبني اداري مدينه مكتب
+🏣	0.6		japanese post office building ارسال البريد بريد مبني مكتب ياباني
+🏤	1		post office european building اوروبي بريد مكتب
+🏥	0.6		hospital building doctor medicine ادويه حكيم دكتور دواء صليب الاحمر طبيب مبني مستشفي
+🏦	0.6		bank building بنك مال مبني مصاري مصرف نقد
+🏨	0.6		hotel building اوتيل فندق مبني مبيت
+🏩	0.6		love hotel building حب شهر العسل فندق مبني مكان للحب
+🏪	0.6		convenience store 24 building hours دكان سوق ساعه كشك مبني متجر بقاله صغير محل مول
+🏫	0.6		school building تعليم ثقافه مبني مدرسه
+🏬	0.6		department store building سنتر تسوق سوق شامل متجر
+🏭	0.6		factory building مبني مشغل مصنع
+🏯	0.6		japanese castle building بناء ياباني طراز قلعه يابانيه مبني
+🏰	0.6		castle european building قصر قلعه اوروبيه مبني
+💒	0.6		wedding chapel hitched nuptials romance رومانس رومانسيه رومنس زفاف زواج كنيسه
+🗼	0.6		tokyo tower برج طوكيو مرتفع يابان
+🗽	0.6		statue of liberty new ny nyc york الحريه تمثال حريه نيويورك
+⛪	0.6		church christian bless chapel cross religion كنيسه مبني مسيحيه
+🕌	1		mosque muslim islam masjid religion اسلام تراويح جامع دين رمضان صلاه الجمعه جماعه مسجد مسلمون prayer
+🛕	12		hindu temple اماكن ديانه طقوس دينيه معبد هندوسي هندوسيه هندي
+🕍	1		synagogue jew jewish judaism religion temple دين معبد يهودي يهود يهوديه
+⛩️	0.7		shinto shrine religion دين شنتو ضريح
+🕋	1		kaaba muslim hajj islam religion umrah اسلام الكعبه حج دين طواف كعبه مسلم مكه عمره
+⛲	0.6		fountain ماء مياه نافوره
+⛺	0.6		tent camping تخييم خيمه كشاف مخيم
+🌁	0.6		foggy fog جبل ضباب طبيعه طقس
+🌃	0.6		night with stars star ابنيه مرتفعه طقس ليل مع نجوم مدينه نيويورك
+🏙️	0.7		cityscape city ابنيه شاهقه مرتفعه مباني مدينه منظر ناطحات سحاب
+🌄	0.6		sunrise over mountains morning sun شروق علي جبل شمس الصباح بين جبلين صباح طبيعه
+🌅	0.6		sunrise morning nature sun شروق شمس صباح طبيعه طقس طلوع الشمس
+🌆	0.6		cityscape at dusk building city evening landscape sun sunset ابنيه شاهقه مرتفعه غروب مدينه غسق مساء
+🌇	0.6		sunset building dusk sun ابنيه مرتفعه شمس تغرب غسق مدينه مغيب
+🌉	0.6		bridge at night بحر وجسر جسر في الليل طقس ليل مساء
+♨️	0.6		hot springs hotsprings steaming رمز ساخن عيون متبخر يغلي ينابيع ساخنه ينبوع
+🎠	0.6		carousel horse entertainment العاب ترفيه حصان الدوامه مدينه ملاهي
+🛝	14		playground slide amusement park play playing sliding theme تزحلق حديقه العاب لعب ملعب منزلق اللعب
+🎡	0.6		ferris wheel amusement park theme ترفيه تسليه حديقه دولاب دوار ملاهي هواء عجله دواره فيريس مدينه العاب
+🎢	0.6		roller coaster amusement park theme ترفيه حديقه رعب قطار ملاهي مدينه العاب
+💈	0.6		barber pole cut fresh haircut shave تزيين شعر تصفيف حلاق حلق شاره صالون حلاقه محل
+🎪	0.6		circus tent ترفيه خيمه سرك سيرك
+🚂	1		locomotive caboose engine railway steam train trains travel جرار بخار سفر قطار قطر محرك مركبه نقل عام
+🚃	0.6		railway car electric train tram travel trolleybus ترام ركوب سفر عربه قطار كهربائي مركبه نقل عام
+🚄	0.6		high speed train railway shinkansen ركوب شينكانسن قطار سريع مركبه نقل عام
+🚅	0.6		bullet train high speed nose railway shinkansen travel سرعه فائقه سفر شينكانسن بوجه محدب قطار سريع مركبه نقل عام وجه
+🚆	1		train arrived choo railway تشو سكه حديد قطار قطر مركبه نقل عام وصول
+🚇	0.6		metro subway travel انفاق سفر مترو مركبه نقل عام
+🚈	1		light rail arrived monorail railway خفيف سفر سكه حديد قطار مركبه مونوريل نقل عام
+🚉	0.6		station railway train سفر سكه قطار محطه نقل عام
+🚊	1		tram trolleybus ترام سفر قطار مركبه
+🚝	1		monorail vehicle خط سكه حديد احادي قطار مركبه مونوريل نقل عام
+🚞	1		mountain railway car trip جبل رحله سكه حديد جبليه عربه قطار جبلي مركبه
+🚋	1		tram car bus trolley trolleybus باص ترام سياره مركبه
+🚌	0.6		bus school vehicle باص حافله مدرسه مركبه نقل تلاميذ
+🚍	0.7		oncoming bus cars اقتراب حافله باص مقتربه مركبه مقترب نقل
+🚎	1		trolleybus bus tram trolley اتوبيس ترولي كهربائي باص ركوب مركبه نقل عام
+🚐	1		minibus bus drive van vehicle باص حافله صغيره ركوب فان قياده مركبه نقل عام
+🚑	0.6		ambulance emergency vehicle اسعاف اومبلونس حاله طارئه سياره طاريء طواريء مركبه
+🚒	0.6		fire engine truck اطفاء حريق سياره مركبه
+🚓	0.6		police car 5 0 cops patrol سياره دوريه شرطه مركبه
+🚔	0.7		oncoming police car حاجز دوريه سياره شرطه مقتربه مركبه
+🚕	0.6		taxi cab cabbie car drive vehicle yellow uber اوبر تاكسي سيرفيس مركبه
+🚖	1		oncoming taxi cab cabbie cars drove hail yellow تاكسي مقترب ركوب سيرفيس مركبه نقل
+🚗	0.6		automobile car driving vehicle ركوب سياره قياده مركبه نقل عربيه طريق drive
+🚘	0.7		oncoming automobile car cars drove vehicle ركوب سياره قادمه مقتربه قياده مركبه نقل
+🚙	0.6		sport utility vehicle car drive recreational sportutility ار في تخييم رحله سياره عربيه مركبه استجمام رياضيه
+🛻	13		pickup truck automobile car flatbed pick up transportation بيك اب سائق سفر سياره شاحنه خفيفه طريق قياده مواصلات نقل
+🚚	0.6		delivery truck car drive vehicle توصيل دليفري ركوب شاحنه طلبات مركبه نقل
+🚛	1		articulated lorry car drive move semi truck vehicle انتقال بضائع شاحنه لوري شبه مقطوره مركبه
+🚜	1		tractor vehicle تراكتور تركتور جرار زراعه مركبه
+🏎️	0.7		racing car zoom سباق سبق سيارات سياره
+🏍️	0.7		motorcycle racing دباب دراجه بخاريه سباق سبق طقطاقي موتسيك موتو
+🛵	3		motor scooter دراجه ناريه سكوتر بمحرك طقطاقي قياده محرك نقل
+🦽	12		manual wheelchair accessibility امكانيه الوصول احتياجات خاصه اعاقه ذوو ذوي قعيد كرسي متحرك يدوي معاق مقعد وسيله
+🦼	12		motorized wheelchair accessibility اعاقه امكانيه الوصول احتياجات خاصه ذوو ذوي الاحتياجات الخاصه كرسي متحرك كهربائي
+🛺	12		auto rickshaw tuk الهند تكتوك توك توكتوك ريكاشه عربه هنديه مواصلات
+🚲	0.6		bicycle bike class cycle cycling cyclist gang ride spin spinning بسكلته دراجه ركوب سيكل مركبه
+🛴	3		kick scooter ركل سكوتر بدون محرك
+🛹	11		skateboard board skate skater wheels تزحلق تزلج رياضه زحلقه سكيت بورد عجل عجلات لوح التزلج متزلج مرح
+🛼	13		roller skate blades skates sport اماكن انشطه باتيناج ترفيه تزلج حذاء بعجلات مع عجلات رحله رياضه زلاجه مزلجه
+🚏	0.6		bus stop busstop حافلات سفر كاراج محطه موقف
+🛣️	0.7		motorway highway road اوتوستراد شارع طريق سريع
+🛤️	0.7		railway track train ترين سكه حديد قطار قطر
+🛢️	0.7		oil drum برميل نفط زيت
+⛽	0.6		fuel pump diesel fuelpump gas gasoline station بنزين بنزينه محطه مضخه وقود
+🛞	14		wheel car circle tire turn vehicle اطار دائره دوران سياره عجله مركبه
+🚨	0.6		police car light alarm alert beacon emergency revolving siren اضاءه دواره سياره شرطه انذار تنبيه حاجز ضوء طواريء
+🚥	0.6		horizontal traffic light intersection signal stop stoplight اشارات مرور افقيه اشاره
+🚦	1		vertical traffic light drove intersection signal stop stoplight اشارات مرور عرضيه اشاره راسيه السير سير تنظيم المرور ضوء
+🛑	3		stop sign octagonal توقف ستوب شكل سداسي علامه
+🚧	0.6		construction barrier اشاره انشاء اشغال تحت الانشاء قيد
+🛙	18		lighthouse beacon enlightenment guidance hope light maritime navigation sea signal امل ارشاد اشاره اضاءه بحر بحري بحريه تنبيه تنقل ضوء فنار محيط ملاحه مناره
+⚓	0.6		anchor ship tool اشاره اداه سفينه مرساه
+🛟	14		ring buoy float life lifesaver preserver rescue safety save saver swim انقاذ السلامه حفظ الحياه عوامه عوم منقذ
+⛵	0.6		sailboat boat resort sailing sea yacht شخطوره قارب مركب شراعي منتجع بحري يخت
+🛶	3		canoe boat زورق شخطوره قارب
+🚤	0.6		speedboat billionaire boat lake luxury millionaire summer travel ابحار زورق سفر صبف غني فخفخه قارب سريع مركبه يخت
+🛳️	0.7		passenger ship راكب سفر سفينه ركاب مركبه نقل عام
+⛴️	0.7		ferry boat passenger زورق سفر سفينه عباره مركب
+🛥️	0.7		motor boat motorboat ابحار بخاري زورق مركب مركبه يخت
+🚢	0.6		ship boat passenger travel باخره تايتنك سفر سفينه كروز مركبه مسافر نقل
+✈️	0.6		airplane aeroplane fly flying jet plane travel اقلاع سفر طائره طياره مركبه مسافر flight trip
+🛩️	0.7		small airplane aeroplane plane طائره صغيره مركبه
+🛫	1		airplane departure aeroplane check in departures plane رحيل سفر طائره مغادره مركبه مسافر نقل عام هربان وصول
+🛬	1		airplane arrival aeroplane arrivals arriving landing plane سفر طائره طياره مدرج مركبه مسافر هبوط وصول
+🪂	12		parachute hang glide parasail skydive ابحار بالمظلات الهوائيه السماء باراشوت تحليق رياضه قفز مظله هبوط هوايه
+💺	0.6		seat chair كرسي مقعد
+🚁	1		helicopter copter roflcopter travel vehicle سفر طائره مركبه نقل هليكوبتر
+🚟	1		suspension railway ركوب سكه حديد معلقه مركبه نقل عام
+🚠	1		mountain cableway cable gondola lift ski تليفريك جبل سياره قطار جبلي مركبه
+🚡	1		aerial tramway cable car gondola ropeway تيليفريك خط ترام هوائي عربه قطار غوندولا مركبه
+🛰️	0.7		satellite space ستالايت ستلايت فضاء قمر صناعي مركبه مكوك
+🚀	0.6		rocket launch rockets space travel انطلاق سفر صاروخ فضاء مركبه
+🛸	5		flying saucer ufo aliens extra terrestrial صحن طائر طبق غريب فضاء مخلوق فضائي مركبه فضائيه
+🛎️	0.7		bellhop bell hotel اوتيل جرس فندق مساعده
+🧳	11		luggage bag packing roller suitcase travel امتعه تروللي تعبئه حقائب السفر حقيبه بعجلات سفر شنط شنطه بعجل
+⌛	0.6		hourglass done sand time timer تاريخ توقيت رمال رمل زمن ساعه رمليه مكتمله مؤقت رملي مكتمل
+⏳	0.6		hourglass not done flowing hours sand timer waiting yolo ساعه رمليه مؤقت رملي غير مكتمل موقت
+⌚	0.6		watch clock time ساعه يد وقت
+⏰	0.6		alarm clock hours hrs late time waiting انتظار ساعات ساعه منبه وقت متاخر
+⏱️	1		stopwatch clock time توقيت ساعه توقف
+⏲️	1		timer clock توقيت ساعه مؤقت
+🕰️	0.7		mantelpiece clock time توقيت ساعه موقد وقت
+🕛	0.6		twelve oclock 12 00 clock time الثانيه عشر الساعه عشره الظهر توقيت ظهر وقت
+🕧	0.7		twelve thirty 12 30 clock time الثانيه عشر والنصف عشره الساعه توقيت وقت
+🕐	0.6		one oclock 1 00 clock time الساعه الواحده توقيت ساعه وقت
+🕜	0.7		one thirty 1 30 clock time الساعه الواحده والنصف توقيت وقت
+🕑	0.6		two oclock 2 00 clock time الثانيه الساعه
+🕝	0.7		two thirty 2 30 clock time الثانيه والنصف الساعه
+🕒	0.6		three oclock 3 00 clock time الثالثه الساعه
+🕞	0.7		three thirty 3 30 clock time ٣٠ الثالثه والنصف الساعه
+🕓	0.6		four oclock 4 00 clock time الرابعه الساعه
+🕟	0.7		four thirty 30 4 clock time الرابعه والنصف الساعه توقيت وقت
+🕔	0.6		five oclock 5 00 clock time الخامسه الساعه توقيت وقت
+🕠	0.7		five thirty 30 5 clock time الخامسه والنصف الساعه وقت
+🕕	0.6		six oclock 6 00 clock time السادسه الساعه توقيت وقت
+🕡	0.7		six thirty 30 6 clock السادسه والنصف الساعه توقيت وقت
+🕖	0.6		seven oclock 0 7 00 clock السابعه الساعه توقيت وقت
+🕢	0.7		seven thirty 30 7 clock السابعه والنصف الساعه توقيت وقت
+🕗	0.6		eight oclock 8 00 clock time الثامنه الساعه
+🕣	0.7		eight thirty 30 8 clock time 7 الثامنه والنصف الساعه
+🕘	0.6		nine oclock 9 00 clock time التاسعه الساعه توقيت وقت
+🕤	0.7		nine thirty 30 9 clock time التاسعه والنصف الساعه تسعه ونص
+🕙	0.6		ten oclock 0 10 00 clock الساعه العاشره توقيت وقت
+🕥	0.7		ten thirty 10 30 clock time الساعه العاشره والنصف توقيت وقت
+🕚	0.6		eleven oclock 11 00 clock time الحاديه عشر الساعه عشره ساعه
+🕦	0.7		eleven thirty 11 30 clock time الحاديه عشر ونصف الساعه توقيت وقت
+🌑	0.6		new moon dark space طبيعه طقس فضاء قمر محاق معتم
+🌒	1		waxing crescent moon dreams space طبيعه طقس فضاء قمر هلال اول شهر بدايه الشهر
+🌓	0.6		first quarter moon space اول تربيع طبيعه طقس فضاء قمر
+🌔	0.6		waxing gibbous moon space احدب متزايد طبيعه طقس فضاء قمر محدودب
+🌕	0.6		full moon space بدر طبيعه طقس فضاء قمر كامل
+🌖	1		waning gibbous moon space احدب تضاءل طقس فضاء قمر متناقص
+🌗	1		last quarter moon space تربيع ثان طبيعه طقس فضاء قمر
+🌘	1		waning crescent moon space طقس فضاء قمر متناقص هلال اخر الشهر
+🌙	0.6		crescent moon ramadan space الهلال رمضان طقس فضاء قمر هلال
+🌚	1		new moon face space طقس فضاء قمر محاق بوجه وجه
+🌛	0.6		first quarter moon face space اول بدايه الشهر بدر تربيع طقس فضاء قمر هلال وجه
+🌜	0.7		last quarter moon face dreams اخر الشهر تربيع حلم طقس فضا قمر وجه ثان
+🌡️	0.7		thermometer weather ترمومتر درجه الحراره طقس
+☀️	0.6		sun bright rays space sunny weather اشعه ساطعه شمس طبيعه طقس فضاء مشمس صباح حر morning
+🌝	1		full moon face bright بدر بوجه ساطعه طقس فضاء قمر مكتمل كامل وجه البدر
+🌞	1		sun with face beach bright day heat shine sunny sunshine weather حراره ساطع شاطيء شمس بوجه طقس فضاء لامع مشمس نجم نهار وجه الشمس
+🪐	12		ringed planet saturn saturnine اماكن الفضاء الخارجي زحل فضائي كواكب كوكب داخل حلقه
+⭐	0.6		star astronomy medium stars white فلك نجم متوسط ابيض نجمه نجوم
+🌟	0.6		glowing star glittery glow night shining sparkle win اشراق ربح زهو سطوع لامع لمعان مساء نجم ساطع
+🌠	0.6		shooting star falling night space انطلاق سقوط شهاب طبيعه فضاء قنص نجم
+🌌	0.6		milky way space درب التبانه طبيعه فضاء مجره نجوم
+☁️	0.6		cloud weather سحابه طبيعه طقس غمامه غيمه مغيم
+⛅	0.6		sun behind cloud cloudy weather سحابه شمس خلف السحب مع سحب طبيعه غيمه مغيم
+⛈️	0.7		cloud with lightning and rain thunder thunderstorm برق رعد سحابه وبرق ورعد شتاء طقس غمامه غيمه مطر
+🌤️	0.7		sun behind small cloud weather سحاب شمس خلف سحابه صغيره طبيعه طقس غيمه مشمس جزئيا
+🌥️	0.7		sun behind large cloud weather سحابه شمس خلف كبيره طقس غمامه غيمه
+🌦️	0.7		sun behind rain cloud weather سحب شتاء شمس خلف سحابه ومطر طقس غائم غمامه غيمه مشمس جزئيا مطر
+🌧️	0.7		cloud with rain weather سحابه ومطر سحب طبيعه طقس غمامه غيمه مطر ممطر rainy
+🌨️	0.7		cloud with snow cold weather بارد بلوري ثلج سحابه وثلج سماء طبيعه طقس غيم كريستال مطر ندي
+🌩️	0.7		cloud with lightning weather برق رعد سحابه وبرق طقس غيم غيمه مطر
+🌪️	0.7		tornado cloud weather whirlwind اعصار سحابه طبيعه طقس مدمر
+🌫️	0.7		fog cloud weather رمادي سحاب سحب ضباب ضبابي طقس غيمه غيوم داكنه معتم مغيمه ملبده
+🌬️	0.7		wind face blow cloud رياح سحاب طقس هبوب وجه ينفث ينفخ
+🌀	0.6		cyclone dizzy hurricane twister typhoon weather اعصار التيفون تيفون دوار طقس عاصفه
+🌈	0.6		rainbow gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia nature pride queer rain trans transgender weather الوان الطيف انعكاس الضوء انكسار تدبر تفكر طبيعه طقس قوس الله قزح مطر
+🌂	0.6		closed umbrella clothing rain امطار شتاء شتي شمسيه مغلقه طقس مطر مظله ملابس
+☂️	0.7		umbrella clothing rain شتاء شتي شمسيه طقس مطر مظله ملابس
+☔	0.6		umbrella with rain drops clothing drop weather تمطر شتاء شتي شمسه شمسيه وقطرات مطر طقس قطره مظله ملابس
+⛱️	0.7		umbrella on ground rain sun شمس شمسيه علي الارض طقس مطر مظله
+⚡	0.6		high voltage danger electric electricity lightning nature thunder thunderbolt zap اشاره جهد كهربي عال فولت برق توتر عالي خطر صاعقه طبيعه كهرباء
+❄️	0.6		snowflake cold snow weather بارد ثلج صقيع طبيعه طقس كتله كريستال برد
+☃️	0.7		snowman cold man snow برد جليد جمده رجل ثلج صقيع طقس
+⛄	0.6		snowman without snow cold man برد ثلج رجل بدون متساقط من الثلج صقيع مثلج
+☄️	1		comet space شهاب طبيعه فضاء محرق مذنب
+🪋	18		meteor apocalypse falling fireball gravity rock space star جاذبيه سقوط شهاب صخره فضاء كره نار نجمه نهايه العالم نيزك
+🔥	0.6		fire af burn flame hot lit litaf tool تاجج حريق ساخن شوب لهب نار يحرق حماس
+💧	0.6		droplet cold comic drop nature sad sweat tear water weather حزن دمع طبيعه طقس عرق قطره مبلل عرقا نقطه ماء هزل
+🌊	0.6		water wave nature ocean surf surfer surfing امواج ركوب البحر طبيعه طقس ماء محيط موجه مياه
+@أنشطة
+🎃	0.6		jack lantern celebration halloween pumpkin قرع قرعه مضيئه هالوين هالويين
+🎄	0.6		christmas tree celebration احتفال شجره الميلاد عيد
+🎆	0.6		fireworks boom celebration entertainment yolo العاب ناريه ابتهاج احتفال بووم حفله فرقيع مفرقعات
+🎇	0.6		sparkler boom celebration fireworks sparkle العاب ناريه بووم طراطيع عيد فرقيع ماسه مفرقعات
+🧨	11		firecracker dynamite explosive fire fireworks light pop popping spark العاب ناريه احتفال انفجار بهجه تفجير حفله ديناميت شراره شرر شعله ضوء فرقع فرقعه قنبله متفجرات مفرقعات مهرجان نار نيران
+✨	0.6		sparkles magic sparkle star ثلاث نجمات فضاء لامع نجمه نجوم ساطعه ومضات ومضه وميض
+🎈	0.6		balloon birthday celebrate celebration احتفال بالون بالونه حفله ذكري ميلاد عيد
+🎉	0.6		party popper awesome birthday celebrate celebration excited hooray tada woohoo احتفال بارتي بوبر بجنن حفله رائع زمور فرقعه مبتهج مبروك مبارك تهانينا congrats congratulations
+🎊	0.6		confetti ball celebrate celebration party woohoo احتفال حفله زينه فرح كره اوراق ملونه كونفتي
+🎋	0.6		tanabata tree japanese banner celebration بانر زينه شجره احتفال وشرائط ورقيه ياباني
+🎍	0.6		pine decoration japanese bamboo celebration plant احتفال باميو ديكور صنوبر عام جديد ياباني
+🎎	0.6		japanese dolls celebration doll festival احتفال دميه دميتان يابانيتان مهرجان ياباني
+🎏	0.6		carp streamer celebration اوراق ملونه احتفال الوان سمك ياباني علم قصاصات
+🎐	0.6		wind chime bell celebration جرس الريح دق الجرس ريح قرع
+🎑	0.6		moon viewing ceremony celebration احتفال برؤيه القمر استطلاع بهجه
+🧧	11		red envelope gift good hóngbāo lai luck money see اموال انغ بو ثروه ثري حظ سعيد ذهب صين ظرف احمر بكتابه صينيه علبه حمراء غلاف غني فلوس مصاري مغلف نقود هديه
+🎀	0.6		ribbon celebration احتفال افتتاح بابيون حفله شريط
+🎁	0.6		wrapped gift birthday bow box celebration christmas present surprise احتفال عيد ميلاد مفاجاه مناسبه هديه ملفوفه
+🎗️	0.7		reminder ribbon celebration احتفال تذكار تذكير شريطه
+🎟️	0.7		admission tickets ticket تذكره تذكرتا دخول تكت قبول
+🎫	0.6		ticket admission stub بطاقه تذكره ترفيه تيكت
+🎖️	0.7		military medal award celebration احتفال جائزه عسكري ميداليه عسكريه نيشان وسام
+🏆	0.6		trophy champion champs prize slay sport victory win winning ابطال انتصار بطل جائزه رياضه كاس ميداليه نصر
+🏅	1		sports medal award gold winner بطل جائزه ذهبيه رابح رياضه ميداليه رياضيه
+🥇	3		1st place medal first gold اول ذهبيه ميداليه مركز
+🥈	3		2nd place medal second silver ثان ثاني فضيه ميداليه مركز
+🥉	3		3rd place medal bronze third المركز الثالث برونزيه ثالث ميداليه مركز
+⚽	0.6		soccer ball football futbol sport جول طابه غول فوتبول قدم كره كوره ماتش match
+⚾	0.6		baseball ball sport بيسبول رياضه طابه كره
+🥎	11		softball ball glove sports underarm تنس سوفتبول ضربه تحتيه طابه قفاز كره صفراء لينه
+🏀	0.6		basketball ball hoop sport باسكت بول باسكتبول رياضه كره سله
+🏐	1		volleyball ball game كره طائره لعب
+🏈	0.6		american football ball bowl sport super رياضه سوبر بول طابه كره قدم امريكيه
+🏉	1		rugby football ball sport رجبي رغبي روجبي رياضه طابه كره
+🎾	0.6		tennis ball racquet sport تنس رياضه طابه كره مضرب وكره
+🥏	11		flying disc ultimate رياضه صحن طائر طبق فائق فريزبي قرص لعبه
+🎳	0.6		bowling ball game sport strike بولينغ رياضه طابه كره لعبه
+🏏	1		cricket game ball bat رياضه كره كريكيت لعبه مباراه مضرب
+🏑	1		field hockey ball game stick رياضه طابه عصا كره لعبه مباراه ملعب هوكي ارضي
+🏒	1		ice hockey game puck stick ثلج جليد رياضه عصا لعبه مباراه هوكي
+🥍	11		lacrosse ball goal sports stick تانس خشبه رياضه طابه عصا كره لاكروس لكروس مرمي مضرب هدف
+🏓	1		ping pong ball bat game paddle pingpong table tennis بنغ بونغ تنس الطاوله رياضه ضرب طاوله كره لعبه مباراه مضرب
+🏸	1		badminton birdie game racquet shuttlecock بدمنتن تنس الريشه راكيت رياضه ريشه شطكوك لاعب لعبه
+🥊	3		boxing glove بوكس رياضه قفاز كف ملاكمه
+🥋	3		martial arts uniform judo karate taekwondo تايكوندو جودو رياضه زي فنون قتاليه كاراتيه
+🥅	3		goal net جول رياضه شبكه المرمي غول مرمي
+⛳	0.6		flag in hole golf sport جولف حفره رياضه علم علي غولف
+⛸️	0.7		ice skate skating تزلج علي الجليد ثلج جليد حذاء رياضه
+🎣	0.6		fishing pole entertainment fish sport استجمام ترفيه رياضه سمك صناره صيد
+🤿	12		diving mask scuba snorkeling اداه تحت الماء سباحه سكوبا سنوركلينج غطس غوص حر قناع ماسك نظاره السباحه الغطس الغوص
+🎽	0.6		running shirt athletics sash جري ركض رياضه شيرت للجري ووشاح عدو قميص رياضي
+🎿	0.6		skis ski snow sport تزلج ثلج رياضه سكي
+🛷	5		sled luge sledge sleigh snow toboggan تزلج ثلج مزلاج مزلجه
+🥌	5		curling stone game rock حجره لعبه الكرلنغ رياضه صخره كيرلنغ مباراه
+🎯	0.6		bullseye bull dart direct entertainment game hit target اصابه صابها لعبه مباشر مركز هدف نشان
+🪀	12		yo fluctuate toy اطفال تارجح كلات لعبه يويو
+🪁	12		kite fly soar العاب تحليق طائره ورقيه طياره ورق طيران هواء
+🔫	0.6		water pistol gun handgun revolver tool weapon اداه طبنجه فرد لعبه مسدس ماء
+🎱	0.6		pool 8 ball 8ball billiard eight game بلياردو بيليار بيلياردو ثمانيه طابه كره رقم لعبه مباراه
+🔮	0.6		crystal ball fairy fairytale fantasy fortune future magic tale tool تبصير تنجيم حدوته خرافه سحر طالع كره كريستال مستقبل
+🪄	13		magic wand magician witch wizard ابرا كدابرا اشياء انشطه تعويذه ساحر ساحره سحر عصا سحريه
+🎮	0.6		video game controller entertainment العاب اكس بوكس كمبيوتر بلاي ستايشن جويستك فيديو غايم لعبه بلايستيشن gaming
+🕹️	0.7		joystick game video videogame العاب كمبيوتر ذراع تحكم عصا لعبه فيديو
+🎰	0.6		slot machine casino gamble gambling game slots جهاز قمار كازينو لعبه ميسر
+🎲	0.6		game die dice entertainment زهر لعبه نرد
+🧩	11		puzzle piece clue interlocking jigsaw احجيه الصور المقطوعه بازل تحدي تداخل تركيب دليل فزوره قطع قطعه لعبه لغز منشار
+🧸	11		teddy bear plaything plush stuffed toy تيدي دب فرو دبدوب دبوب دميه سمين لعبه محشوه بشكل محشو ممتليء
+🪅	13		piñata candy celebrate celebration cinco de festive mayo party pinada pinata اشياء انشطه احتفال بنياتا حفله حلوي عيد ميلاد معلقه مفاجاه هديه
+🪩	14		mirror ball dance disco glitter party الكره المضيئه حفل ديسكو رقص كره ملهي ليلي
+🪆	13		nesting dolls babooshka baboushka babushka doll matryoshka russia انشطه دميه روسيه روسيا عروسه لعبه ماتريوشكا
+♠️	0.6		spade suit card game بطاقه رمز كرت كوتشينه لعبه ورق شده ورقه البستوني
+♥️	0.6		heart suit card emotion game hearts رمز قلب قلوب كوتشينه لعبه ورق شده ورقه احمر
+♦️	0.6		diamond suit card game بطاقه رمز لعب ماسه ورق شده ورقه بشكل
+♣️	0.6		club suit card clubs game اوراق رمز سباتي شجره كوتشينه لعبه نادي نواد ورق شده لعب ورقه بشكل
+♟️	11		chess pawn dupe expendable بيدق جندي شطرنج ضعيف
+🃏	0.6		joker card game wildcard اوراق جوكر لعبه ورق شده ورقه يلعب
+🀄	0.6		mahjong red dragon game تنين احمر رمز لعبه ماهجونج ورق يابانيه
+🎴	0.6		flower playing cards japanese card game بطاقات لعب كرت زهور لعبه ياباني
+🎭	0.6		performing arts actor actress art entertainment mask theater theatre thespian بربارا ترفيه تمثيل شيكسبير فن استعراضي فنون جميله قناع وجه مسرح
+🖼️	0.7		framed picture art frame museum painting اطار وصوره رسم صوره غاليري فن متحف معرض
+🎨	0.6		artist palette art artsy arty colorful creative entertainment museum painter painting الوان باليت تلوين رسام رسم فن فنان لوحه الرسام
+🧵	11		thread needle sewing spool string ابره بكره حياكه خياطه خيط خيوط فتله مغزل نسيج
+🪡	13		sewing needle embroidery sew stitches sutures tailoring thread انشطه ابره اصلاح ملابس تطريز حياكه خياطه غرز فتله هوايه
+🧶	11		yarn ball crochet knit اشغال يدويه اعمال ابره وفتله حياكه خياطه خيط دوبار دوباره شله صوف صناره غرزه غزل فتله كره كروشيه لفه نسيج يدوي
+🪢	13		knot cord rope tangled tie twine twist ادوات انشطه ارتباط حبل عقده متشابك مجدول مربوط ميثاق
+@أشياء
+👓	0.6		glasses clothing eye eyeglasses eyewear عوينات ملابس نظارات نظاره
+🕶️	0.7		sunglasses dark eye eyewear glasses ظلام عتمه عوينات عين عيون مظلم نظارات نظاره شمس
+🥽	11		goggles dive eye protection scuba swimming welding حمايه العينين للعين سباح سباحه سنوركلينج شراره عوم عينين غطاس غطس غواص غوص غوغلز لحام مياه نظاره واقيه
+🥼	11		lab coat clothes doctor dr experiment jacket scientist white بالطو ابيض تجارب تجربه ثوب جاكت حكيم دكتور ستره طبيب عالم علوم مختبرات معطف مختبر معمل ملابس هدوم ياقه بيضاء
+🦺	12		safety vest emergency امان ثياب ستره سلامه صديري صريه طوارئ عامل فست فيست ملابس
+👔	0.6		necktie clothing employed serious shirt tie تياب ثياب جاد رابطه عنق قميص كرافات كرافته ملابس موظف وظيفه
+👕	0.6		shirt blue casual clothes clothing collar dressed shopping tshirt weekend تسوق تي شيرت تياب ثياب شوبينغ قميص ملابس نهايه الاسبوع ويك اند
+👖	0.6		jeans blue casual clothes clothing denim dressed pants shopping trousers weekend بنطال بنطلون تسوق تياب ثياب جينز شوبينغ ملابس نهايه الاسبوع ويك اند
+🧣	5		scarf bundle cold neck up برد دافئ شال عنق لفاف وشاح
+🧤	5		gloves hand قفازان كف يد
+🧥	5		coat brr bundle cold jacket up احح انوراك برد جاكيت دافئ ستره معطف
+🧦	5		socks stocking جرابات جوارب جورب شرابات كلسات
+👗	0.6		dress clothes clothing dressed fancy shopping تسوق تياب ثياب شوبينغ فستان قطعه واحده ملابس
+👘	0.6		kimono clothing comfortable تياب ثياب زي ياباني فستان كيمونو مريح ملابس يايان
+🥻	12		sari clothing dress ازياء هنديه ثياب ساري فستان ملابس موضه
+🩱	12		one piece swimsuit bathing suit بحر بدله استحمام سباحه غطس ثياب مايوه من قطعه واحده ملابس
+🩲	12		briefs bathing one piece suit swimsuit underwear بدله استحمام سباحه ثياب سروال قطعه واحده كيلوت مايوه ملابس تحتيه داخليه
+🩳	12		shorts bathing pants suit swimsuit underwear بدله استحمام ثياب شورت اخضر مايوه ملابس تحتيه داخليه سباحه غطس
+👙	0.6		bikini bathing beach clothing pool suit swim بحر بيكيني تياب ثياب سباحه مايو مسبح ملابس استحمام البحر
+👚	0.6		womans clothes blouse clothing collar dress dressed lady shirt shopping woman امراه تسوق تياب ثياب سيده شوبينغ فستان قميص ملابس حريمي ستاتيه
+🪭	15		folding hand fan clack clap cool cooling dance flirt flutter hot shy تبريد تهويه حر خجل رفرف رقص طي مروحه يدويه
+👛	0.6		purse clothes clothing coin dress fancy handbag shopping تسوق جزدان شنطه شوبينغ فلوس كيس نقود مال محفظه ملابس
+👜	0.6		handbag bag clothes clothing dress lady purse shopping تبضع جزدان حقيبه يد شراء شنطه شوبينغ محفظه ملابس
+👝	0.6		clutch bag clothes clothing dress handbag pouch purse جزدان حقيبه يد شنطه محفظه ملابس
+🛍️	0.7		shopping bags bag hotel اوتيل تسوق حقائب حقيبه شراء شنط فندق
+🎒	0.6		backpack backpacking bag bookbag education rucksack satchel school تعليم حقيبه مدرسه دراسه شنطه علم
+🩴	13		thong sandal beach flip flop sandals shoe thongs zōri ازياء الصيف اشياء باصبع حذاء شبشب حمام صنادل اصبع صندل للشاطئ قدم موضه نعل
+👞	0.6		mans shoe brown clothes clothing feet foot kick man shoes shopping تسوق ثياب جزمه حذاء رجالي رجل ركل شوبينغ لبط ملابس نعله
+👟	0.6		running shoe athletic clothes clothing fast kick shoes shopping sneaker tennis تسوق ثياب جري جزمه رياضه حذاء رياضي ركض ركل سريع سنيكرز شوبينغ عدو لبط ملابس يجري يركض يعدو
+🥾	11		hiking boot backpacking brown camping outdoors shoe احذيه بوت تخييم جزم جزمه برقبه حذاء لرحلات المشي رحله مخيم مشي لمسافات طويله مسافات مغامره نعل هايكينغ
+🥿	11		flat shoe ballet comfy flats slip on slipper باليرينا بلا كعب جزمه خفيفه فلات مريحه مسطحه واطيه حذاء باليه خفيف مريح مسطح نسائي بدون خف خفان دون نعل
+👠	0.6		high heeled shoe clothes clothing dress fashion heel heels shoes shopping stiletto woman احمر ثياب حذاء بكعب عال ستيليتو سكربينه فاشون فستان كعب ملابس
+👡	0.6		womans sandal clothing shoe woman امراه حذاء ستاتي سرمايه شحاطه صندال صندل حريمي ملابس
+🩰	12		ballet shoes dance احذيه باليرينا باليه حذاء رقص فن هوايه
+👢	0.6		womans boot clothes clothing dress shoe shoes shopping woman بوت حريمي ستاتي بوتس ثياب حذاء طويل الساق عال نسائي ملابس
+🪮	15		hair pick afro comb groom افرو تصفيف شعر افريقي كثافه مشط عريض يمشط يهندم
+👑	0.6		crown clothing family king medieval queen royal royalty win اسره مالكه تاج صراع العروش عائله ملابس ملك ملكي
+👒	0.6		womans hat clothes clothing garden hats party woman امراه برنيطه سيده قبعه حريمي ستاتيه ملابس نسائيه
+🎩	0.6		top hat clothes clothing fancy formal magic tophat برنيطه ترفيه سحر قبعه رسميه عاليه
+🎓	0.6		graduation cap celebration clothing education hat scholar احتفال تخرج تعليم قبعه
+🧢	5		billed cap baseball bent dad hat طاقيه قبعه بسبول بيسبول رياضيه كاب كاسكيت
+🪖	13		military helmet army soldier war warrior اشياء جندي جيش خوذه زي عسكري عسكريه محارب مقاتل مهنه واجب
+⛑️	0.7		rescue workers helmet aid cross face hat اسعاف خوذه بصليب ابيض رجل انقاذ صليب قبعه مساعده مسعف وجه
+📿	1		prayer beads clothing necklace religion تسبيح خرز دين صلاه قلاده مسبحه ملابس
+💄	0.6		lipstick cosmetics date makeup احمر شفاه تجميل حمره روج مستحضرات
+💍	0.6		ring diamond engaged engagement married romance shiny sparkling wedding الماس بتتجوزيني براق تجوزني تجوزيني تزوجني تزوجيني تقدم خاتم خطبه خطوبه رومانس رومانسيه رومنس زواج ماس مبروك متزوج مخطوب يلمع
+💎	0.6		gem stone diamond engagement jewel money romance wedding الماسه جوهره حجر كريم خطوبه رومانس رومانسيه رومنس زفاف زواج عرس غني ماسه مال مجوهرات
+🔇	1		muted speaker mute quiet silent sound تسكيت تصميت رمز سبيكر سماعه وعلامه الغاء صامت صمت ممنوع الحديث ميوت هدوء
+🔈	0.7		speaker low volume soft sound رمز سبيكر سماعه صوت منخفض مجهر مكبر جدا
+🔉	1		speaker medium volume sound رمز سبيكر سماعه بصوت منخفض صوت متوسط معتدل
+🔊	0.6		speaker high volume loud music sound سماعه بصوت مرتفع صوت عالي
+📢	0.6		loudspeaker address communication loud public sound اعلان تواصل سماعه محموله صوت عال مرتفع مجهار مكبر مكرفون
+📣	0.6		megaphone cheering sound تواصل مضخم الصوت ميغافون هتاف
+📯	1		postal horn post بوق جرس بريد نفخ
+🔔	0.6		bell break church sound جرس صوت فرصه كنيسه
+🔕	1		bell with slash forbidden mute no not prohibited quiet silent sound جرس عليه علامه الغاء رمز سكوت عدم الازعاج ممنوع استخدام الجرس الصوت هدوء
+🎼	0.6		musical score music note انغام سكور علامه موسيقيه موسيقي نغم نغمه
+🎵	0.6		musical note music sound صوت موسيقي نغم نوته موسيقيه اغنيه song
+🎶	0.6		musical notes music note sound رمز صوت موسيقي نوتات موسيقيه نوته
+🎙️	0.7		studio microphone mic music اذاعه استديو استوديو تسجيل صوتي مايك موسيقي ميكروفون
+🎚️	0.7		level slider music شريط منسوب مؤشر مزيكا مستوي موسيقي
+🎛️	0.7		control knobs music ازرار تحكم كونترول موسيقي
+🎤	0.6		microphone karaoke mic music sing sound صوت طرب غناء كاريوكي مايك موسيقي ميكروفون
+🎧	0.6		headphone earbud sound ترفيه سماعه راس صوت هيدفون
+📻	0.6		radio entertainment tbt video اذاعه ترفيه تسليه راديو فيديو
+🎷	0.6		saxophone instrument music sax اله موسيقيه ساكسفون موسيقي
+🎺	0.6		trumpet instrument music اله موسيقيه نفخ ترومبت عزف موسيقي
+🪊	17		trombone brass instrument jazz music sad slide الات النفخ اداه جاز حزين موسيقي نحاس ترومبون
+🪗	13		accordion box concertina instrument music squeeze squeezebox اله موسيقيه اشياء اصابع بيانو اكورديون احتفال عزف غناء فن موسيقي
+🎸	0.6		guitar instrument music strat اله موسيقيه روك غيتار موسيقي نغم
+🎹	0.6		musical keyboard instrument music piano بيانو عزف لوحه مفاتيح موسيقيه موسيقي
+🎻	0.6		violin instrument music اله موسيقيه عزف كمان كمنجا موسيقي
+🪕	12		banjo music stringed اله بانجو اداه البانجو مزيكا موسيقي وتريات
+🥁	3		drum drumsticks music تطبيل طبل طبله عصا الطبله موسيقي
+🪘	13		long drum beat conga instrument rhythm اداه اشياء احتفال دف دق رقص طبل طويل فرح كونغا لحن موسيقي
+🪇	15		maracas cha dance instrument music party percussion rattle shake shaker اله موسيقيه تشا حفله خشخيشه دق رجاجه رقص شخشيخه شخلل مركاس موسيقي نقر هز
+🪈	15		flute band fife flautist instrument marching music orchestra piccolo pipe recorder woodwind اله موسيقيه اداه اوركسترا عزف فلوت قصبه مزمار موسيقي نفخ
+🪉	16		harp cupid instrument love music orchestra اله اوركسترا قيثاره كيوبيد موسيقي
+📱	0.6		mobile phone cell communication telephone تليفون خلوي محمول موبايل نقال هاتف جوال
+📲	0.6		mobile phone with arrow build call cell communication receive telephone اجراء مكالمه استقبال اتصال تليفون تواصل خلوي رد علي سليلور موبايل هاتف جوال مع سهم
+☎️	0.6		telephone phone تليفون هاتف ارضي
+📞	0.6		telephone receiver communication phone voip تليفون تواصل سماعه هاتف مكالمه اتصل كلمني call
+📟	0.6		pager communication بيجر تواصل جهاز مناداه نداء الي
+📠	0.6		fax machine communication تلفاكس تواصل فاكس ماكنه
+🔋	0.6		battery بطاريه طاقه
+🪫	14		low battery drained electronic energy power الكتروني بطاريه ضعيفه طاقه منخفضه مستنزف
+🔌	0.6		electric plug electricity بريز فيش كهرباء فيشه
+💻	0.6		laptop computer office pc personal حاسوب شخصي كمبيوتر محمول كومبيوتر لابتوب مكتب code
+🖥️	0.7		desktop computer monitor ايكران ايكرون سطح مكتب سكرين شاشه كمبيوتر شخصي
+🖨️	0.7		printer computer برنتر طابعه كمبيوتر
+⌨️	1		keyboard computer ازرار الكمبيوتر كمبيوتر كومبيوتر كيبورد لوحه مفاتيح
+🖱️	0.7		computer mouse 3 ثلاثه زر فاره كمبيوتر كومبيوتر ماوس
+🖲️	0.7		trackball computer فاره كره مسار كمبيوتر كومبيوتر ماوس
+💽	0.6		computer disk minidisk optical بصري سي دس قرص كمبيوتر كومبيوتر ميني ديسك
+💾	0.6		floppy disk computer فلوبي قرص مرن
+💿	0.6		optical disk cd blu ray computer dvd bluray دي في سي قرص ضوئي كمبيوتر كومبيوتر
+📀	0.6		dvd blu ray cd computer disk optical بصري بلو راي دي في ديسك سي قرص كمبيوتر كومبيوتر
+🧮	11		abacus calculation calculator اله حاسبه اباكوس تعداد حساب حسابات عداد خشبي محاسبه معداد
+🎥	0.6		movie camera bollywood cinema film hollywood record تسجيل سينما صناعه افلام فيلم كاميرا هوليوود
+🎞️	0.7		film frames cinema movie اطارات سينما شريط سينمائي فيلم
+📽️	0.7		film projector cinema movie video افلام اسقاط فيديو بروجكتور جهاز عرض سينما عارض فلم فيلم
+🎬	0.6		clapper board action movie اكشون اكشيون ترفيه فيلم كلاكيت موفي
+📺	0.6		television tv video تلفزيون تليفزيون تي في سهره فيديو مشاهده
+📷	0.6		camera photo selfie snap tbt trip video التقاط انستاغرام تصوير سلفي سيلفي صوره فيديو كاميرا لحظات
+📸	1		camera with flash video تصوير فلاش فيديو كاميرا بفلاش
+📹	0.6		video camera camcorder tbt ذكريات فيديو كاميرا
+📼	0.6		videocassette old school tape vcr vhs video شريط فيديو
+🔍	0.6		magnifying glass tilted left lab pointing science search tool بحث تكبير عدسه مكبره اتجاه اليسار لليسار علم مختبر مكبر
+🔎	0.6		magnifying glass tilted right contact lab pointing science search tool اداه بحث عدسه مكبره اتجاه اليمين لليمين يسار علم مختبر مكبر
+🕯️	0.7		candle light اضاءه سلام شمعه ضوء
+💡	0.6		light bulb comic electric idea فكره كهرباء لمبه مضيئه مصباح مضاء
+🔦	0.6		flashlight electric light tool torch اداه الكتريك ضوء فلاش كشاف كهربائي
+🏮	0.6		red paper lantern bar light restaurant ازاكايا بار ضوء فانوس احمر بورق ورقي مطعم ياباني
+🪔	12		diya lamp light oil اداه اضاءه زيت سراج شمعه مشكاه مصباح ضياء مطفاه سجائر منفضه
+📔	0.6		notebook with decorative cover book decorated education school writing تعليم دفتر مزخرف مزين ملاحظات غلاف كتاب مدرسه
+📕	0.6		closed book education تعليم ثقافه دراسه كتاب مغلق مكتبه
+📖	0.6		open book education fantasy knowledge library novels reading امتحانات دراسه علم قراءه كتاب مفتوح مدرسه معرفه
+📗	0.6		green book education fantasy library reading تعلم تعليم دراسه قراءه كتاب اخضر مكتبه
+📘	0.6		blue book education fantasy library reading ازرق تعليم دراسه قراءه كتاب مدرسه مكتبه
+📙	0.6		orange book education fantasy library reading تعليم دراسه قراءه كتاب برتقالي مدرسه مكتبه
+📚	0.6		books book education fantasy knowledge library novels reading school study امتحانات تعليم جامعه دراسه درس قراءه كتاب كتب مدرسه معرفه وظيفيه مذاكره امتحان exam
+📓	0.6		notebook دفتر ملاحظات
+📒	0.6		ledger notebook دفتر كراسه ملاحظات
+📃	0.6		page with curl document paper صحيفه صفحه بطيه مطويه ملفوفه مستند
+📜	0.6		scroll paper تاريخ رساله مخطوطه ورقه ملفوفه
+📄	0.6		page facing up document paper اعلي صفحه بوجه لاعلي فوق مستند وجه ورق ورقه
+📰	0.6		newspaper communication news paper اخبار جريده صحافه صحيفه
+🗞️	0.7		rolled up newspaper news paper اخبار جريده صحيفه مطويه
+📑	0.6		bookmark tabs mark marker بوك مارك تبويب علامه لصاقات علامات توقف قراءه لصاقه مؤشر
+🔖	0.6		bookmark mark بوك مارك علامه توقف قراءه
+🏷️	0.7		label tag تاغ تاق تيكيت علامه ملصق
+🪙	13		coin dollar euro gold metal money rich silver treasure اشياء ثري ذهب عمله معدنيه فضه كنز مال معدن
+💰	0.6		money bag bank bet billion cash cost dollar gold million moneybag paid paying pot rich win اموال احتياط بنك حقيبه دولارات نقود دراهم دفع ذهب رهن شنطه غني فلوس كاش كيس مال مصاري مصرف راتب salary
+🪎	17		treasure chest gem gold jewels loot money prize silver valuables wealth اشياء ثمينه اموال ثروه جائزه جواهر جوهره ذهب غنيمه فضه صندوق كنز
+💴	0.6		yen banknote bank bill currency money note اموال بانكنوت بنك عمله فلوس مصاري مصرف نقود ورقه ين
+💵	0.6		dollar banknote bank bill currency money note اموال بنك بنكنوت دولار سيوله عمله فلوس مال مصاري مصرف نقود ورقه
+💶	1		euro banknote 100 bank bill currency money note rich ١٠٠ اموال بانكنوت مال مصاري نقود ورقه يورو
+💷	1		pound banknote bank bill billion cash currency money note pounds اموال بانكنوت باوند جنيه عمله فلوس كاش مال مصاري نقود ورقه
+💸	0.6		money with wings bank banknote bill billion cash dollar fly million note pay اموال باجنحه تطير بانكنوت طائر بليون دولار مال مصاري
+💳	0.6		credit card bank cash charge money pay بطاقه ائتمان بنك دفع كاش كردت كارد مال مصرف
+🧾	11		receipt accounting bookkeeping evidence invoice proof اثبات ايصال برهان حساب حسابات حفظ الدفاتر دليل ريسيت فاتوره فواتير محاسبه مستند وصل
+💹	0.6		chart increasing with yen bank currency graph growth market money rise trend upward اسهم مرتفعه ارتفاع اقتصاد انتاج بنك بيانات رمز زياده معدل سوق رائجه مال مخطط لبيانات متزايده مع الين مصارف نمو
+✉️	0.6		envelope mail email letter ايميل بريد الكتروني رساله ظرف
+📧	0.6		mail email letter ايميل بريد الكتروني تواصل خطاب رساله
+📨	0.6		incoming envelope delivering mail email letter receive sent ايميل بريد الكتروني مستلم تواصل توصيل خطاب ظرف كمبيوتر مرسال مرسل وارد
+📩	0.6		envelope with arrow communication down mail email letter outgoing send sent ايميل بريد الكتروني قادم مرسل وارد تواصل خطاب رساله وارده صادر ظرف
+📤	0.6		outbox tray box email letter mail sent ايميل بريد تواصل جارور رساله صندوق الوارد صادر علبه مرسل
+📥	0.6		inbox tray box email letter mail receive zero ايميل بريد مستلم تواصل جارور صندوق وارد صينيه علبه لا توجد رسائل
+📦	0.6		package box communication delivery parcel shipping بريد بضائع تسليم حزمه رزمه شحن طرد علبه كرتونه
+📫	0.6		closed mailbox with raised flag communication mail postbox بريد صندوق بعلامه لاعلي مغلق باشاره مرفوعه علبه
+📪	0.6		closed mailbox with lowered flag mail postbox بريد صندوق بعلامه لاسفل مغلق باشاره علبه
+📬	0.7		open mailbox with raised flag mail postbox بريد صندوق بعلامه لاسفل مفتوح باشاره مرفوعه علبه
+📭	0.7		open mailbox with lowered flag mail postbox بريد صندوق بعلامه لاعلي مفتوح باشاره لاسفل علبه
+📮	0.6		postbox mail mailbox بريد صندوق
+🗳️	0.7		ballot box with اقتراع انتخابات صندوق وورقه
+✏️	0.6		pencil تدوين رصاص قلم كتابه
+✒️	0.6		black nib pen حبر اسود خط ستيلو سن قلم كتابه
+🖋️	0.7		fountain pen حبر ستيلو قلم كتابه محبره
+🖊️	0.7		pen ballpoint جاف حبر قلم
+🖌️	0.7		paintbrush painting تلوين رسم فرشاه الوان
+🖍️	0.7		crayon قلم الوان شمع ملون
+📝	0.6		memo communication media notes pencil تدوين تذكير تواصل قلم رصاص مذكره ملاحظه ميديا
+🪌	18		eraser correction delete drawing erase error mistake remove rub undo writing ازاله تراجع تصحيح حذف خطا رسم غلط غلطه فرك كتابه محو مسح ممحاه
+💼	0.6		briefcase office حقيبه كتب شنطه مكتب شغل عمل دوام work job
+📁	0.6		file folder فولدر مجلد ملفات ملف
+📂	0.6		open file folder فولدر مجلد ملفات مفتوح ملف
+🗂️	0.7		card index dividers بطاقه ترتيب حاجز بطاقات حواجز فهرسه مؤشر
+📅	0.6		calendar date تقويم رزنامه روزنامه موعد اجتماع meeting
+📆	0.6		tear off calendar تقويم باوراق للقطع رزنامه روزنامه
+🗒️	0.7		spiral notepad note pad حلزوني ملاحظه ورقه ملاحظات
+🗓️	0.7		spiral calendar pad تقويم حلزوني رزنامه ورقه
+📇	0.6		card index old rolodex school دقه قديمه فهرس بطاقات كارت مدرسه
+📈	0.6		chart increasing data graph growth right trend up upward اتجاه لاعلي احصائيات ارتفاع بيانات زياده مخطط نمو
+📉	0.6		chart decreasing data down downward graph negative trend اتجاه لاسفل احصائيات انخفاض بيانات تراجع سقوط مخطط بياني
+📊	0.6		bar chart data graph احصائيات بيانات تخطيط مخطط بياني شريطي
+📋	0.6		clipboard do list notes لائحه لوح كتابه مشبكي لوحه ملصقات ليسته مشبك
+📌	0.6		pushpin collage pin تثبيت دبوس ضغط
+📍	0.6		round pushpin location map pin تثبيت دبوس مستدير مشبك موقع مكان لوكيشن
+📎	0.6		paperclip اتاش مشبك ورق
+🖇️	0.7		linked paperclips link paperclip اوراق اتاش مشبك ورق مقترن
+📏	0.6		straight ruler angle edge math straightedge حافه مستويه مسطره
+📐	0.6		triangular ruler angle math rule set slide triangle حساب رياضيات مثلث رسم مسطره مثلثه
+✂️	0.6		scissors cut cutting paper tool اداه قص مقص ورق
+🗃️	0.7		card file box بطاقه صندوق بطاقات ملف
+🗄️	0.7		file cabinet filing paper توثيق جارور جوارير خزانه ملفات ملف
+🗑️	0.7		wastebasket can garbage trash waste سله مهملات نفايات
+🔒	0.6		locked closed lock private خاص سري قفل مغلق مقفل
+🔓	0.6		unlocked cracked lock open unlock فتح قفل مفتوح
+🔏	0.6		locked with pen ink lock nib privacy حبر خصوصيه سريه قفل عليه قلم مغلق بقلم مقفل
+🔐	0.6		locked with key bike closed lock secure امن قفل دراجه هوائيه عليه مفتاح مغلق بمفتاح
+🔑	0.6		key keys lock major password unlock فتح قفل اساسي كلمه سر مرور مفتاح
+🗝️	0.7		old key clue lock فكره قديم قفل لغز مساعده مفتاح
+🪍	18		net with handle catch collect mesh trap التقاط جمع صيد فخ في شبكه بمقبض
+🔨	0.6		hammer home improvement repairs tool اداه اصلاح تصليح شاكوش عده مطرقه
+🪓	12		axe ax chop hatchet split wood اداه ادوات بلطه تقسيم تقطيع خشب شاكوش عامل فاس فلاح معدات نجار
+⛏️	0.7		pick hammer mining tool اداه تنقيب شاكوش فاس منجم
+⚒️	1		hammer and pick tool اداه ثقب دق شاكوش مطرقه ومثقاب
+🛠️	0.7		hammer and wrench spanner tool اداه شاكوش ومفتاح مفتاح
+🗡️	0.7		dagger knife weapon خنجر سكين سلاح سيف طعن
+⚔️	1		crossed swords weapon سلاح سيفان متصالبان معقوق
+💣	0.6		bomb boom comic dangerous explosion hot انفجار بووم خطر رعب قنبله مشاعر
+🪃	13		boomerang rebound repercussion weapon اداه استراليا اشياء ارتداد خذوف سلاح ضرب عصا مقوسه كيد مرتد هجوم
+🏹	1		bow and arrow sagittarius archer archery tool weapon zodiac برج الرامي رامي سلاح سهم قوس وسهم وتر
+🛡️	0.7		shield weapon حمايه درع سلاح
+🪚	13		carpentry saw carpenter cut lumber tool trim اداه اشياء خشب قطع منشار يدوي نجار
+🔧	0.6		wrench home improvement spanner tool اداه رانش رنش عده مفتاح ربط مفك
+🪛	13		screwdriver flathead handy screw tool اداه اشياء اصلاح براغي مفك عاده
+🔩	0.6		nut and bolt home improvement tool اصلاح برغي تصليح صاموله ومسمار عده عزقه مسمار
+⚙️	1		gear cog cogwheel tool اداه اعدادات بكره ترس مسننه
+🗜️	0.7		clamp compress tool vice اله ضغط اداه سنكري ملزمه
+⚖️	1		balance scale libra justice scales tool weight zodiac اداه برج الميزان توازن عداله كفتان ميزان وزن
+🦯	12		white cane accessibility blind probing اداه اعمي امكانيه الوصول احتياجات خاصه ضرير عصا سير كفيف
+🔗	0.6		link links حلقتان ربط روابط علامه رابط لينك
+⛓️‍💥	15.1		broken chain break breaking cuffs freedom سلسله مكسوره يكسر كسر اصفاد حريه
+⛓️	0.7		chains chain جنزير سلاسل سلسله
+🪝	13		hook catch crook curve ensnare point selling اداه اشياء ابزيم التقاط خطاف سمكه صناره صيد طعم كبشه كلاب مشبك نقطه شراء
+🧰	11		toolbox box chest mechanic red tool اداه ادراج ادوات صدر صندوق احمر عده علبه معدات مفكات ميكانيكي
+🧲	11		magnet attraction horseshoe magnetic negative positive shape جاذبيه جذب حدوه حرف حصان شكل فرس مغناطيس مغناطيسي هورس شو
+🪜	13		ladder climb rung step اشياء تسلق درج سلم النجاح صعود عارضه متسلق وصولي
+🪏	16		shovel bury dig garden hole plant scoop snow spade جاروف حفر حفره رفش مجراف
+⚗️	1		alembic chemistry tool اداه امبيق انبيق تقطير جهاز كيمياء مختبر
+🧪	11		test tube chemist chemistry experiment lab science انبوب اختبار انبوبه تجارب تجربه علوم كيمياء كيميائي معمل
+🧫	11		petri dish bacteria biologist biology culture lab احياء احيائي باكتيريا بكتيريا بيولوجي بيولوجيا تايه ثقافه صحفه بتري طبق عامل دماغ عينه فحص مختبر مش مركز مشوش الذهن معمل
+🧬	11		dna biologist evolution gene genetics life احيائي الجينوم الحامض النووي الحياه بيولوجي تطور جين جينات جيني حلزون حياه دي ان ايه اي علم الجينات
+🔬	1		microscope experiment lab science tool اداه بحث تجارب طب طبابه علم فحص مختبر ميكروسكوب
+🔭	1		telescope contact extraterrestrial science tool اداه تليسكوب سماء علم فضاء معاينه
+📡	0.6		satellite antenna aliens contact dish science تواصل دش ساتلايت ستلايت صحن طبق قمر صناعي علم هوائي
+💉	0.6		syringe doctor flu medicine needle shot sick tool vaccination ابره حقن تلقيح جريب حقنه دواء سرنجه طب طبيب طعم لقاح مرض مريض مطاعيم مطعوم
+🩸	12		drop of blood bleed donation injury medicine menstruation تبرع بالدم جرح حيض طب طمث قطره دم مختبر نزيف نقطه ينزف
+💊	0.6		pill doctor drugs medicated medicine pills sick vitamin التهاب انتيبيوتيك جرعه حبه دواء حبوب طب طبيب فيتامين مرض مريض
+🩹	12		adhesive bandage الم اصابه جرح ضماده لاصقه طب جروح
+🩼	14		crutch aid cane disability help hurt injured mobility stick اصابه اعاقه ضرر عصا عكاز مساعده وسيله علي الحركه
+🩺	12		stethoscope doctor heart medicine اداه دكتور سماعه طبيب طبيه ضربات القلب طب قلب كشف نبضات
+🩻	14		ray bones doctor medical skeleton skull xray اشعه سينيه طبي طبيب عظام هيكل عظمي
+🚪	0.6		door back closet front باب امامي خلفي خزانه مدخل
+🛗	13		elevator accessibility hoist lift اسانسير اشياء امكانيه الوصول رافع صعود مصعد نزول هبوط وصول
+🪞	13		mirror makeup reflection reflector speculum اثاث ادوات اشياء انعكاس تجميل تزيين ديكور عاكس مراه معدنيه
+🪟	13		window air frame fresh opening transparent view اشياء اطار اطلاله زجاجي شباك شفاف فتحه منظر نافذه نجاره هواء منعش وندوز
+🛏️	0.7		bed hotel sleep اوتيل سرير فندق نوم
+🛋️	0.7		couch and lamp hotel استراحه استرخاء اوتيل صوفه فندق كنبه ومصباح مصباح
+🪑	12		chair seat sit اثاث جلس جلوس خشب قعد قعود كرسي مقعد يقعد
+🚽	0.6		toilet bathroom تواليت حمام مرحاض
+🪠	13		plunger cup force plumber poop suction toilet ادوات اشياء امتصاص حمام سباك سباكه شفط ضغط مرحاض مكبس غطاس
+🚿	1		shower water استحمام شاور بخاخ دوش
+🛁	1		bathtub bath استرخاء بانيو حمام حوض استحمام دوش رغوه صابون مغطس
+🪤	13		mouse trap bait cheese lure mousetrap snare اشياء امسك جيري طعم فار فخ كمين مصيده فئران
+🪒	12		razor sharp shave اداه حاد حلاقه شفره موس
+🧴	11		lotion bottle moisturizer shampoo sunscreen بلسم زجاجه شامبو غسول لوشن مرطب واقي من اشعه الشمس
+🧷	11		safety pin diaper punk rock حفاضه حقيبه بانك روك دبوس امن امان فرنجي مشبك
+🧹	11		broom cleaning sweeping witch تنظيف ساحر ساحره شريره كنس مسح مقشه طائره مكنسه
+🧺	11		basket farming laundry picnic باسكت حصاد رحله قصيره زراعه سبت سله غسيل قش مزرعه يحصد
+🧻	11		roll of paper toilet towels بكره ورق كلينكس لفه مناديل حمام مناشف ورقيه تواليت
+🪣	13		bucket cask pail vat ادوات اشياء برميل تنظيف جردل خابيه دلو مسح وعاء
+🧼	11		soap bar bathing clean cleaning lather soapdish استحمام اغتسال تنظيف تنظيفه جلد حمام دش دوش رغوه شامبو شاور صابون طبق قالب لوح نظافه
+🫧	14		bubbles bubble burp clean floating pearl soap underwater تحت الماء تنظيف جشاء صابون طفو فقاعات
+🪥	13		toothbrush bathroom brush clean dental hygiene teeth toiletry اداه اسنان اشياء تسوس تنظيف حمام غسيل فرشاه فم نظافه
+🧽	11		sponge absorbing cleaning porous soak اسفنج اسفنجه تنظيف حك دعك سفنج سفنجه فراغ فراغات ماص مسام مسامي نظافه نقع
+🧯	11		fire extinguisher extinguish quench اخماد اطفاء حريق طفايه مطفاه
+🛒	3		shopping cart trolley تروللي تسوق شراء عربه التسوق سوق
+🚬	0.6		cigarette smoking اشاره تدخين سيجاره مسموح بالتدخين
+⚰️	1		coffin dead death vampire تابوت دفن مصاص دماء موت
+🪦	13		headstone cemetery dead grave graveyard memorial rip tomb tombstone اشياء اماكن حجر مقبره شاهد القبر عزاء قبر موت ميت نصب تذكاري وفاه
+⚱️	1		funeral urn ashes death جنازه رماد موتي وفاه
+🧿	11		nazar amulet bead blue charm evil eye talisman ازرق الخرزه الزرقاء تعويذه تميمه حاسد حسد حسود حظ خرزه زرقاء سحر طلاسم طلسم عمل عين الحسود
+🪬	14		hamsa fatima mary miriam amulet fortune guide hand palm protect protection العذراء تحصين تعويذه حسد حظ حمايه خمسه فاطمه كف مريم يد
+🗿	0.6		moai face moyai statue stoneface travel اصنام تمثال سفر صنم مواي موياي وجه
+🪧	13		placard card demonstration notice picket plaque protest sign اشياء اعلان اعتصام تعليمات سبوره لافته لوحه مظاهره يافطه
+🪪	14		identification card id credentials document license security امان بطاقه الهويه تعريف شخصيه بيانات اعتماد تحديد تحقيق الشخصيه رخصه
+@رموز
+🏧	0.6		atm sign automated bank cash money teller بنك صراف الي صرف علامه ماكينه فلوس كاش مال مصرف
+🚮	1		litter in bin sign litterbin اشاره صندوق النفايات رمز سله المهملات نفايات ضع في مكانها
+🚰	1		potable water drinking اشاره مياه شرب حنفيه عطش كوب ماء صالحه للشرب
+♿	0.6		wheelchair symbol access handicap اشاره دخول رمز كرسي متحرك
+🚹	0.6		mens room wc bathroom lavatory man restroom toilet اشاره تواليت علامه رجال غرفه للرجال مرحاض
+🚺	0.6		womens room wc bathroom lavatory restroom toilet woman اشاره حمام رمز علامه سيدات غرفه للبنات للسيدات
+🚻	0.6		restroom wc bathroom lavatory toilet اشاره مرحاض بيت الخلاء حمام خلاء دوره مياه رمز
+🚼	0.6		baby symbol changing اشاره طفل رمز داخل السياره محطه تغيير ملابس اطفال ولد
+🚾	0.6		water closet wc bathroom lavatory restroom toilet بيت الخلاء حمام خزانه خلاء دوره مياه رمز مرحاض
+🛂	1		passport control باسبور جواز سفر رمز مراقبه جوازات السفر
+🛃	1		customs packing جمارك جمرك رمز
+🛄	1		baggage claim arrived bags case checked journey packing plane ready travel trip استرداد الحقائب حقائب شناط
+🛅	1		left luggage baggage case locker امتعه تخزين حفظ حقائب سفر خدمه السفر خزانه رمز شنط مطار
+⚠️	0.6		warning caution اشاره تحذير تنبيه رمز
+🚸	1		children crossing child pedestrian traffic اطفال اشاره سير رمز عبور ممر مشاه
+⛔	0.6		no entry do fail forbidden not pass prohibited traffic اشاره حمراء بتاتا رمز غير مسموح كلا ممنوع الدخول المرور
+🚫	0.6		prohibited entry forbidden no not smoke اشاره رمز غير مسموح كلا ممنوع الدخول
+🚳	1		no bicycles bicycle bike forbidden not prohibited بسكلات دراجه هوائيه رمز مركبه ممنوع البسكلته ركوب الدراجات
+🚭	0.6		no smoking forbidden not prohibited smoke اشاره ممنوع التدخين رمز عدم
+🚯	1		no littering forbidden litter not prohibited اشاره لا تضع نفايات حافظ علي نظافه رمز ترم النفايات نقايات ممنوع وضع
+🚱	1		non potable water dry drinking prohibited جفاف غير صالحه للشرب مياه
+🚷	1		no pedestrians forbidden not pedestrian prohibited اشاره سير رمز ليس للمشاه مشاه ممنوع المشاه
+📵	1		no mobile phones cell forbidden not phone prohibited telephone جوال خلوي رمز عدم استعمال الهاتف ممنوع استخدام الجوال الخلوي الاتصال نقال هاتف
+🔞	0.6		no one under eighteen 18 age forbidden not prohibited restriction underage اقل من ١٨ رمز غير مسموح للقاصرين قاصر ممنوع لاقل عاما
+☢️	1		radioactive sign اشاره اشعاع اشعه رمز مشع
+☣️	1		biohazard sign اشاره خطر احيائي خطوره بيولوجيه رمز
+⬆️	0.6		up arrow cardinal direction north اتجاه رمز سهم لاعلي شمال كاردينال
+↗️	0.6		up right arrow direction intercardinal northeast اتجاه رمز سهم لاعلي اليمين شمال شرق
+➡️	0.6		right arrow cardinal direction east اتجاه رمز سهم لليمين شرق كاردينال
+↘️	0.6		down right arrow direction intercardinal southeast اتجاه جنوب شرق رمز سهم لاسفل اليمين
+⬇️	0.6		down arrow cardinal direction south اتجاه جنوب رمز سهم لاسفل كاردينال
+↙️	0.6		down left arrow direction intercardinal southwest اتجاه جنوب غرب رمز سهم لاسفل اليسار كاردينال
+⬅️	0.6		left arrow cardinal direction west اتجاه سهم لليسار غرب كاردينال
+↖️	0.6		up left arrow direction intercardinal northwest اتجاه رمز سهم لاعلي اليسار شمال غرب كاردينال
+↕️	0.6		up down arrow رمز سهم لاعلي واسفل
+↔️	0.6		left right arrow رمز سهم لليسار واليمين
+↩️	0.6		right arrow curving left رمز سهم ايسر بانحناء ايمن باتجاه اليسار منحن
+↪️	0.6		left arrow curving right رمز سهم ايسر بانحناء ايمن باتجاه اليمين منحن
+⤴️	0.6		right arrow curving up رمز سهم باتجاه الشمال صاعد لاعلي من اليسار
+⤵️	0.6		right arrow curving down رمز سهم باتجاه الجنوب لاسفل من اليسار
+🔃	0.6		clockwise vertical arrows arrow refresh reload اسهم راسيه مع عقارب الساعه عموديه باتجاه اعاده تحميل رمز سهمان راسيان علامه
+🔄	1		counterclockwise arrows button again anticlockwise arrow deja refresh rewindershins vu اسهم اعاده تحميل رمز زر عكس اتجاه عقارب الساعه سهم مجددا يعيد نفسه
+🔙	0.6		back arrow رجوع مع سهم ايسر
+🔚	0.6		end arrow النهايه الي اليسار انتهاء مع سهم ايسر رمز
+🔛	0.6		on arrow mark تشغيل مع علامه تعجب وسهم رمز سهم
+🔜	0.6		soon arrow brb omw راجع سهم علامه قريبا عوده مع ايمن
+🔝	0.6		top arrow homie up اعلي مع سهم لاعلي السهم توب رمز علامه موجب
+🛐	1		place of worship pray religion دين رمز صلاه عباده مصلي مكان
+⚛️	1		atom symbol atheist الحاد رمز نواه نووي
+🕉️	0.7		om hindu religion دين رمز هندوسي
+✡️	0.7		star of david jew jewish judaism religion داوود دين رمز نجم نجمه يهود يهودي
+☸️	0.7		wheel of dharma buddhist religion بوذي دارما دين رمز عجله
+☯️	0.7		yin yang difficult lives religion tao taoist total yinyang تكامل دين رمز صعب نصفان متكاملان
+✝️	0.7		latin cross christian christ religion جلجله دين رمز صليب لاتيني عيد الفصح فصح كاثوليك مسيح مسيحي
+☦️	1		orthodox cross christian religion دين رمز صليب ارثوزوكس مسيحيه
+☪️	0.7		star and crescent muslim islam ramadan religion اسلام دين رمز مسلم هلال ونجمه
+☮️	1		peace symbol healing peaceful رمز سلام شفاء
+🕎	1		menorah candelabrum candlestick hanukkah jewish judaism religion دين يهودي شمعدان شعار اليهوديه شموع هانوكا
+🔯	0.6		dotted six pointed star fortune jewish judaism تنجيم حط رمز نجمه سداسيه يهود
+🪯	15		khanda deg fateh khalsa sikh sikhism tegh religion ايمان سيخي السيخ خندا ديانه ديغ تيغ فاتح عقيده سيخيه
+♈	0.6		aries horoscope ram zodiac ابراج الابراج الحمل برج رمز
+♉	0.6		taurus bull horoscope ox zodiac ابراج الابراج الثور برج رمز
+♊	0.6		gemini horoscope twins zodiac ابراج الابراج الجوزاء برج توام رمز
+♋	0.6		cancer crab horoscope zodiac ابراج الابراج السرطان برج رمز
+♌	0.6		leo horoscope lion zodiac ابراج الابراج الاسد برج رمز
+♍	0.6		virgo horoscope zodiac ابراج الابراج العذراء برج رمز
+♎	0.6		libra balance horoscope justice scales zodiac ابراج الابراج الميزان برج رمز
+♏	0.6		scorpio scorpius horoscope scorpion zodiac ابراج الابراج العقرب برج
+♐	0.6		sagittarius archer horoscope zodiac ابراج الابراج القوس برج رمز
+♑	0.6		capricorn goat horoscope zodiac ابراج الابراج الجدي برج رمز عنزه ماعز معزايه
+♒	0.6		aquarius bearer horoscope water zodiac ابراج الابراج الدلو برج رمز
+♓	0.6		pisces fish horoscope zodiac ابراج الابراج الحوت برج رمز
+⛎	0.6		ophiuchus bearer serpent snake zodiac الابراج الحواء برج رمز
+🔀	1		shuffle tracks button arrow crossed اسهم يمني متداخله خلط زر
+🔁	1		repeat button arrow clockwise اسهم اتجاه عقارب الساعه تكرار زر
+🔂	1		repeat single button arrow clockwise once اسهم باتجاه عقارب الساعه مع رقم 1 عقرب تكرار مره واحده رمز زر سهم
+▶️	0.6		play button arrow right triangle تشغيل زر سهم مثلث يمين
+⏩	0.6		fast forward button arrow double تقديم سريع رمز زر سهم مزدوج لليمين يمين
+⏭️	0.7		next track button arrow scene triangle التالي المشهد المقطع رمز زر سهم مثلث
+⏯️	1		play or pause button arrow right triangle ايقاف مؤقت تشغيل او رمز زر سهم مثلث يمين
+◀️	0.6		reverse button arrow left triangle ترجيع زر سهم مثلث يسار
+⏪	0.6		fast reverse button arrow double rewind ترجيع سريع رمز زر سهم مزدوج لليسار يسار
+⏮️	0.7		last track button arrow previous scene triangle اخر مقطع المشهد السابق المقطع رمز زر سهم مثلث
+🔼	0.6		upwards button arrow red up زر لاعلي مثلث
+⏫	0.6		fast up button arrow double اعلي رمز زر سريع لاعلي سهم مزدوج
+🔽	0.6		downwards button arrow down red رمز زر لاسفل مثلث
+⏬	0.6		fast down button arrow double اسفل رمز زر سريع لاسفل سهم
+⏸️	0.7		pause button bar double vertical زر ايقاف مؤقت شريط ضعف متواز وقف
+⏹️	0.7		stop button square ايقاف زر مربع
+⏺️	0.7		record button circle تسجيل دائره زر
+⏏️	1		eject button خروج زر اخراج
+🎦	0.6		cinema camera film movie ترفيه سينما فيلم كاميرا موفي
+🔅	1		dim button brightness low اقل سطوع رمز زر معتم منخفض
+🔆	1		bright button brightness light حراره رمز زر السطوع سطوع مرتفع ساطع شمس مشمس
+📶	0.6		antenna bars bar cell communication mobile phone signal telephone انتين اشارات الجوال هوائي اشاره الاشاره تواصل جوال خلوي شبكه قوه مؤشر باشرطه هاتف
+🛜	15		wireless broadband computer connectivity hotspot internet network router smartphone wi fi wifi wlan انترنت اتصال لاسلكي شبكه كمبيوتر نطاق واسع نقطه هاتف ذكي واي فاي
+📳	0.6		vibration mode cell communication mobile phone telephone تليفون جوال رمز هاتف خلوي نقال وضع اهتزاز
+📴	0.6		mobile phone off cell telephone اغلاق الجوال تليفون جوال رمز هاتف خلوي مطفي مغلق
+♀️	4		female sign woman رمز انثي مؤنث
+♂️	4		male sign man رمز ذكر مذكر
+⚧️	13		transgender symbol رمز المتحولين جنسيا متحول متحوله
+✖️	0.6		multiply cancel multiplication sign الغاء خطا رمز ضرب علامه سميكه مضاعفه
+➕	0.6		plus بلس جمع رمز رياضيات زائد علامه عريضه
+➖	0.6		minus heavy math sign رمز رياضيات طرح علامه عريضه ناقص
+➗	0.6		divide division heavy math sign تقسيم رمز رياضيات علامه قسمه عريضه
+🟰	14		heavy equals sign answer equal equality math اجابه رياضيات علامه التساوي يساوي قاتمه
+♾️	11		infinity forever unbounded universal الي الابد اللا نهائيه نهايه المالا مالا
+‼️	0.6		double exclamation mark bangbang punctuation تعجب مزدوج رمز علامه ما هذا مدهش
+⁉️	0.6		exclamation question mark interrobang punctuation استفهام التعجب ترقيم تعجب واستفهام رمز علامه ماذا
+❓	0.6		red question mark punctuation استفهام ترقيم رمز سؤال علامه حمراء
+❔	0.6		white question mark outlined punctuation استفهام ترقيم رمز علامه بيضاء سؤال
+❕	0.6		white exclamation mark bang outlined punctuation ترقيم تعجب رمز علامه بيضاء
+❗	0.6		red exclamation mark bang punctuation ترقيم تعجب رمز علامه حمراء
+〰️	0.6		wavy dash punctuation رمز شرطه مموجه علامه صوت طويل مموج
+💱	0.6		currency exchange bank money اموال بنك تبديل عملات تغيير عمله صرف فلوس مال مصاري مصرف نقود
+💲	0.6		heavy dollar sign billion cash charge currency million money pay اموال ثروه دفع دولار علامه فلوس كاش مال
+⚕️	4		medical symbol aesculapius medicine staff رمز طبي صيدليه طب فريق
+♻️	0.6		recycling symbol recycle اشاره اعاده تدوير رمز صلبه علامه النفايات الصلبه
+⚜️	1		fleur de lis knights رمز زنبقه زهره فارس كشاف
+🔱	0.6		trident emblem anchor poseidon ship tool اداه رمز ثلاثي الشعب سفينه شعار علم مرساه
+📛	0.6		name badge اسم رمز ستيكر ملصق
+🔰	0.6		japanese symbol for beginner chevron green leaf tool yellow اخضر واصفر شوفرون مبتدئ ورقه خضراء وصفراء ياباني
+⭕	0.6		hollow red circle heavy large دائره كبيره سميكه شكل هندسي
+✅	0.6		check mark button checked checkmark complete completed done fixed tick تحديد تم صح علامه بيضاء زر خلاص خلصت finished
+☑️	0.6		check box with ballot checked done off tick اختيار اشاره صح اقتراع رمز مربع محدد
+✔️	0.6		check mark checked checkmark done heavy tick تحديد تم رمز علامه صح مشي الحال
+❌	0.6		cross mark cancel multiplication multiply الغاء اكس رمز ضرب علامه مضاعفه غلط ممنوع wrong
+❎	0.6		cross mark button multiplication multiply square رمز ضرب علامه في مربع مضاعفه
+➰	0.6		curly loop curl انشوطه رمز عقده
+➿	1		double curly loop curl اتصال مجاني اليابان رمز عقده مزدوجه
+〽️	0.6		part alternation mark بديل جزء رمز علامه
+✳️	0.6		eight spoked asterisk رمز نجمه ثمانيه
+✴️	0.6		eight pointed star رمز نجمه بثمان رؤوس نقاط
+❇️	0.6		sparkle رمز شراره لامع ومضه
+©️	0.6		copyright حقوق طبع رمز علامه نشر
+®️	0.6		registered رمز علامه التسجيل مسجل
+™️	0.6		trade mark tm trademark اشاره علامه تجاريه رمز
+🫟	16		splatter drip holi ink liquid mess paint spill stain انسكاب بخ بقع بقعه حبر دهان سائل سكب طلاء
+#️⃣	0.6		keycap مفتاح
+*️⃣	2		keycap مفتاح
+0️⃣	0.6		keycap 0 zero صفر مفتاح
+1️⃣	0.6		keycap 1 one مفتاح واحد
+2️⃣	0.6		keycap 2 two اثنان مفتاح
+3️⃣	0.6		keycap 3 three ثلاثه مفتاح
+4️⃣	0.6		keycap 4 four اربعه مفتاح
+5️⃣	0.6		keycap 5 five خمسه مفتاح
+6️⃣	0.6		keycap 6 six سته مفتاح
+7️⃣	0.6		keycap 7 seven سبعه مفتاح
+8️⃣	0.6		keycap 8 eight ثمانيه مفتاح
+9️⃣	0.6		keycap 9 nine تسعه مفتاح
+🔟	0.6		keycap 10 مفتاح
+🔠	0.6		input latin uppercase abcd letters احرف كبيره ابجديه انجليزيه انكليزيه الابجديه حرف لاتيني كبير رمز زر
+🔡	0.6		input latin lowercase abcd letters احرف صغيره حرف لاتيني صغير
+🔢	0.6		input numbers 1234 ١٢٣٤ ارقام ادخال اعداد رقم رمز زر عدد
+🔣	0.6		input symbols ادخال اشاره حساب رمز رموز زر
+🔤	0.6		input latin letters abc alphabet ابجديه ادخال لاتينيه انجليزي انجليزيه احرف الابجديه الانكليزيه اي بي سي رمز زر لاتيني
+🅰️	0.6		button blood type ايه رمز زر فئه دم فصيله
+🆎	0.6		ab button blood type ايه بي رمز زر فئه الدم دم فصيله
+🅱️	0.6		button blood type بي دم زر فصيله
+🆑	0.6		cl button زر مسح داخل مربع
+🆒	0.6		cool button بارد داخل مربع حلو رائع لطيف يا عين
+🆓	0.6		free button حر زر مجاني كلمه في مربع
+ℹ️	0.6		information رمز مصدر معلومات
+🆔	0.6		id button identity في مربع رمز زر معرف الهويه هويه
+Ⓜ️	0.6		circled circle ام حرف ميم دائره
+🆕	0.6		new button جديد رمز زر كلمه في مربع
+🆖	0.6		ng button في مربع رمز زر غير جيد صالح ما زابط مش منيح مو
+🅾️	0.6		button blood type رمز زر فئه دم فصيله او
+🆗	0.6		ok button okay في مربع اوكي رمز زر موافق
+🅿️	0.6		button parking انتظار سيارات رمز زر كاراج موقف
+🆘	0.6		sos button help في مربع انقذوني اسعاف النجده زر طوارئ مساعده نجده
+🆙	0.6		up button mark اعلي رمز علامه فوق
+🆚	0.6		vs button versus زر ضد في مقابل
+🈁	0.6		japanese here button katakana رمز هنا بالياباني في مربع ياباني
+🈂️	0.6		japanese service charge button katakana الزر خدمه برسوم باليابانيه مجانا مجاني ياباني
+🈷️	0.6		japanese monthly amount button ideograph الزر مبلغ شهري باليابانيه اليابانيه رمز رموز بالصينيه زر قيمه الشهريه ياباني
+🈶	0.6		japanese not free of charge button ideograph الزر غير مجاني باليابانيه رمز رموز بالصينيه زر ليس مجانيا مجانا يابان ياباني
+🈯	0.6		japanese reserved button ideograph الزر محجوز باليابانيه الياباني رمز
+🉐	0.6		japanese bargain button ideograph الزر صفقه باليابانيه اليابان رمز ميزه
+🈹	0.6		japanese discount button ideograph الزر خصم باليابانيه حسم رمز رموز بالصينيه زر
+🈚	0.6		japanese free of charge button ideograph الزر مجانا باليابانيه الياباني مجاني ياباتي
+🈲	0.6		japanese prohibited button ideograph الزر ممنوع باليابانيه رمز منع ياباني
+🉑	0.6		japanese acceptable button ideograph الزر مقبول باليابانيه صينيه ياباني
+🈸	0.6		japanese application button ideograph الزر تطبيق باليابانيه رمز رموز بالصينيه زر صيني ياباني
+🈴	0.6		japanese passing grade button ideograph الزر درجه النجاح باليابانيه الصينيه رمز رموز صينيه زر نجحنا معا ياباني
+🈳	0.6		japanese vacancy button ideograph الزر خال باليابانيه رمز صيني فارغ ياباني
+㊗️	0.6		japanese congratulations button ideograph الزر تهانينا باليابانيه صينيه مبروك
+㊙️	0.6		japanese secret button ideograph الزر سر باليابانيه صيني
+🈺	0.6		japanese open for business button ideograph الزر عمل باليابانيه المحل مفتوح رمز صيني ياباني يعمل
+🈵	0.6		japanese no vacancy button ideograph الزر غير خال باليابانيه الصينيه امتلاء بالصينيه رمز زر ياباني
+🔴	0.6		red circle geometric احمر دائره حمراء كبيره شكل هندسي
+🟠	12		orange circle اشكال برتقالي دائره برتقاليه شكل شمس طابه كره
+🟡	12		yellow circle اشكال اصفر اشاره صفراء دائره شكل شمس كره
+🟢	12		green circle اخضر اشكال اشاره خضراء دائره شكل طابه كره
+🔵	0.6		blue circle geometric ازرق دائره زرقاء كبيره شكل هندسي
+🟣	12		purple circle ارجواني اشكال بنفسجي دائره ارجوانيه بنفسجيه شكل طابه كره
+🟤	12		brown circle اشكال بني دائره بنيه شكل طابه كره
+⚫	0.6		black circle geometric دائره سوداء شكل هندسي هندسيه
+⚪	0.6		white circle geometric دائره بيضاء شكل هندسي
+🟥	12		red square card penalty احمر اشكال بطاقه حمراء شكل كارت مربع
+🟧	12		orange square اشكال اورونج برتقالي بطاقه صفراء شكل مربع
+🟨	12		yellow square card penalty اشكال اصفر انذار بطاقه صفراء شكل كارت مربع
+🟩	12		green square اخضر اشكال بطاقه خضراء شكل مربع
+🟦	12		blue square ازرق اشكال بطاقه زرقاء شكل مربع
+🟪	12		purple square اشكال بنفسجي شكل مربع موف
+🟫	12		brown square اشكال بني شكل مربع
+⬛	0.6		black large square geometric شكل هندسي مربع كبير اسود
+⬜	0.6		white large square geometric شكل هندسي مربع كبير ابيض
+◼️	0.6		black medium square geometric شكل هندسي مربع متوسط اسود
+◻️	0.6		white medium square geometric شكل هندسي مربع متوسط ابيض
+◾	0.6		black medium small square geometric شكل هندسي مربع صغير متوسط اسود
+◽	0.6		white medium small square geometric شكل هندسي مربع صغير متوسط ابيض
+▪️	0.6		black small square geometric شكل هندسي مربع صغير اسود
+▫️	0.6		white small square geometric شكل هندسي مربع صغير ابيض هندسه
+🔶	0.6		large orange diamond geometric برتقالي شكل هندسي ماسه كبيره برتقاليه معني
+🔷	0.6		large blue diamond geometric ازرق رمز شكل هندسي ماسه زرقاء كبيره معين
+🔸	0.6		small orange diamond geometric برتقالي رباعي شكل هندسي ماسه صغيره برتقاليه معين
+🔹	0.6		small blue diamond geometric ازرق الماسه رمز ماسه زرقاء صغيره
+🔺	0.6		red triangle pointed up geometric احمر مثلث لاعلي
+🔻	0.6		red triangle pointed down geometric احمر رمز شكل هندسي مثلث لاسفل
+💠	0.6		diamond with dot comic geometric جذاب شكل ماسه هندسي مع نقطه مشاعر معين ورد
+🔘	0.6		radio button geometric تبادلي راديو زر شكل هندسي
+🔳	0.6		white square button geometric outlined زر مربع ابيض شكل هندسي
+🔲	0.6		black square button geometric زر مربع اسود شكل هندسي
+@أعلام
+🏁	0.6		chequered flag checkered finish flags game race racing sport win العاب اولمبيك خط النهايه رايه ربح رياضه سباق سبق علم مربعات فوز مباراه
+🚩	0.6		triangular flag construction golf post اشغال جولف رايه علم مثلث معلومات موقع غولف ورشه
+🎌	0.6		crossed flags japanese celebration cross اعلام متقاطعه لليابان احتفال رايه علم ياباني علمان متقاطعان
+🏴	1		black flag waving رايه علم اسود يرفرف
+🏳️	0.7		white flag waving رايه رفرفه سلام علم ابيض يرفرف
+🏳️‍🌈	4		rainbow flag bisexual gay genderqueer glbt glbtq lesbian lgbt lgbtq lgbtqia pride queer trans transgender الوان الطيف طيف ال جي بي تي ثنائي الميول رايه علم قوس قزح متحول مثلي مثليات مثليه مثليين مسيره الفخر
+🏳️‍⚧️	13		transgender flag blue light pink white ابيض ازرق خفيف المتحولون جنسيا المتحولين زهري علم وردي
+🏴‍☠️	11		pirate flag jolly roger plunder treasure جولي روجر علم قراصنه قرصنه كنز كنوز
+🇦🇨	2		flag ascension island ac علم جزيره اسينشيون
+🇦🇩	2		flag andorra ad علم اندورا
+🇦🇪	2		flag united arab emirates ae علم الامارات العربيه المتحده
+🇦🇫	2		flag afghanistan af علم افغانستان
+🇦🇬	2		flag antigua barbuda ag علم انتيغوا وبربودا
+🇦🇮	2		flag anguilla ai علم انغويلا
+🇦🇱	2		flag albania al علم البانيا
+🇦🇲	2		flag armenia am علم ارمينيا
+🇦🇴	2		flag angola ao علم انغولا
+🇦🇶	2		flag antarctica aq علم انتاركتيكا
+🇦🇷	2		flag argentina ar علم الارجنتين
+🇦🇸	2		flag american samoa as علم ساموا الامريكيه
+🇦🇹	2		flag austria at علم النمسا
+🇦🇺	2		flag australia au علم استراليا
+🇦🇼	2		flag aruba aw علم اروبا
+🇦🇽	2		flag åland islands ax علم جزر الاند
+🇦🇿	2		flag azerbaijan az علم اذربيجان
+🇧🇦	2		flag bosnia herzegovina ba علم البوسنه والهرسك
+🇧🇧	2		flag barbados bb علم بربادوس
+🇧🇩	2		flag bangladesh bd علم بنغلاديش
+🇧🇪	2		flag belgium be علم بلجيكا
+🇧🇫	2		flag burkina faso bf علم بوركينا فاسو
+🇧🇬	2		flag bulgaria bg علم بلغاريا
+🇧🇭	2		flag bahrain bh علم البحرين
+🇧🇮	2		flag burundi bi علم بوروندي
+🇧🇯	2		flag benin bj علم بنين
+🇧🇱	2		flag st barthélemy bl علم سان بارتليمي
+🇧🇲	2		flag bermuda bm علم برمودا
+🇧🇳	2		flag brunei bn علم بروناي
+🇧🇴	2		flag bolivia bo علم بوليفيا
+🇧🇶	2		flag caribbean netherlands bq علم هولندا الكاريبيه
+🇧🇷	2		flag brazil br علم البرازيل
+🇧🇸	2		flag bahamas bs علم جزر البهاما
+🇧🇹	2		flag bhutan bt علم بوتان
+🇧🇻	2		flag bouvet island bv علم جزيره بوفيه
+🇧🇼	2		flag botswana bw علم بوتسوانا
+🇧🇾	2		flag belarus by علم بيلاروس
+🇧🇿	2		flag belize bz علم بليز
+🇨🇦	2		flag canada ca علم كندا
+🇨🇨	2		flag cocos keeling islands cc علم جزر كوكوس كيلينغ
+🇨🇩	2		flag congo kinshasa cd علم الكونغو كينشاسا
+🇨🇫	2		flag central african republic cf علم جمهوريه افريقيا الوسطي
+🇨🇬	2		flag congo brazzaville cg علم الكونغو برازافيل
+🇨🇭	2		flag switzerland ch علم سويسرا
+🇨🇮	2		flag côte divoire ci علم ساحل العاج
+🇨🇰	2		flag cook islands ck علم جزر كوك
+🇨🇱	2		flag chile cl علم تشيلي
+🇨🇲	2		flag cameroon cm علم الكاميرون
+🇨🇳	0.6		flag china cn علم الصين
+🇨🇴	2		flag colombia co علم كولومبيا
+🇨🇵	2		flag clipperton island cp علم جزيره كليبيرتون
+🇨🇶	16		flag sark cq علم سارك
+🇨🇷	2		flag costa rica cr علم كوستاريكا
+🇨🇺	2		flag cuba cu علم كوبا
+🇨🇻	2		flag cape verde cv علم الراس الاخضر
+🇨🇼	2		flag curaçao cw علم كوراساو
+🇨🇽	2		flag christmas island cx علم جزيره كريسماس
+🇨🇾	2		flag cyprus cy علم قبرص
+🇨🇿	2		flag czechia cz علم التشيك
+🇩🇪	0.6		flag germany de علم المانيا
+🇩🇬	2		flag diego garcia dg علم دييغو غارسيا
+🇩🇯	2		flag djibouti dj علم جيبوتي
+🇩🇰	2		flag denmark dk علم الدانمرك
+🇩🇲	2		flag dominica dm علم دومينيكا
+🇩🇴	2		flag dominican republic do علم جمهوريه الدومينيكان
+🇩🇿	2		flag algeria dz علم الجزائر
+🇪🇦	2		flag ceuta melilla ea علم سيوتا وميليلا
+🇪🇨	2		flag ecuador ec علم الاكوادور
+🇪🇪	2		flag estonia ee علم استونيا
+🇪🇬	2		flag egypt eg علم مصر
+🇪🇭	2		flag western sahara eh علم الصحراء الغربيه
+🇪🇷	2		flag eritrea er علم اريتريا
+🇪🇸	0.6		flag spain es علم اسبانيا
+🇪🇹	2		flag ethiopia et علم اثيوبيا
+🇪🇺	2		flag european union eu علم الاتحاد الاوروبي
+🇫🇮	2		flag finland fi علم فنلندا
+🇫🇯	2		flag fiji fj علم فيجي
+🇫🇰	2		flag falkland islands fk علم جزر فوكلاند
+🇫🇲	2		flag micronesia fm علم ميكرونيزيا
+🇫🇴	2		flag faroe islands fo علم جزر فارو
+🇫🇷	0.6		flag france fr علم فرنسا
+🇬🇦	2		flag gabon ga علم الغابون
+🇬🇧	0.6		flag united kingdom gb علم المملكه المتحده
+🇬🇩	2		flag grenada gd علم غرينادا
+🇬🇪	2		flag georgia ge علم جورجيا
+🇬🇫	2		flag french guiana gf علم غويانا الفرنسيه
+🇬🇬	2		flag guernsey gg علم غيرنزي
+🇬🇭	2		flag ghana gh علم غانا
+🇬🇮	2		flag gibraltar gi علم جبل طارق
+🇬🇱	2		flag greenland gl علم غرينلاند
+🇬🇲	2		flag gambia gm علم غامبيا
+🇬🇳	2		flag guinea gn علم غينيا
+🇬🇵	2		flag guadeloupe gp علم غوادلوب
+🇬🇶	2		flag equatorial guinea gq علم غينيا الاستوائيه
+🇬🇷	2		flag greece gr علم اليونان
+🇬🇸	2		flag south georgia sandwich islands gs علم جورجيا الجنوبيه وجزر ساندويتش
+🇬🇹	2		flag guatemala gt علم غواتيمالا
+🇬🇺	2		flag guam gu علم غوام
+🇬🇼	2		flag guinea bissau gw علم غينيا بيساو
+🇬🇾	2		flag guyana gy علم غيانا
+🇭🇰	2		flag hong kong sar china hk علم هونغ كونغ الصينيه منطقه اداريه خاصه
+🇭🇲	2		flag heard island mcdonald islands hm علم جزيره هيرد وجزر ماكدونالد
+🇭🇳	2		flag honduras hn علم هندوراس
+🇭🇷	2		flag croatia hr علم كرواتيا
+🇭🇹	2		flag haiti ht علم هايتي
+🇭🇺	2		flag hungary hu علم هنغاريا
+🇮🇨	2		flag canary islands ic علم جزر الكناري
+🇮🇩	2		flag indonesia id علم اندونيسيا
+🇮🇪	2		flag ireland ie علم ايرلندا
+🇮🇱	2		flag israel il علم اسرائيل
+🇮🇲	2		flag isle of man im علم جزيره مان
+🇮🇳	2		flag india in علم الهند
+🇮🇴	2		flag british indian ocean territory io علم الاقليم البريطاني في المحيط الهندي
+🇮🇶	2		flag iraq iq علم العراق
+🇮🇷	2		flag iran ir علم ايران
+🇮🇸	2		flag iceland is علم ايسلندا
+🇮🇹	0.6		flag italy it علم ايطاليا
+🇯🇪	2		flag jersey je علم جيرسي
+🇯🇲	2		flag jamaica jm علم جامايكا
+🇯🇴	2		flag jordan jo علم الاردن
+🇯🇵	0.6		flag japan jp علم اليابان
+🇰🇪	2		flag kenya ke علم كينيا
+🇰🇬	2		flag kyrgyzstan kg علم قيرغيزستان
+🇰🇭	2		flag cambodia kh علم كمبوديا
+🇰🇮	2		flag kiribati ki علم كيريباتي
+🇰🇲	2		flag comoros km علم جزر القمر
+🇰🇳	2		flag st kitts nevis kn علم سانت كيتس ونيفيس
+🇰🇵	2		flag north korea kp علم كوريا الشماليه
+🇰🇷	0.6		flag south korea kr علم كوريا الجنوبيه
+🇰🇼	2		flag kuwait kw علم الكويت
+🇰🇾	2		flag cayman islands ky علم جزر كايمان
+🇰🇿	2		flag kazakhstan kz علم كازاخستان
+🇱🇦	2		flag laos la علم لاوس
+🇱🇧	2		flag lebanon lb علم لبنان
+🇱🇨	2		flag st lucia lc علم سانت لوسيا
+🇱🇮	2		flag liechtenstein li علم ليختنشتاين
+🇱🇰	2		flag sri lanka lk علم سريلانكا
+🇱🇷	2		flag liberia lr علم ليبيريا
+🇱🇸	2		flag lesotho ls علم ليسوتو
+🇱🇹	2		flag lithuania lt علم ليتوانيا
+🇱🇺	2		flag luxembourg lu علم لوكسمبورغ
+🇱🇻	2		flag latvia lv علم لاتفيا
+🇱🇾	2		flag libya ly علم ليبيا
+🇲🇦	2		flag morocco ma علم المغرب
+🇲🇨	2		flag monaco mc علم موناكو
+🇲🇩	2		flag moldova md علم مولدوفا
+🇲🇪	2		flag montenegro me علم الجبل الاسود
+🇲🇫	2		flag st martin mf علم سان مارتن
+🇲🇬	2		flag madagascar mg علم مدغشقر
+🇲🇭	2		flag marshall islands mh علم جزر مارشال
+🇲🇰	2		flag north macedonia mk علم مقدونيا الشماليه
+🇲🇱	2		flag mali ml علم مالي
+🇲🇲	2		flag myanmar burma mm علم ميانمار بورما
+🇲🇳	2		flag mongolia mn علم منغوليا
+🇲🇴	2		flag macao sar china mo علم منطقه ماكاو الاداريه الخاصه
+🇲🇵	2		flag northern mariana islands mp علم جزر ماريانا الشماليه
+🇲🇶	2		flag martinique mq علم جزر المارتينيك
+🇲🇷	2		flag mauritania mr علم موريتانيا
+🇲🇸	2		flag montserrat ms علم مونتسرات
+🇲🇹	2		flag malta mt علم مالطا
+🇲🇺	2		flag mauritius mu علم موريشيوس
+🇲🇻	2		flag maldives mv علم جزر المالديف
+🇲🇼	2		flag malawi mw علم ملاوي
+🇲🇽	2		flag mexico mx علم المكسيك
+🇲🇾	2		flag malaysia my علم ماليزيا
+🇲🇿	2		flag mozambique mz علم موزمبيق
+🇳🇦	2		flag namibia na علم ناميبيا
+🇳🇨	2		flag new caledonia nc علم كاليدونيا الجديده
+🇳🇪	2		flag niger ne علم النيجر
+🇳🇫	2		flag norfolk island nf علم جزيره نورفولك
+🇳🇬	2		flag nigeria ng علم نيجيريا
+🇳🇮	2		flag nicaragua ni علم نيكاراغوا
+🇳🇱	2		flag netherlands nl علم هولندا
+🇳🇴	2		flag norway no علم النرويج
+🇳🇵	2		flag nepal np علم نيبال
+🇳🇷	2		flag nauru nr علم ناورو
+🇳🇺	2		flag niue nu علم نيوي
+🇳🇿	2		flag new zealand nz علم نيوزيلندا
+🇴🇲	2		flag oman om علم عمان
+🇵🇦	2		flag panama pa علم بنما
+🇵🇪	2		flag peru pe علم بيرو
+🇵🇫	2		flag french polynesia pf علم بولينيزيا الفرنسيه
+🇵🇬	2		flag papua new guinea pg علم بابوا غينيا الجديده
+🇵🇭	2		flag philippines ph علم الفلبين
+🇵🇰	2		flag pakistan pk علم باكستان
+🇵🇱	2		flag poland pl علم بولندا
+🇵🇲	2		flag st pierre miquelon pm علم سان بيير ومكويلون
+🇵🇳	2		flag pitcairn islands pn علم جزر بيتكيرن
+🇵🇷	2		flag puerto rico pr علم بورتوريكو
+🇵🇸	2		flag palestinian territories ps علم الاراضي الفلسطينيه
+🇵🇹	2		flag portugal pt علم البرتغال
+🇵🇼	2		flag palau pw علم بالاو
+🇵🇾	2		flag paraguay py علم باراغواي
+🇶🇦	2		flag qatar qa علم قطر
+🇷🇪	2		flag réunion re علم روينيون
+🇷🇴	2		flag romania ro علم رومانيا
+🇷🇸	2		flag serbia rs علم صربيا
+🇷🇺	0.6		flag russia ru علم روسيا
+🇷🇼	2		flag rwanda rw علم رواندا
+🇸🇦	2		flag saudi arabia sa علم المملكه العربيه السعوديه
+🇸🇧	2		flag solomon islands sb علم جزر سليمان
+🇸🇨	2		flag seychelles sc علم سيشل
+🇸🇩	2		flag sudan sd علم السودان
+🇸🇪	2		flag sweden se علم السويد
+🇸🇬	2		flag singapore sg علم سنغافوره
+🇸🇭	2		flag st helena ascension tristan da cunha sh علم سانت هيلينا
+🇸🇮	2		flag slovenia si علم سلوفينيا
+🇸🇯	2		flag svalbard jan mayen sj علم سفالبارد وجان ماين
+🇸🇰	2		flag slovakia sk علم سلوفاكيا
+🇸🇱	2		flag sierra leone sl علم سيراليون
+🇸🇲	2		flag san marino sm علم سان مارينو
+🇸🇳	2		flag senegal sn علم السنغال
+🇸🇴	2		flag somalia so علم الصومال
+🇸🇷	2		flag suriname sr علم سورينام
+🇸🇸	2		flag south sudan ss علم جنوب السودان
+🇸🇹	2		flag são tomé príncipe st علم ساو تومي وبرينسيبي
+🇸🇻	2		flag el salvador sv علم السلفادور
+🇸🇽	2		flag sint maarten sx علم سانت مارتن
+🇸🇾	2		flag syria sy علم سوريا
+🇸🇿	2		flag eswatini sz علم اسواتيني
+🇹🇦	2		flag tristan da cunha ta علم تريستان دا كونا
+🇹🇨	2		flag turks caicos islands tc علم جزر توركس وكايكوس
+🇹🇩	2		flag chad td علم تشاد
+🇹🇫	2		flag french southern and antarctic lands tf علم الاقاليم الجنوبيه الفرنسيه
+🇹🇬	2		flag togo tg علم توغو
+🇹🇭	2		flag thailand th علم تايلاند
+🇹🇯	2		flag tajikistan tj علم طاجيكستان
+🇹🇰	2		flag tokelau tk علم توكيلاو
+🇹🇱	2		flag timor leste tl علم تيمور ليشتي
+🇹🇲	2		flag turkmenistan tm علم تركمانستان
+🇹🇳	2		flag tunisia tn علم تونس
+🇹🇴	2		flag tonga to علم تونغا
+🇹🇷	2		flag türkiye tr علم تركيا
+🇹🇹	2		flag trinidad tobago tt علم ترينيداد وتوباغو
+🇹🇻	2		flag tuvalu tv علم توفالو
+🇹🇼	2		flag taiwan tw علم تايوان
+🇹🇿	2		flag tanzania tz علم تنزانيا
+🇺🇦	2		flag ukraine ua علم اوكرانيا
+🇺🇬	2		flag uganda ug علم اوغندا
+🇺🇲	2		flag outlying islands um علم جزر الولايات المتحده النائيه
+🇺🇳	4		flag united nations un علم الامم المتحده
+🇺🇸	0.6		flag united states us علم الولايات المتحده
+🇺🇾	2		flag uruguay uy علم اورغواي
+🇺🇿	2		flag uzbekistan uz علم اوزبكستان
+🇻🇦	2		flag vatican city va علم الفاتيكان
+🇻🇨	2		flag st vincent grenadines vc علم سانت فنسنت وجزر غرينادين
+🇻🇪	2		flag venezuela ve علم فنزويلا
+🇻🇬	2		flag british virgin islands vg علم جزر فيرجن البريطانيه
+🇻🇮	2		flag virgin islands vi علم جزر فيرجن الامريكيه
+🇻🇳	2		flag vietnam vn علم فيتنام
+🇻🇺	2		flag vanuatu vu علم فانواتو
+🇼🇫	2		flag wallis futuna wf علم جزر والس وفوتونا
+🇼🇸	2		flag samoa ws علم ساموا
+🇽🇰	2		flag kosovo xk علم كوسوفو
+🇾🇪	2		flag yemen ye علم اليمن
+🇾🇹	2		flag mayotte yt علم مايوت
+🇿🇦	2		flag south africa za علم جنوب افريقيا
+🇿🇲	2		flag zambia zm علم زامبيا
+🇿🇼	2		flag zimbabwe zw علم زيمبابوي
+🏴󠁧󠁢󠁥󠁮󠁧󠁿	5		flag england gbeng علم انجلترا
+🏴󠁧󠁢󠁳󠁣󠁴󠁿	5		flag scotland gbsct علم اسكتلندا
+🏴󠁧󠁢󠁷󠁬󠁳󠁿	5		flag wales gbwls علم ويلز
