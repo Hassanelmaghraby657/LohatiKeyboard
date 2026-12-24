@@ -4,6 +4,9 @@ import UIKit
 enum Theme {
     static var name = ThemeName.samsung
     static var shape = KeyShape.rounded
+    static var highContrast = false
+    static var fontScale: CGFloat = 1
+    static var holdDelay: TimeInterval = 0.38
 
     static func color(_ v: UInt32) -> UIColor {
         UIColor(red: CGFloat((v >> 16) & 255) / 255, green: CGFloat((v >> 8) & 255) / 255,
@@ -11,6 +14,7 @@ enum Theme {
     }
     private static func pick(_ part: KeyPath<Palette, UInt32>) -> UIColor {
         let theme = name
+        if highContrast { return color(Palette.highContrast[keyPath: part]) }
         return UIColor { traits in
             color(theme.palette(dark: theme.isDark ?? (traits.userInterfaceStyle == .dark))[keyPath: part])
         }
@@ -64,7 +68,6 @@ final class KeyView: UIView {
         label.textAlignment = .center
         label.adjustsFontSizeToFitWidth = true
         label.minimumScaleFactor = 0.6
-        hintLabel.font = .systemFont(ofSize: 9)
         hintLabel.textAlignment = .right
         icon.contentMode = .center
         [label, hintLabel, icon].forEach(cap.addSubview)
@@ -88,7 +91,10 @@ final class KeyView: UIView {
         hintLabel.textColor = Theme.hint
         icon.tintColor = Theme.text
         label.text = key.label
-        hintLabel.text = key.hint
+        hintLabel.text = key.showsHint ? key.hint : nil
+        cap.layer.borderWidth = Theme.highContrast ? 1.5 : 0
+        cap.layer.borderColor = UIColor.white.cgColor
+        hintLabel.font = .systemFont(ofSize: 9 * min(Theme.fontScale, 1.2))
         label.textColor = key.action == .enter ? Theme.accent : Theme.text
         var symbol: String?
         var name = key.label
@@ -108,9 +114,9 @@ final class KeyView: UIView {
             UIImage(systemName: $0, withConfiguration: UIImage.SymbolConfiguration(pointSize: 17))
         }
         if case .text = key.action {
-            label.font = .systemFont(ofSize: 21)
+            label.font = .systemFont(ofSize: 21 * Theme.fontScale)
         } else {
-            label.font = .systemFont(ofSize: key.action == .space ? 12 : 15)
+            label.font = .systemFont(ofSize: (key.action == .space ? 12 : 15) * min(Theme.fontScale, 1.15))
         }
         paint()
     }
@@ -139,7 +145,7 @@ final class KeyView: UIView {
         paint()
         delegate?.keyDown(self)
         if key.action == .delete { delegate?.keyCommit(self, option: nil) }
-        schedule(0.38, repeats: false) { [weak self] in self?.held() }
+        schedule(Theme.holdDelay, repeats: false) { [weak self] in self?.held() }
     }
 
     private func held() {
@@ -153,7 +159,7 @@ final class KeyView: UIView {
             }
         case .space:
             mode = .cursor
-        case .globe:
+        case .globe, .symbols, .letters:
             mode = .consumed
             delegate?.keyLongPress(self)
         case .text where !key.popupOptions.isEmpty:

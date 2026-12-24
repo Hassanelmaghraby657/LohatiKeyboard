@@ -6,7 +6,7 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "0.3"
+    MARKETING_VERSION: "0.4"
     CURRENT_PROJECT_VERSION: "1"
     TARGETED_DEVICE_FAMILY: "1"
 targets:
@@ -42,6 +42,10 @@ targets:
       - Translator.swift
       - ClipboardStore.swift
       - KeyboardViewController.swift
+      - ComposeBar.swift
+      - EmojiHints.swift
+      - LiveTranslator.swift
+      - TextEdit.swift
       - ar.txt
       - en.txt
     settings:

@@ -34,8 +34,9 @@ final class SuggestionBar: UIView {
         buttons.forEach { $0.setTitleColor(Theme.text, for: .normal) }
     }
 
-    func show(_ newWords: [String]) {
-        isHidden = newWords.isEmpty
+    /// `stays` keeps an empty bar on screen when the user has turned the toolbar off.
+    func show(_ newWords: [String], stays: Bool) {
+        isHidden = newWords.isEmpty && !stays
         guard newWords != words else { return }
         words = newWords
         UIView.performWithoutAnimation {

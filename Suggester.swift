@@ -100,6 +100,107 @@ final class Suggester {
         return top.map { match(case: current, $0) }
     }
 
+    // MARK: Auto replace
+
+    private static let contractions = [
+        "dont": "don't", "cant": "can't", "wont": "won't", "im": "I'm", "ive": "I've", "didnt": "didn't",
+        "doesnt": "doesn't", "isnt": "isn't", "wasnt": "wasn't", "arent": "aren't", "werent": "weren't",
+        "couldnt": "couldn't", "wouldnt": "wouldn't", "shouldnt": "shouldn't", "havent": "haven't",
+        "hasnt": "hasn't", "youre": "you're", "theyre": "they're", "thats": "that's", "whats": "what's", "i": "I"
+    ]
+    private static let jargon: Set<String> = [
+        "json", "yaml", "html", "css", "php", "sql", "ssh", "ssl", "tls", "vpn", "vlan", "dns", "dhcp", "nat", "api",
+        "repo", "git", "async", "regex", "odoo", "sophos", "jira", "docker", "nginx", "ipa", "apk", "sdk", "ios",
+        "kotlin", "laravel", "xcode", "config", "admin", "init", "env", "cron", "sudo", "bash", "orm", "crud", "erp", "pos"
+    ]
+    private static let keyRows = ["qwertyuiop", "asdfghjkl", "zxcvbnm"].map(Array.init)
+
+    /// A replacement only when it is close to certain; otherwise nil and the text stays as typed.
+    func autocorrection(for typed: String) -> String? {
+        let lower = typed.lowercased()
+        if language == .english {
+            if let fixed = Self.contractions[lower], typed != fixed { return match(case: typed, fixed) }
+            // Capitals inside a word usually mean a name, a brand or an acronym.
+            if typed.dropFirst().contains(where: \.isUppercase) { return nil }
+            if Self.jargon.contains(lower) { return nil }
+        }
+        guard typed.count >= 3, typed.count <= 20, (learned.words[canonical(typed)] ?? 0) < 2 else { return nil }
+        let word = language == .english ? lower : typed
+        let norm = Self.normalize(word)
+
+        if known.contains(word) {
+            // "teh" is in the word list, but a very common swap of the same letters is far likelier.
+            guard language == .english, let own = best[norm], own.rank > 8000 else { return nil }
+            let swaps = Self.swaps(Array(norm)).compactMap { best[$0] }.filter { $0.rank < 1000 }
+            return swaps.count == 1 ? match(case: typed, swaps[0].word) : nil
+        }
+        if let variant = best[norm] { return variant.rank < 20_000 ? match(case: typed, variant.word) : nil }
+        if language == .arabic && isInflected(norm) { return nil }
+        guard norm.count >= 4 || (language == .english && norm.count == 3) else { return nil }
+
+        let ranked = corrections(norm).compactMap { e -> (word: String, cost: Double)? in
+            guard e.rank < 12_000, let slip = Self.slip(from: Array(norm), to: Array(e.norm)), slip < 4 else { return nil }
+            if language == .arabic || norm.count == 3 { guard slip < 0.5 else { return nil } }
+            return (e.word, log(Double(e.rank + 20)) + slip * 3)
+        }.sorted { $0.cost < $1.cost }
+        guard let first = ranked.first else { return nil }
+        if ranked.count > 1 && ranked[1].cost - first.cost < 0.9 { return nil }
+        return match(case: typed, first.word)
+    }
+
+    /// The user undid a replacement, so this word is theirs from now on.
+    func accept(_ word: String) {
+        learned.words[canonical(word), default: 0] += 2
+    }
+
+    private static func swaps(_ c: [Character]) -> [String] {
+        guard c.count > 1 else { return [] }
+        return (0..<(c.count - 1)).filter { c[$0] != c[$0 + 1] }.map { i in
+            var t = c
+            t.swapAt(i, i + 1)
+            return String(t)
+        }
+    }
+
+    /// How unusual a one-letter slip is: 0 for swapped letters, up to 3 for a wrong first letter.
+    private static func slip(from a: [Character], to b: [Character]) -> Double? {
+        var i = 0
+        while i < min(a.count, b.count), a[i] == b[i] { i += 1 }
+        let start = i == 0 ? 1.5 : 0
+        if a.count == b.count {
+            guard i < a.count else { return 0 }
+            if i + 1 < a.count, a[i] == b[i + 1], a[i + 1] == b[i] { return start }
+            return start + (areNeighbours(a[i], b[i]) ? 0.8 : 1.5)
+        }
+        let long = a.count > b.count ? a : b
+        let doubled = i > 0 && i < long.count && long[i] == long[i - 1]
+        if doubled { return start + 0.2 }
+        // Dropping a letter someone did type ("vlan", "async") is a poor guess for short words.
+        return start + (a.count > b.count ? (a.count >= 8 ? 1.2 : 9) : 0.9)
+    }
+
+    private static func areNeighbours(_ x: Character, _ y: Character) -> Bool {
+        for row in keyRows {
+            if let i = row.firstIndex(of: x), let j = row.firstIndex(of: y) { return abs(i - j) == 1 }
+        }
+        return false
+    }
+
+    /// Arabic joins small words to others ("وهنكلمهم"), so an unlisted word is often still correct.
+    private func isInflected(_ norm: String) -> Bool {
+        let prefixes = ["", "وال", "بال", "كال", "فال", "ال", "لل", "وب", "وه", "وي", "هي", "هن", "هت", "بي", "بن", "بت",
+                        "مي", "مت", "من", "ما", "و", "ف", "ب", "ل", "ك", "س", "ه", "ح", "م", "ت", "ي", "ن", "ا"]
+        let suffixes = ["", "هم", "ها", "نا", "كم", "ني", "وا", "ين", "ات", "ون", "ه", "ك", "ي", "ش", "ت", "و"]
+        for p in prefixes where norm.hasPrefix(p) {
+            let rest = norm.dropFirst(p.count)
+            for s in suffixes where !(p.isEmpty && s.isEmpty) && rest.hasSuffix(s) {
+                let stem = rest.dropLast(s.count)
+                if stem.count >= 3, best[String(stem)] != nil { return true }
+            }
+        }
+        return false
+    }
+
     func learn(_ word: String, after previous: String?) {
         let w = canonical(word)
         guard w.count >= 2, w.count <= 30 else { return }

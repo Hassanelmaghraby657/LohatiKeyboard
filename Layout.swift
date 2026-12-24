@@ -19,6 +19,7 @@ struct Key: Equatable {
     var hint = ""
     var alternates: [String] = []
     var weight: Double = 1
+    var showsHint = true
 
     /// Everything the long-press popup offers, the printed hint first.
     var popupOptions: [String] { (hint.isEmpty ? [] : [hint]) + alternates }
@@ -33,6 +34,8 @@ struct LayoutContext {
     var returnLabel: String
     /// Beside !#1, left of space, right of space.
     var bottom: [Tool] = Slots.bottomDefault
+    var numberRow = true
+    var hints = true
 }
 
 enum Layout {
@@ -145,7 +148,23 @@ enum Layout {
             slot(2),
             Key(action: .enter, label: c.returnLabel, weight: 1.6)
         ]
-        return [numberRow] + body + [bottom]
+        if c.page == .letters && !c.numberRow {
+            // Digits move to a long press on the top letters.
+            body[0] = zip(body[0].indices, body[0]).map { i, key in
+                guard i < digits.count else { return key }
+                var k = key
+                k.alternates = (key.hint.isEmpty ? [] : [key.hint]) + key.alternates.prefix(3)
+                k.hint = digits[i]
+                return k
+            }
+        }
+        let rows = (c.page == .letters && !c.numberRow ? [] : [numberRow]) + body + [bottom]
+        guard !c.hints else { return rows }
+        return rows.map { $0.map { key in
+            var k = key
+            k.showsHint = false
+            return k
+        } }
     }
 
     private static func wide(_ key: Key) -> Key {

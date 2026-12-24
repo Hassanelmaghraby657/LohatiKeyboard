@@ -1,6 +1,6 @@
 import Foundation
 
-/// Free, key-less translation through MyMemory. Text is sent only when the user taps Translate.
+/// Free, key-less translation through MyMemory, used when Apple's on-device languages are missing.
 enum Translator {
     struct Failure: Error { let message: String }
     static let maxBytes = 500
@@ -27,6 +27,10 @@ enum Translator {
         guard status == 200, let body = json["responseData"] as? [String: Any],
               let result = body["translatedText"] as? String, !result.isEmpty else {
             return .failure(Failure(message: status == 429 ? "خلص الحد اليومي المجاني للترجمة" : "الترجمة فشلت، جرّب تاني"))
+        }
+        // A used-up quota can also arrive as a "translation".
+        if result.hasPrefix("MYMEMORY WARNING") {
+            return .failure(Failure(message: "خلص الحد اليومي المجاني للترجمة"))
         }
         return .success(result)
     }

@@ -1,32 +1,28 @@
 import UIKit
 
-struct SettingsState {
-    var theme: ThemeName
-    var shape: KeyShape
-    var size: KeySize
-    var bottom: [Tool]
-    var toolbar: [Tool]
-    var arabicDigits: Bool
-    var haptics: Bool
-    var learning: Bool
-}
+enum SettingsPage { case main, theme, size, layout, buttons, touch, shortcuts }
 
+/// Settings as rounded cards, grouped the way Samsung Keyboard groups them.
 final class SettingsPanel: UIView {
     private let scroll = UIScrollView()
     private let stack = UIStackView()
-    private let state: SettingsState
-    private let onChange: (SettingsState) -> Void
+    private var prefs: Prefs
+    let page: SettingsPage
+    /// The flag asks for the panel to be drawn again, for changes that alter how it looks.
+    var onChange: ((Prefs, Bool) -> Void)?
+    var onOpen: ((SettingsPage) -> Void)?
+    var onAddShortcut: (() -> Void)?
+
     var scrollOffset: CGPoint {
         get { scroll.contentOffset }
         set { layoutIfNeeded(); scroll.contentOffset = newValue }
     }
 
-    init(state: SettingsState, onChange: @escaping (SettingsState) -> Void) {
-        self.state = state
-        self.onChange = onChange
+    init(prefs: Prefs, page: SettingsPage) {
+        self.prefs = prefs
+        self.page = page
         super.init(frame: .zero)
         backgroundColor = Theme.background
-        semanticContentAttribute = .forceLeftToRight
         stack.axis = .vertical
         stack.spacing = 8
         stack.translatesAutoresizingMaskIntoConstraints = false
@@ -40,59 +36,140 @@ final class SettingsPanel: UIView {
             scroll.trailingAnchor.constraint(equalTo: trailingAnchor),
             stack.topAnchor.constraint(equalTo: scroll.contentLayoutGuide.topAnchor, constant: 8),
             stack.bottomAnchor.constraint(equalTo: scroll.contentLayoutGuide.bottomAnchor, constant: -12),
-            stack.leadingAnchor.constraint(equalTo: scroll.frameLayoutGuide.leadingAnchor, constant: 14),
-            stack.trailingAnchor.constraint(equalTo: scroll.frameLayoutGuide.trailingAnchor, constant: -14)
+            stack.leadingAnchor.constraint(equalTo: scroll.frameLayoutGuide.leadingAnchor, constant: 10),
+            stack.trailingAnchor.constraint(equalTo: scroll.frameLayoutGuide.trailingAnchor, constant: -10)
         ])
-        build()
+        switch page {
+        case .main: buildMain()
+        case .theme: buildTheme()
+        case .size: buildSize()
+        case .layout: buildLayout()
+        case .buttons: buildButtons()
+        case .touch: buildTouch()
+        case .shortcuts: buildShortcuts()
+        }
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
 
-    private func change(_ edit: (inout SettingsState) -> Void) {
-        var next = state
-        edit(&next)
-        onChange(next)
+    private func change(redraw: Bool, _ edit: (inout Prefs) -> Void) {
+        edit(&prefs)
+        onChange?(prefs, redraw)
     }
 
-    private func build() {
-        heading("اللون")
+    // MARK: Pages
+
+    private func buildMain() {
+        heading("الكتابة الذكية")
+        card([
+            toggle("الكلمات المقترحة", nil, \.predictive),
+            toggle("التصحيح التلقائي", "امسح بعد التصحيح على طول عشان ترجع كلمتك", \.autoReplace),
+            toggle("اقتراح الإيموجي", nil, \.emojiHints),
+            link("اختصارات النص", "\(prefs.shortcuts.count) اختصار", .shortcuts),
+            toggle("تعلّم كلماتي", "الإيقاف بيمسح الكلمات المحفوظة", \.learning)
+        ])
+        heading("الترجمة")
+        card([
+            toggle("الترجمة أونلاين", "لو لغات Apple مش متنزلة، النص بيتبعت لخدمة MyMemory وانت بتكتب", \.onlineTranslate)
+        ])
+        heading("الشكل والتخطيط")
+        card([
+            toggle("البار العلوي", "لو قفلته، اضغط مطولًا على زرار الرموز لفتح الإعدادات", \.toolbarOn),
+            toggle("تباين عالي", nil, \.highContrast, redraw: true),
+            link("الثيم", prefs.highContrast ? "متوقف مع التباين العالي" : "\(prefs.theme.title)، \(prefs.shape.title)", .theme),
+            link("الحجم والخط", "الارتفاع \(percent(prefs.height))، الخط \(percent(prefs.font))", .size),
+            link("التخطيط", prefs.numberRow ? "صف الأرقام ظاهر" : "صف الأرقام مخفي", .layout),
+            link("أماكن الزراير", "جنب المسطرة وفي البار", .buttons)
+        ])
+        heading("السحب واللمس")
+        card([link("السحب واللمس والاهتزاز", "المسطرة \(prefs.swipe.title)، الضغط المطوّل \(prefs.hold.title)", .touch)])
+        stack.setCustomSpacing(16, after: stack.arrangedSubviews[stack.arrangedSubviews.count - 1])
+        stack.addArrangedSubview(chip("رجوع للشكل الأصلي", selected: false) { [weak self] in
+            self?.change(redraw: true) { $0.resetLook() }
+        })
+    }
+
+    private func buildTheme() {
+        backRow("الثيم")
         let themes = ThemeName.allCases
-        for start in stride(from: 0, to: themes.count, by: 4) {
-            let part = Array(themes[start..<min(start + 4, themes.count)])
-            stack.addArrangedSubview(row(part.map { theme in
-                let dark = theme.isDark ?? (traitCollection.userInterfaceStyle == .dark)
-                let p = theme.palette(dark: dark)
-                let b = chip(theme.title, selected: theme == state.theme) { [weak self] in
-                    self?.change { $0.theme = theme }
-                }
-                b.backgroundColor = Theme.color(p.key)
-                b.setTitleColor(Theme.color(p.text), for: .normal)
-                return b
-            }))
+        for start in stride(from: 0, to: themes.count, by: 3) {
+            stack.addArrangedSubview(row(themes[start..<min(start + 3, themes.count)].map(swatch)))
         }
         heading("شكل الزراير")
         stack.addArrangedSubview(row(KeyShape.allCases.map { shape in
-            chip(shape.title, selected: shape == state.shape) { [weak self] in self?.change { $0.shape = shape } }
+            chip(shape.title, selected: shape == prefs.shape) { [weak self] in
+                self?.change(redraw: true) { $0.shape = shape }
+            }
         }))
-        heading("حجم الكيبورد")
-        stack.addArrangedSubview(row(KeySize.allCases.map { size in
-            chip(size.title, selected: size == state.size) { [weak self] in self?.change { $0.size = size } }
-        }))
-
-        heading("الزراير جنب المسطرة: اختار مكان، وبعدها الزرار")
-        let bottom = SlotEditor(slots: state.bottom, options: Slots.bottomOptions, spaceAfter: 1)
-        bottom.onChange = { [weak self] slots in self?.change { $0.bottom = slots } }
-        stack.addArrangedSubview(bottom)
-
-        heading("زراير البار اللي فوق")
-        let bar = SlotEditor(slots: state.toolbar, options: Slots.toolbarOptions, spaceAfter: nil)
-        bar.onChange = { [weak self] slots in self?.change { $0.toolbar = slots } }
-        stack.addArrangedSubview(bar)
-
-        heading("الكتابة")
-        toggle("أرقام عربية ١٢٣", state.arabicDigits) { [weak self] on in self?.change { $0.arabicDigits = on } }
-        toggle("الاهتزاز عند الكتابة", state.haptics) { [weak self] on in self?.change { $0.haptics = on } }
-        toggle("تعلّم كلماتي (الإيقاف بيمسحها)", state.learning) { [weak self] on in self?.change { $0.learning = on } }
     }
+
+    private func buildSize() {
+        backRow("الحجم والخط")
+        card([
+            slider("ارتفاع الكيبورد", \.height, Prefs.heightRange),
+            slider("حجم الحروف", \.font, Prefs.fontRange)
+        ])
+    }
+
+    private func buildLayout() {
+        backRow("التخطيط")
+        card([
+            toggle("صف الأرقام", "لو قفلته، الأرقام بالضغط المطوّل على أول صف", \.numberRow),
+            toggle("الرموز الصغيرة على الحروف", "الضغط المطوّل بيفضل شغال", \.hints),
+            toggle("أرقام عربية ١٢٣", "مع الكيبورد العربي", \.arabicDigits)
+        ])
+    }
+
+    private func buildButtons() {
+        backRow("أماكن الزراير")
+        heading("جنب المسطرة: اختار مكان، وبعدها الزرار")
+        let bottom = SlotEditor(slots: prefs.bottom, options: Slots.bottomOptions, spaceAfter: 1)
+        bottom.onChange = { [weak self] slots in self?.change(redraw: true) { $0.bottom = slots } }
+        stack.addArrangedSubview(bottom)
+        heading("البار اللي فوق")
+        let bar = SlotEditor(slots: prefs.toolbar, options: Slots.toolbarOptions, spaceAfter: nil)
+        bar.onChange = { [weak self] slots in self?.change(redraw: true) { $0.toolbar = slots } }
+        stack.addArrangedSubview(bar)
+    }
+
+    private func buildTouch() {
+        backRow("السحب واللمس والاهتزاز")
+        card([toggle("الاهتزاز عند الكتابة", nil, \.haptics)])
+        heading("سحب المسطرة لتغيير اللغة")
+        stack.addArrangedSubview(row(SwipeFeel.allCases.map { feel in
+            chip(feel.title, selected: feel == prefs.swipe) { [weak self] in
+                self?.change(redraw: true) { $0.swipe = feel }
+            }
+        }))
+        heading("مدة الضغط المطوّل")
+        stack.addArrangedSubview(row(HoldDelay.allCases.map { delay in
+            chip(delay.title, selected: delay == prefs.hold) { [weak self] in
+                self?.change(redraw: true) { $0.hold = delay }
+            }
+        }))
+    }
+
+    private func buildShortcuts() {
+        backRow("اختصارات النص")
+        stack.addArrangedSubview(chip("+ إضافة اختصار", selected: true) { [weak self] in self?.onAddShortcut?() })
+        if !prefs.shortcuts.isEmpty {
+            card(prefs.shortcuts.map { item in
+                let trash = UIButton(type: .system)
+                trash.setImage(UIImage(systemName: "trash"), for: .normal)
+                trash.tintColor = Theme.accent
+                trash.accessibilityLabel = "حذف \(item.key)"
+                trash.widthAnchor.constraint(equalToConstant: 44).isActive = true
+                trash.addAction(UIAction { [weak self] _ in
+                    self?.change(redraw: true) { $0.shortcuts.removeAll { $0 == item } }
+                }, for: .touchUpInside)
+                return line(labels(item.key, item.text), trash)
+            })
+        }
+        heading("اكتب الاختصار وبعده مسافة، وهيتحول للنص الكامل")
+    }
+
+    // MARK: Pieces
+
+    private func percent(_ v: Double) -> String { "\(Int((v * 100).rounded()))%" }
 
     private func heading(_ text: String) {
         let label = UILabel()
@@ -105,12 +182,158 @@ final class SettingsPanel: UIView {
         stack.addArrangedSubview(label)
     }
 
+    private func backRow(_ title: String) {
+        let b = UIButton(type: .system)
+        b.setTitle("‹  " + title, for: .normal)
+        b.setTitleColor(Theme.text, for: .normal)
+        b.titleLabel?.font = .systemFont(ofSize: 18, weight: .bold)
+        b.contentHorizontalAlignment = .left
+        b.semanticContentAttribute = .forceLeftToRight
+        b.accessibilityLabel = "رجوع"
+        b.heightAnchor.constraint(equalToConstant: 40).isActive = true
+        b.addAction(UIAction { [weak self] _ in self?.onOpen?(.main) }, for: .touchUpInside)
+        stack.addArrangedSubview(b)
+    }
+
+    private func card(_ rows: [UIView]) {
+        let inner = UIStackView()
+        inner.axis = .vertical
+        inner.translatesAutoresizingMaskIntoConstraints = false
+        for (i, r) in rows.enumerated() {
+            if i > 0 {
+                let rule = UIView()
+                rule.backgroundColor = Theme.hint.withAlphaComponent(0.25)
+                rule.heightAnchor.constraint(equalToConstant: 0.7).isActive = true
+                inner.addArrangedSubview(rule)
+            }
+            inner.addArrangedSubview(r)
+        }
+        let c = UIView()
+        c.backgroundColor = Theme.special
+        c.layer.cornerRadius = 18
+        c.addSubview(inner)
+        NSLayoutConstraint.activate([
+            inner.topAnchor.constraint(equalTo: c.topAnchor, constant: 4),
+            inner.bottomAnchor.constraint(equalTo: c.bottomAnchor, constant: -4),
+            inner.leadingAnchor.constraint(equalTo: c.leadingAnchor, constant: 14),
+            inner.trailingAnchor.constraint(equalTo: c.trailingAnchor, constant: -14)
+        ])
+        stack.addArrangedSubview(c)
+    }
+
+    private func labels(_ title: String, _ detail: String?) -> UIStackView {
+        let top = UILabel()
+        top.text = title
+        top.font = .systemFont(ofSize: 16)
+        top.textColor = Theme.text
+        top.textAlignment = .right
+        top.numberOfLines = 0
+        let column = UIStackView(arrangedSubviews: [top])
+        column.axis = .vertical
+        column.spacing = 2
+        if let detail {
+            let sub = UILabel()
+            sub.text = detail
+            sub.font = .systemFont(ofSize: 12)
+            sub.textColor = Theme.accent
+            sub.textAlignment = .right
+            sub.numberOfLines = 0
+            column.addArrangedSubview(sub)
+        }
+        return column
+    }
+
+    private func line(_ text: UIView, _ control: UIView) -> UIStackView {
+        control.setContentHuggingPriority(.required, for: .horizontal)
+        control.setContentCompressionResistancePriority(.required, for: .horizontal)
+        let r = UIStackView(arrangedSubviews: [text, control])
+        r.semanticContentAttribute = .forceRightToLeft
+        r.alignment = .center
+        r.spacing = 12
+        r.isLayoutMarginsRelativeArrangement = true
+        r.layoutMargins = UIEdgeInsets(top: 9, left: 0, bottom: 9, right: 0)
+        r.heightAnchor.constraint(greaterThanOrEqualToConstant: 50).isActive = true
+        return r
+    }
+
+    private func toggle(_ title: String, _ detail: String?, _ path: WritableKeyPath<Prefs, Bool>, redraw: Bool = false) -> UIView {
+        let s = UISwitch()
+        s.isOn = prefs[keyPath: path]
+        s.onTintColor = UIColor.systemBlue
+        s.accessibilityLabel = title
+        s.addAction(UIAction { [weak self] action in
+            guard let sender = action.sender as? UISwitch else { return }
+            let on = sender.isOn
+            self?.change(redraw: redraw) { $0[keyPath: path] = on }
+        }, for: .valueChanged)
+        return line(labels(title, detail), s)
+    }
+
+    private func link(_ title: String, _ detail: String?, _ target: SettingsPage) -> UIView {
+        let chevron = UIImageView(image: UIImage(systemName: "chevron.left"))
+        chevron.tintColor = Theme.hint
+        chevron.contentMode = .center
+        let content = line(labels(title, detail), chevron)
+        content.isUserInteractionEnabled = false
+        content.translatesAutoresizingMaskIntoConstraints = false
+        let control = UIControl()
+        control.isAccessibilityElement = true
+        control.accessibilityLabel = title
+        control.accessibilityTraits = .button
+        control.addSubview(content)
+        NSLayoutConstraint.activate([
+            content.topAnchor.constraint(equalTo: control.topAnchor),
+            content.bottomAnchor.constraint(equalTo: control.bottomAnchor),
+            content.leadingAnchor.constraint(equalTo: control.leadingAnchor),
+            content.trailingAnchor.constraint(equalTo: control.trailingAnchor)
+        ])
+        control.addAction(UIAction { [weak self] _ in self?.onOpen?(target) }, for: .touchUpInside)
+        return control
+    }
+
+    private func slider(_ title: String, _ path: WritableKeyPath<Prefs, Double>, _ range: ClosedRange<Double>) -> UIView {
+        let text = labels("\(title): \(percent(prefs[keyPath: path]))", nil)
+        let s = UISlider()
+        s.minimumValue = Float(range.lowerBound)
+        s.maximumValue = Float(range.upperBound)
+        s.value = Float(prefs[keyPath: path])
+        s.minimumTrackTintColor = Theme.accent
+        s.accessibilityLabel = title
+        s.semanticContentAttribute = .forceLeftToRight
+        s.addAction(UIAction { [weak self, weak text] action in
+            guard let self, let sender = action.sender as? UISlider else { return }
+            // Steps of 5% make it easy to return to an exact size.
+            let value = (Double(sender.value) * 20).rounded() / 20
+            (text?.arrangedSubviews.first as? UILabel)?.text = "\(title): \(self.percent(value))"
+            if value != self.prefs[keyPath: path] { self.change(redraw: false) { $0[keyPath: path] = value } }
+        }, for: .valueChanged)
+        let column = UIStackView(arrangedSubviews: [text, s])
+        column.axis = .vertical
+        column.spacing = 6
+        column.isLayoutMarginsRelativeArrangement = true
+        column.layoutMargins = UIEdgeInsets(top: 10, left: 0, bottom: 10, right: 0)
+        return column
+    }
+
     private func row(_ views: [UIView]) -> UIStackView {
         let r = UIStackView(arrangedSubviews: views)
         r.semanticContentAttribute = .forceRightToLeft
         r.distribution = .fillEqually
         r.spacing = 8
         return r
+    }
+
+    private func swatch(_ theme: ThemeName) -> UIView {
+        let p = theme.palette(dark: theme.isDark ?? (traitCollection.userInterfaceStyle == .dark))
+        let b = chip(theme.title, selected: theme == prefs.theme) { [weak self] in
+            self?.change(redraw: true) {
+                $0.theme = theme
+                $0.highContrast = false
+            }
+        }
+        b.backgroundColor = Theme.color(p.key)
+        b.setTitleColor(Theme.color(p.text), for: .normal)
+        return b
     }
 
     private func chip(_ title: String, selected: Bool, action: @escaping () -> Void) -> UIButton {
@@ -120,31 +343,13 @@ final class SettingsPanel: UIView {
         b.titleLabel?.font = .systemFont(ofSize: 14, weight: selected ? .semibold : .regular)
         b.titleLabel?.adjustsFontSizeToFitWidth = true
         b.backgroundColor = Theme.key
-        b.layer.cornerRadius = 9
+        b.layer.cornerRadius = 12
         b.layer.borderWidth = selected ? 2.5 : 0
         b.layer.borderColor = Theme.accent.resolvedColor(with: traitCollection).cgColor
         b.accessibilityTraits = selected ? [.button, .selected] : .button
-        b.heightAnchor.constraint(equalToConstant: 42).isActive = true
+        b.heightAnchor.constraint(equalToConstant: 44).isActive = true
         b.addAction(UIAction { _ in action() }, for: .touchUpInside)
         return b
-    }
-
-    private func toggle(_ title: String, _ isOn: Bool, change: @escaping (Bool) -> Void) {
-        let label = UILabel()
-        label.text = title
-        label.textColor = Theme.text
-        label.font = .systemFont(ofSize: 16)
-        let s = UISwitch()
-        s.isOn = isOn
-        s.addAction(UIAction { action in
-            if let sender = action.sender as? UISwitch { change(sender.isOn) }
-        }, for: .valueChanged)
-        let line = UIStackView(arrangedSubviews: [label, s])
-        line.semanticContentAttribute = .forceRightToLeft
-        line.distribution = .equalSpacing
-        line.alignment = .center
-        line.heightAnchor.constraint(equalToConstant: 42).isActive = true
-        stack.addArrangedSubview(line)
     }
 }
 
