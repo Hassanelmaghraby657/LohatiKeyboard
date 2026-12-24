@@ -13,6 +13,10 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     private lazy var emojiMemory = EmojiMemory(defaults: defaults)
     private var fieldType: UIKeyboardType?
     private let suggestionBar = SuggestionBar()
+    private let offerBar = OfferBar()
+    private var offer: ClipOffer?
+    /// The pasteboard change this keyboard already read, so one change is never read twice.
+    private var readCount: Int?
     private var suggester: Suggester?
     private var toolsPinned = false
     private let haptic = UIImpactFeedbackGenerator(style: .light)
@@ -65,7 +69,14 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             self?.suggestionBar.isHidden = true
             self?.toolbar.isHidden = false
         }
-        [grid, toolbar, suggestionBar, emojiStrip, composeBar, popup].forEach(view.addSubview)
+        offerBar.isHidden = true
+        offerBar.onPick = { [weak self] in self?.pickOffer($0) }
+        offerBar.onClose = { [weak self] in self?.finishOffer() }
+        offerBar.onShowTools = { [weak self] in
+            self?.toolsPinned = true
+            self?.updateSuggestions()
+        }
+        [grid, toolbar, suggestionBar, offerBar, emojiStrip, composeBar, popup].forEach(view.addSubview)
         let height = view.heightAnchor.constraint(equalToConstant: 300)
         height.priority = UILayoutPriority(999)
         height.isActive = true
@@ -111,6 +122,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         composeBar.frame = CGRect(x: 0, y: 0, width: width, height: ComposeBar.height)
         toolbar.frame = CGRect(x: 6, y: compose, width: width - 12, height: bar)
         suggestionBar.frame = CGRect(x: 0, y: compose, width: width, height: bar)
+        offerBar.frame = suggestionBar.frame
         emojiStrip.frame = suggestionBar.frame
         let body = CGRect(x: 2, y: compose + bar, width: width - 4,
                           height: max(view.bounds.height - compose - bar, 0))
@@ -120,7 +132,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private var barHeight: CGFloat {
         if composing == .emojiSearch { return 46 }
-        let used = prefs.toolbarOn || prefs.predictive || prefs.emojiHints || toolsPinned
+        let used = prefs.toolbarOn || prefs.predictive || prefs.emojiHints || toolsPinned || !offerBar.isHidden
         return used ? (isCompactHeight ? 34 : 44) : 0
     }
 
@@ -215,6 +227,15 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func updateSuggestions() {
         toolbar.isHidden = !(prefs.toolbarOn || toolsPinned)
+        let offering = canShowOffer
+        if offerBar.isHidden == offering {
+            offerBar.isHidden = !offering
+            view.setNeedsLayout()
+        }
+        if offering {
+            suggestionBar.isHidden = true
+            return
+        }
         if composing == .emojiSearch {
             suggestionBar.isHidden = true
             return
@@ -361,6 +382,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         case .none: view.overrideUserInterfaceStyle = .unspecified
         }
         suggestionBar.restyle()
+        offerBar.restyle()
         buildToolbar()
         showDraft()
     }
@@ -472,6 +494,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         if prefs.learning && !new.learning { forgetLearnedWords() }
         prefs = new
         new.save(to: defaults)
+        if !new.clipOffers { setOffer(nil) }
         applyTheme()
         render()
         view.setNeedsLayout()
@@ -499,6 +522,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         panel = container
         openTool = tool
         suggestionBar.isHidden = true
+        offerBar.isHidden = true
         view.insertSubview(container, aboveSubview: grid)
         buildToolbar()
         view.setNeedsLayout()
@@ -519,11 +543,56 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         guard hasFullAccess else { return }
         // changeCount never shows the iOS paste prompt; reading the text can, so read only on change.
         let count = UIPasteboard.general.changeCount
-        guard count != defaults.integer(forKey: "pasteboardCount") else { return }
-        defaults.set(count, forKey: "pasteboardCount")
-        guard UIPasteboard.general.hasStrings, let text = UIPasteboard.general.string else { return }
-        store.add(text)
-        (panel?.content as? ClipboardPanel)?.reload()
+        let isNew = count != defaults.integer(forKey: "pasteboardCount")
+        if isNew {
+            defaults.set(count, forKey: "pasteboardCount")
+            defaults.set(Date().timeIntervalSince1970, forKey: "clipSeenAt")
+            defaults.set(false, forKey: "clipDone")
+        }
+        let age = Date().timeIntervalSince1970 - defaults.double(forKey: "clipSeenAt")
+        let isFresh = age >= 0 && age < ClipOffer.lifetime && !defaults.bool(forKey: "clipDone")
+        if !isFresh { setOffer(nil) }
+        // iOS may start a new keyboard for each app. A copy another one saw is read again while it is
+        // fresh, so that a code never has to be saved to disk.
+        guard isNew || (isFresh && prefs.clipOffers && offer == nil), readCount != count else { return }
+        readCount = count
+        guard UIPasteboard.general.hasStrings, let text = UIPasteboard.general.string else {
+            setOffer(nil)
+            return
+        }
+        let code = CodeFinder.code(in: text)
+        // Messages with a one-time code stay out of the history.
+        if isNew && code == nil {
+            store.add(text)
+            (panel?.content as? ClipboardPanel)?.reload()
+        }
+        setOffer(prefs.clipOffers ? ClipOffer(copied: text, code: code) : nil)
+    }
+
+    private func setOffer(_ new: ClipOffer?) {
+        guard new != offer else { return }
+        offer = new
+        offerBar.show(new)
+        updateSuggestions()
+    }
+
+    /// A code stays until it is used; copied text gives way to suggestions while a word is being typed.
+    private var canShowOffer: Bool {
+        guard let offer, composing == nil, panel == nil, !toolsPinned else { return false }
+        return offer.code != nil || Suggester.split(context).current.isEmpty
+    }
+
+    private func pickOffer(_ text: String) {
+        if prefs.haptics { haptic.impactOccurred() }
+        lastFix = nil
+        textDocumentProxy.insertText(text)
+        afterCharacter()
+        finishOffer()
+    }
+
+    private func finishOffer() {
+        defaults.set(true, forKey: "clipDone")
+        setOffer(nil)
     }
 
     // MARK: Composing

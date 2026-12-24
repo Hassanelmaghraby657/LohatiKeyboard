@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 #if canImport(Translation)
 import Translation
 #endif
@@ -16,6 +17,14 @@ struct SetupView: View {
         "لو ظهرت رسالة لصق كل مرة: الإعدادات ← التطبيقات ← Lohati ← اللصق من تطبيقات أخرى ← سماح.",
         "جرّب هنا: اضغط مطولًا على 🌐 واختار Lohati."
     ]
+    private let codeSteps = [
+        "افتح تطبيق «الاختصارات» ← تبويب «الأتمتة» (Automation) ← علامة +، واختار «رسالة» (Message).",
+        "في «الرسالة تحتوي على» (Message Contains) اكتب: رمز. واختار «تشغيل فورًا» (Run Immediately)، وبعدها «التالي».",
+        "اختار أتمتة فارغة جديدة، وضيف إجراء «نص» (Text)، وحط جواه المتغير «مُدخل الاختصار» (Shortcut Input).",
+        "ضيف بعده إجراء «نسخ إلى الحافظة» (Copy to Clipboard)، واحفظ.",
+        "كرر نفس الخطوات بكلمة code، وبعدها OTP، عشان الرسايل الإنجليزي."
+    ]
+    @State private var copied = false
     var body: some View {
         NavigationView {
             Form {
@@ -27,11 +36,23 @@ struct SetupView: View {
                 #if canImport(Translation)
                 if #available(iOS 18.0, *) { LanguageDownload() }
                 #endif
+                Section("كود التحقق (OTP) فوق الحروف") {
+                    ForEach(codeSteps.indices, id: \.self) { i in
+                        Text("\(i + 1). \(codeSteps[i])")
+                    }
+                    if let shortcuts = URL(string: "shortcuts://") {
+                        Link("افتح تطبيق الاختصارات", destination: shortcuts)
+                    }
+                }
                 Section("تجربة") {
+                    Button(copied ? "✅ اتنسخت. اضغط في الخانة تحت" : "انسخ رسالة كود تجريبية") {
+                        UIPasteboard.general.string = "رمز التحقق الخاص بك هو 482913 ولا تشاركه مع أحد"
+                        copied = true
+                    }
                     TextField("اكتب هنا", text: $text, axis: .vertical).lineLimit(3...6)
                 }
                 Section("الخصوصية") {
-                    Text("هيستوري النسخ محفوظ على الجهاز فقط. الترجمة بتتم على الجهاز بعد تنزيل اللغات. لو اللغات مش متنزلة، النص اللي بتكتبه في مربع الترجمة بيتبعت لخدمة MyMemory، وتقدر تقفل ده من إعدادات الكيبورد.")
+                    Text("هيستوري النسخ محفوظ على الجهاز فقط، والرسايل اللي فيها كود تحقق ما بتتحفظش فيه. الترجمة بتتم على الجهاز بعد تنزيل اللغات. لو اللغات مش متنزلة، النص اللي بتكتبه في مربع الترجمة بيتبعت لخدمة MyMemory، وتقدر تقفل ده من إعدادات الكيبورد.")
                 }
             }
             .navigationTitle("Lohati")

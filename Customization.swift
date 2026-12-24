@@ -183,6 +183,7 @@ struct Prefs: Equatable {
     var autoReplace = true
     var emojiHints = true
     var learning = true
+    var clipOffers = true
     var onlineTranslate = true
     var haptics = true
     var preview = true
@@ -227,6 +228,7 @@ struct Prefs: Equatable {
         autoReplace = flag("autoReplace", true)
         emojiHints = flag("emojiHints", true)
         learning = flag("learning", true)
+        clipOffers = flag("clipOffers", true)
         onlineTranslate = flag("onlineTranslate", true)
         haptics = flag("haptics", true)
         preview = flag("preview", true)
@@ -253,6 +255,7 @@ struct Prefs: Equatable {
         d.set(autoReplace, forKey: "autoReplace")
         d.set(emojiHints, forKey: "emojiHints")
         d.set(learning, forKey: "learning")
+        d.set(clipOffers, forKey: "clipOffers")
         d.set(onlineTranslate, forKey: "onlineTranslate")
         d.set(haptics, forKey: "haptics")
         d.set(preview, forKey: "preview")

@@ -64,6 +64,7 @@ final class SettingsPanel: UIView {
             toggle("الكلمات المقترحة", nil, \.predictive),
             toggle("التصحيح التلقائي", "امسح بعد التصحيح على طول عشان ترجع كلمتك", \.autoReplace),
             toggle("اقتراح الإيموجي", nil, \.emojiHints),
+            toggle("اقتراح المنسوخ وأكواد التحقق", "آخر نص منسوخ يظهر فوق الحروف لمدة ٥ دقايق", \.clipOffers),
             link("اختصارات النص", "\(prefs.shortcuts.count) اختصار", .shortcuts),
             toggle("تعلّم كلماتي", "الإيقاف بيمسح الكلمات المحفوظة", \.learning)
         ])
