@@ -18,6 +18,10 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     /// The pasteboard change this keyboard already read, so one change is never read twice.
     private var readCount: Int?
     private var suggester: Suggester?
+    private lazy var personal = PersonalStore(directory: Self.storage)
+    private var tracker = PersonalTracker()
+    /// The entries of the bar that came from `personal`.
+    private var personalShown: [String] = []
     private var toolsPinned = false
     private let haptic = UIImpactFeedbackGenerator(style: .light)
     private var heightConstraint: NSLayoutConstraint?
@@ -35,7 +39,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     private lazy var prefs = Prefs(from: defaults)
 
     /// While composing, keys type into `draft` instead of the app's text field.
-    private enum Composing: Equatable { case translation, emojiSearch, shortcutKey, shortcutText(key: String) }
+    private enum Composing: Equatable { case translation, emojiSearch, shortcutKey, shortcutText(key: String), personal(editing: String?) }
     private var composing: Composing?
     private var draft = ""
     private let translator = LiveTranslator()
@@ -64,6 +68,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         emojiStrip.onPick = { [weak self] in self?.pickFoundEmoji($0) }
         suggestionBar.isHidden = true
         suggestionBar.onPick = { [weak self] in self?.pickSuggestion($0) }
+        suggestionBar.onHold = { [weak self] in self?.removePersonal($0) }
         suggestionBar.onShowTools = { [weak self] in
             self?.toolsPinned = true
             self?.suggestionBar.isHidden = true
@@ -103,6 +108,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         clipTimer?.invalidate()
         clipTimer = nil
         suggester?.save()
+        learnPersonal(tracker.finish())
         endComposing()
         closePanel()
         hidePopup()
@@ -132,7 +138,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private var barHeight: CGFloat {
         if composing == .emojiSearch { return 46 }
-        let used = prefs.toolbarOn || prefs.predictive || prefs.emojiHints || toolsPinned || !offerBar.isHidden
+        let used = prefs.toolbarOn || prefs.predictive || prefs.emojiHints || toolsPinned || !offerBar.isHidden || !personalShown.isEmpty
         return used ? (isCompactHeight ? 34 : 44) : 0
     }
 
@@ -142,6 +148,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
         adaptToField()
         autoCapitalize()
         render()
+        trackPersonal(typed: false)
         updateSuggestions()
     }
 
@@ -246,6 +253,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             return
         }
         var words: [String] = []
+        let own = busy ? [] : personalMatches()
+        if own.isEmpty != personalShown.isEmpty { view.setNeedsLayout() }
+        personalShown = own
         if suggestionsAllowed && !busy {
             let text = context
             if prefs.predictive { words = suggester?.suggestions(for: text) ?? [] }
@@ -256,12 +266,54 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
                 }
             }
         }
-        suggestionBar.show(words, stays: !prefs.toolbarOn && barHeight > 0)
+        words = Array((own + words.filter { !own.contains($0) }).prefix(3))
+        suggestionBar.show(words, stays: !prefs.toolbarOn && barHeight > 0, wide: !own.isEmpty)
+    }
+
+    // MARK: Personal entries
+
+    /// Never in secure fields; the boxes above the keys have their own text.
+    private var personalAllowed: Bool {
+        composing == nil && textDocumentProxy.isSecureTextEntry != true
+    }
+
+    private func personalMatches() -> [String] {
+        guard personalAllowed else { return [] }
+        let isEmail = textDocumentProxy.keyboardType == .emailAddress
+        return personal.matches(PersonalText.token(in: context), minimum: isEmail ? 1 : 2,
+                                limit: suggestionsAllowed ? 2 : 3)
+    }
+
+    private func trackPersonal(typed: Bool) {
+        guard personalAllowed else { return }
+        learnPersonal(tracker.update(token: PersonalText.token(in: context), typed: typed))
+    }
+
+    private func learnPersonal(_ value: String?) {
+        guard let value, prefs.learning else { return }
+        personal.used(value)
+    }
+
+    private func pickPersonal(_ value: String) {
+        erase(PersonalText.token(in: context).count)
+        insert(value)
+        _ = tracker.finish()
+        personal.used(value)
+        afterCharacter()
+        updateSuggestions()
+    }
+
+    private func removePersonal(_ value: String) {
+        guard personalShown.contains(value) else { return }
+        haptic.impactOccurred()
+        personal.remove(value)
+        updateSuggestions()
     }
 
     private func pickSuggestion(_ word: String) {
         if prefs.haptics { haptic.impactOccurred() }
         lastFix = nil
+        if personalShown.contains(word) { return pickPersonal(word) }
         let (current, previous) = Suggester.split(context)
         if EmojiHints.isEmoji(word) {
             insert((current.isEmpty ? "" : " ") + word)
@@ -297,7 +349,12 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     }
 
     /// Short entries that must stay exactly as typed.
-    private var isPlainEntry: Bool { composing == .shortcutKey || composing == .emojiSearch }
+    private var isPlainEntry: Bool { composing == .shortcutKey || composing == .emojiSearch || isWritingPersonal }
+
+    private var isWritingPersonal: Bool {
+        if case .personal = composing { return true }
+        return false
+    }
 
     private var isWritingShortcut: Bool {
         if case .shortcutText = composing { return true }
@@ -332,7 +389,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private var returnLabel: String {
         if composing == .shortcutKey { return "Next" }
-        if isWritingShortcut { return "Save" }
+        if isWritingShortcut || isWritingPersonal { return "Save" }
         switch textDocumentProxy.returnKeyType ?? .default {
         case .go: return "Go"
         case .search, .google, .yahoo: return "Search"
@@ -473,11 +530,23 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func openSettings(_ page: SettingsPage, at offset: CGPoint = .zero) {
         endComposing()
-        let p = SettingsPanel(prefs: prefs, page: page)
+        let p = SettingsPanel(prefs: prefs, page: page, personal: personal.visible)
         p.onOpen = { [weak self] in self?.openSettings($0) }
         p.onAddShortcut = { [weak self] in
             self?.closePanel()
             self?.startComposing(.shortcutKey)
+        }
+        p.onEditPersonal = { [weak self] value in
+            guard let self else { return }
+            self.closePanel()
+            self.startComposing(.personal(editing: value))
+            guard let value else { return }
+            self.draft = value
+            self.showDraft()
+        }
+        p.onRemovePersonal = { [weak self, weak p] value in
+            self?.personal.remove(value)
+            self?.openSettings(page, at: p?.scrollOffset ?? .zero)
         }
         p.onChange = { [weak self, weak p] prefs, redraw in
             guard let self else { return }
@@ -502,6 +571,8 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     private func forgetLearnedWords() {
         suggester?.forget()
+        _ = tracker.finish()
+        personal.forgetLearned()
         for l in [Language.arabic, .english] {
             if let url = Self.storage?.appendingPathComponent("learned-\(l.rawValue).json") {
                 try? FileManager.default.removeItem(at: url)
@@ -579,7 +650,7 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     /// A code stays until it is used; copied text gives way to suggestions while a word is being typed.
     private var canShowOffer: Bool {
         guard let offer, composing == nil, panel == nil, !toolsPinned else { return false }
-        return offer.code != nil || Suggester.split(context).current.isEmpty
+        return offer.code != nil || PersonalText.token(in: context).isEmpty
     }
 
     private func pickOffer(_ text: String) {
@@ -653,6 +724,8 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             composeBar.show(draft: draft, placeholder: "مثال: سع", status: "١ من ٢: اكتب الاختصار", action: "التالي")
         case .some(.shortcutText(let key)):
             composeBar.show(draft: draft, placeholder: "مثال: السلام عليكم", status: "٢ من ٢: النص الكامل بدل \(key)", action: "حفظ")
+        case .some(.personal(let old)):
+            composeBar.show(draft: draft, placeholder: "إيميل أو رقم أو نص", status: old == nil ? "إضافة لبياناتي" : "تعديل", action: "حفظ")
         }
     }
 
@@ -667,8 +740,9 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
     private func composeClosed() {
         guard composing == .translation else {
             let wasSearch = composing == .emojiSearch
+            let page: SettingsPage = isWritingPersonal ? .personal : .shortcuts
             endComposing()
-            if wasSearch { run(.emoji) } else { openSettings(.shortcuts) }
+            if wasSearch { run(.emoji) } else { openSettings(page) }
             return
         }
         // Closing right after the last letter still delivers its translation; a second tap closes at once.
@@ -699,6 +773,11 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
             endComposing()
             apply(next)
             openSettings(.shortcuts)
+        case .some(.personal(let old)):
+            guard !text.isEmpty, text.count <= 200 else { return }
+            personal.set(PersonalText.complete(text) ?? text, replacing: old)
+            endComposing()
+            openSettings(.personal)
         }
     }
 
@@ -811,7 +890,10 @@ final class KeyboardViewController: UIInputViewController, KeyViewDelegate {
 
     func keyCommit(_ view: KeyView, option: String?) {
         toolsPinned = false
-        defer { updateSuggestions() }
+        defer {
+            trackPersonal(typed: true)
+            updateSuggestions()
+        }
         if let option {
             type(option)
             return

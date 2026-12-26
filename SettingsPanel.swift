@@ -1,6 +1,6 @@
 import UIKit
 
-enum SettingsPage { case main, theme, size, layout, buttons, touch, shortcuts }
+enum SettingsPage { case main, theme, size, layout, buttons, touch, shortcuts, personal }
 
 /// Settings as rounded cards, grouped the way Samsung Keyboard groups them.
 final class SettingsPanel: UIView {
@@ -12,14 +12,19 @@ final class SettingsPanel: UIView {
     var onChange: ((Prefs, Bool) -> Void)?
     var onOpen: ((SettingsPage) -> Void)?
     var onAddShortcut: (() -> Void)?
+    /// Add an entry (nil) or edit the given one.
+    var onEditPersonal: ((String?) -> Void)?
+    var onRemovePersonal: ((String) -> Void)?
+    private let personal: [PersonalItem]
 
     var scrollOffset: CGPoint {
         get { scroll.contentOffset }
         set { layoutIfNeeded(); scroll.contentOffset = newValue }
     }
 
-    init(prefs: Prefs, page: SettingsPage) {
+    init(prefs: Prefs, page: SettingsPage, personal: [PersonalItem]) {
         self.prefs = prefs
+        self.personal = personal
         self.page = page
         super.init(frame: .zero)
         backgroundColor = Theme.background
@@ -47,6 +52,7 @@ final class SettingsPanel: UIView {
         case .buttons: buildButtons()
         case .touch: buildTouch()
         case .shortcuts: buildShortcuts()
+        case .personal: buildPersonal()
         }
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
@@ -65,8 +71,9 @@ final class SettingsPanel: UIView {
             toggle("التصحيح التلقائي", "امسح بعد التصحيح على طول عشان ترجع كلمتك", \.autoReplace),
             toggle("اقتراح الإيموجي", nil, \.emojiHints),
             toggle("اقتراح المنسوخ وأكواد التحقق", "آخر نص منسوخ يظهر فوق الحروف لمدة ٥ دقايق", \.clipOffers),
+            link("بياناتي", "إيميلات وأرقام تظهر من أول حرفين", .personal),
             link("اختصارات النص", "\(prefs.shortcuts.count) اختصار", .shortcuts),
-            toggle("تعلّم كلماتي", "الإيقاف بيمسح الكلمات المحفوظة", \.learning)
+            toggle("تعلّم كلماتي", "كلمات وإيميلات وأرقام. الإيقاف بيمسح اللي اتعلمه", \.learning)
         ])
         heading("الترجمة")
         card([
@@ -169,6 +176,31 @@ final class SettingsPanel: UIView {
             })
         }
         heading("اكتب الاختصار وبعده مسافة، وهيتحول للنص الكامل")
+    }
+
+    private func buildPersonal() {
+        backRow("بياناتي")
+        stack.addArrangedSubview(chip("+ إضافة إيميل أو رقم أو نص", selected: true) { [weak self] in self?.onEditPersonal?(nil) })
+        if !personal.isEmpty {
+            card(personal.map { item in
+                let edit = icon("pencil", "تعديل \(item.value)") { [weak self] in self?.onEditPersonal?(item.value) }
+                let trash = icon("trash", "حذف \(item.value)") { [weak self] in self?.onRemovePersonal?(item.value) }
+                let buttons = UIStackView(arrangedSubviews: [edit, trash])
+                return line(labels(item.value, item.manual ? "إضافة يدوية" : "اتعلمه الكيبورد"), buttons)
+            })
+        }
+        heading("بيظهروا من أول حرفين أو رقمين. أي إيميل أو رقم تليفون تكتبه مرتين بيتضاف لوحده. ما تحفظش هنا باسورد أو رقم بطاقة")
+    }
+
+    private func icon(_ symbol: String, _ label: String, action: @escaping () -> Void) -> UIButton {
+        let b = UIButton(type: .system)
+        b.setImage(UIImage(systemName: symbol), for: .normal)
+        b.tintColor = Theme.accent
+        b.accessibilityLabel = label
+        b.widthAnchor.constraint(equalToConstant: 44).isActive = true
+        b.heightAnchor.constraint(equalToConstant: 44).isActive = true
+        b.addAction(UIAction { _ in action() }, for: .touchUpInside)
+        return b
     }
 
     // MARK: Pieces
